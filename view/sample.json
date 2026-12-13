@@ -1,0 +1,5 @@
+{"snapshots": [
+ {"label": "sample: after entry 1", "nodes": [{"id": 1, "text": "Got a quote for the 4090, S$2,689 at Bitwise.", "kind": "tell"}], "links": []},
+ {"label": "sample: after entry 2", "nodes": [{"id": 1, "text": "Got a quote for the 4090, S$2,689 at Bitwise.", "kind": "tell"}, {"id": 2, "text": "Bitwise dropped the 4090 to S$2,499.", "kind": "tell"}], "links": [{"a": 1, "b": 2, "w": 0.5, "note": "hand-made, not a rule"}]},
+ {"label": "sample: after the question", "nodes": [{"id": 1, "text": "Got a quote for the 4090, S$2,689 at Bitwise.", "kind": "tell"}, {"id": 2, "text": "Bitwise dropped the 4090 to S$2,499.", "kind": "tell"}, {"id": 3, "text": "What was that card going for again?", "kind": "ask"}], "links": [{"a": 1, "b": 2, "w": 0.5, "note": "hand-made, not a rule"}]}
+]}
