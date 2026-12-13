@@ -1,0 +1,1991 @@
+{
+  "001.1": {
+    "id": "001.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "001.2": {
+    "id": "001.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "002.1": {
+    "id": "002.1",
+    "kind": "filler"
+  },
+  "002.2": {
+    "id": "002.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "002.3": {
+    "id": "002.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "003.1": {
+    "id": "003.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "003.2": {
+    "id": "003.2",
+    "kind": "first",
+    "part": "UPS battery",
+    "price": 152,
+    "shop": "Circuit Alley"
+  },
+  "003.3": {
+    "id": "003.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "003.4": {
+    "id": "003.4",
+    "kind": "oneoff",
+    "part": "CPU cooler",
+    "shop": "Nimbus Hardware"
+  },
+  "004.1": {
+    "id": "004.1",
+    "kind": "first",
+    "part": "case fan",
+    "price": 42,
+    "shop": "Gadget Barn"
+  },
+  "004.2": {
+    "id": "004.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "004.3": {
+    "id": "004.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "005.1": {
+    "id": "005.1",
+    "kind": "first",
+    "part": "RAM kit",
+    "price": 142,
+    "shop": "Pixel Parts"
+  },
+  "005.2": {
+    "id": "005.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "005.3": {
+    "id": "005.3",
+    "kind": "first",
+    "part": "CPU cooler",
+    "price": 64,
+    "shop": "Nimbus Hardware"
+  },
+  "005.4": {
+    "id": "005.4",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "006.1": {
+    "id": "006.1",
+    "kind": "filler"
+  },
+  "006.2": {
+    "id": "006.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "006.3": {
+    "id": "006.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "006.4": {
+    "id": "006.4",
+    "kind": "filler"
+  },
+  "007.1": {
+    "id": "007.1",
+    "kind": "filler"
+  },
+  "007.2": {
+    "id": "007.2",
+    "kind": "filler"
+  },
+  "007.3": {
+    "id": "007.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "007.4": {
+    "id": "007.4",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "008.1": {
+    "id": "008.1",
+    "kind": "first",
+    "part": "thermal paste",
+    "price": 15,
+    "shop": "Orbit Electronics"
+  },
+  "008.2": {
+    "id": "008.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "008.3": {
+    "id": "008.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "009.1": {
+    "id": "009.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "009.2": {
+    "id": "009.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "009.3": {
+    "id": "009.3",
+    "kind": "filler"
+  },
+  "009.4": {
+    "id": "009.4",
+    "kind": "filler"
+  },
+  "009.5": {
+    "id": "009.5",
+    "kind": "filler"
+  },
+  "010.1": {
+    "id": "010.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "010.2": {
+    "id": "010.2",
+    "kind": "filler"
+  },
+  "010.3": {
+    "id": "010.3",
+    "kind": "filler"
+  },
+  "011.1": {
+    "id": "011.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "011.2": {
+    "id": "011.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "011.3": {
+    "id": "011.3",
+    "kind": "filler"
+  },
+  "012.1": {
+    "id": "012.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "012.2": {
+    "id": "012.2",
+    "kind": "filler"
+  },
+  "012.3": {
+    "id": "012.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "013.1": {
+    "id": "013.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "013.2": {
+    "id": "013.2",
+    "kind": "filler"
+  },
+  "013.3": {
+    "id": "013.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "014.1": {
+    "id": "014.1",
+    "kind": "change",
+    "part": "RAM kit",
+    "price": 90,
+    "old": 142
+  },
+  "014.2": {
+    "id": "014.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "014.3": {
+    "id": "014.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "015.1": {
+    "id": "015.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "015.2": {
+    "id": "015.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "015.3": {
+    "id": "015.3",
+    "kind": "echo",
+    "part": "thermal paste",
+    "price": 15
+  },
+  "015.4": {
+    "id": "015.4",
+    "kind": "purchase",
+    "part": "case fan",
+    "price": 42,
+    "shop": "Gadget Barn"
+  },
+  "016.1": {
+    "id": "016.1",
+    "kind": "filler"
+  },
+  "016.2": {
+    "id": "016.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "016.3": {
+    "id": "016.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "017.1": {
+    "id": "017.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "017.2": {
+    "id": "017.2",
+    "kind": "filler"
+  },
+  "018.1": {
+    "id": "018.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "018.2": {
+    "id": "018.2",
+    "kind": "filler"
+  },
+  "019.1": {
+    "id": "019.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "019.2": {
+    "id": "019.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "019.3": {
+    "id": "019.3",
+    "kind": "unpriced",
+    "part": "power supply"
+  },
+  "020.1": {
+    "id": "020.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "020.2": {
+    "id": "020.2",
+    "kind": "filler"
+  },
+  "020.3": {
+    "id": "020.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "020.4": {
+    "id": "020.4",
+    "kind": "filler"
+  },
+  "021.1": {
+    "id": "021.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "021.2": {
+    "id": "021.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "022.1": {
+    "id": "022.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "022.2": {
+    "id": "022.2",
+    "kind": "filler"
+  },
+  "022.3": {
+    "id": "022.3",
+    "kind": "purchase",
+    "part": "thermal paste",
+    "price": 15,
+    "shop": "Orbit Electronics"
+  },
+  "022.4": {
+    "id": "022.4",
+    "kind": "filler"
+  },
+  "022.5": {
+    "id": "022.5",
+    "kind": "filler"
+  },
+  "023.1": {
+    "id": "023.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "023.2": {
+    "id": "023.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "023.3": {
+    "id": "023.3",
+    "kind": "filler"
+  },
+  "024.1": {
+    "id": "024.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "024.2": {
+    "id": "024.2",
+    "kind": "change",
+    "part": "CPU cooler",
+    "price": 45,
+    "old": 64
+  },
+  "024.3": {
+    "id": "024.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "025.1": {
+    "id": "025.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "025.2": {
+    "id": "025.2",
+    "kind": "tip",
+    "part": "RAM kit",
+    "shop": "Pixel Parts"
+  },
+  "025.3": {
+    "id": "025.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "025.4": {
+    "id": "025.4",
+    "kind": "filler"
+  },
+  "025.5": {
+    "id": "025.5",
+    "kind": "filler"
+  },
+  "026.1": {
+    "id": "026.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "026.2": {
+    "id": "026.2",
+    "kind": "echo",
+    "part": "CPU cooler",
+    "price": 45
+  },
+  "026.3": {
+    "id": "026.3",
+    "kind": "echo",
+    "part": "thermal paste",
+    "price": 15
+  },
+  "026.4": {
+    "id": "026.4",
+    "kind": "first",
+    "part": "server case",
+    "price": 161,
+    "shop": "Mainframe Mart"
+  },
+  "026.5": {
+    "id": "026.5",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "027.1": {
+    "id": "027.1",
+    "kind": "filler"
+  },
+  "027.2": {
+    "id": "027.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 123,
+    "shop": "Volt & Co"
+  },
+  "027.3": {
+    "id": "027.3",
+    "kind": "filler"
+  },
+  "027.4": {
+    "id": "027.4",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "027.5": {
+    "id": "027.5",
+    "kind": "filler"
+  },
+  "028.1": {
+    "id": "028.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "028.2": {
+    "id": "028.2",
+    "kind": "change",
+    "part": "NVMe SSD",
+    "price": 153,
+    "old": 123
+  },
+  "028.3": {
+    "id": "028.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "029.1": {
+    "id": "029.1",
+    "kind": "filler"
+  },
+  "029.2": {
+    "id": "029.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "029.3": {
+    "id": "029.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "030.1": {
+    "id": "030.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "030.2": {
+    "id": "030.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "031.1": {
+    "id": "031.1",
+    "kind": "filler"
+  },
+  "031.2": {
+    "id": "031.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "031.3": {
+    "id": "031.3",
+    "kind": "filler"
+  },
+  "032.1": {
+    "id": "032.1",
+    "kind": "filler"
+  },
+  "032.2": {
+    "id": "032.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "032.3": {
+    "id": "032.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "033.1": {
+    "id": "033.1",
+    "kind": "echo",
+    "part": "RAM kit",
+    "price": 90
+  },
+  "033.2": {
+    "id": "033.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "034.1": {
+    "id": "034.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "034.2": {
+    "id": "034.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "035.1": {
+    "id": "035.1",
+    "kind": "filler"
+  },
+  "035.2": {
+    "id": "035.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "035.3": {
+    "id": "035.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "036.1": {
+    "id": "036.1",
+    "kind": "filler"
+  },
+  "036.2": {
+    "id": "036.2",
+    "kind": "filler"
+  },
+  "036.3": {
+    "id": "036.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "036.4": {
+    "id": "036.4",
+    "kind": "filler"
+  },
+  "036.5": {
+    "id": "036.5",
+    "kind": "filler"
+  },
+  "037.1": {
+    "id": "037.1",
+    "kind": "filler"
+  },
+  "037.2": {
+    "id": "037.2",
+    "kind": "filler"
+  },
+  "037.3": {
+    "id": "037.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "037.4": {
+    "id": "037.4",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "037.5": {
+    "id": "037.5",
+    "kind": "filler"
+  },
+  "038.1": {
+    "id": "038.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "038.2": {
+    "id": "038.2",
+    "kind": "filler"
+  },
+  "038.3": {
+    "id": "038.3",
+    "kind": "unpriced",
+    "part": "power supply"
+  },
+  "038.4": {
+    "id": "038.4",
+    "kind": "filler"
+  },
+  "038.5": {
+    "id": "038.5",
+    "kind": "filler"
+  },
+  "039.1": {
+    "id": "039.1",
+    "kind": "filler"
+  },
+  "039.2": {
+    "id": "039.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "040.1": {
+    "id": "040.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "040.2": {
+    "id": "040.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "041.1": {
+    "id": "041.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "041.2": {
+    "id": "041.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "042.1": {
+    "id": "042.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "042.2": {
+    "id": "042.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "042.3": {
+    "id": "042.3",
+    "kind": "echo",
+    "part": "CPU cooler",
+    "price": 45
+  },
+  "043.1": {
+    "id": "043.1",
+    "kind": "first",
+    "part": "10G network card",
+    "price": 94,
+    "shop": "TechHaven"
+  },
+  "043.2": {
+    "id": "043.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "043.3": {
+    "id": "043.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "043.4": {
+    "id": "043.4",
+    "kind": "change",
+    "part": "UPS battery",
+    "price": 117,
+    "old": 152
+  },
+  "044.1": {
+    "id": "044.1",
+    "kind": "filler"
+  },
+  "044.2": {
+    "id": "044.2",
+    "kind": "change",
+    "part": "thermal paste",
+    "price": 10,
+    "old": 15
+  },
+  "044.3": {
+    "id": "044.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "044.4": {
+    "id": "044.4",
+    "kind": "filler"
+  },
+  "045.1": {
+    "id": "045.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "045.2": {
+    "id": "045.2",
+    "kind": "echo",
+    "part": "server case",
+    "price": 161
+  },
+  "045.3": {
+    "id": "045.3",
+    "kind": "filler"
+  },
+  "045.4": {
+    "id": "045.4",
+    "kind": "filler"
+  },
+  "045.5": {
+    "id": "045.5",
+    "kind": "filler"
+  },
+  "046.1": {
+    "id": "046.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "046.2": {
+    "id": "046.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "046.3": {
+    "id": "046.3",
+    "kind": "filler"
+  },
+  "047.1": {
+    "id": "047.1",
+    "kind": "filler"
+  },
+  "047.2": {
+    "id": "047.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "047.3": {
+    "id": "047.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "048.1": {
+    "id": "048.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "048.2": {
+    "id": "048.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "048.3": {
+    "id": "048.3",
+    "kind": "echo",
+    "part": "CPU cooler",
+    "price": 45
+  },
+  "049.1": {
+    "id": "049.1",
+    "kind": "filler"
+  },
+  "049.2": {
+    "id": "049.2",
+    "kind": "echo",
+    "part": "10G network card",
+    "price": 94
+  },
+  "049.3": {
+    "id": "049.3",
+    "kind": "filler"
+  },
+  "049.4": {
+    "id": "049.4",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "049.5": {
+    "id": "049.5",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "050.1": {
+    "id": "050.1",
+    "kind": "purchase",
+    "part": "CPU cooler",
+    "price": 45,
+    "shop": "Nimbus Hardware"
+  },
+  "050.2": {
+    "id": "050.2",
+    "kind": "echo",
+    "part": "10G network card",
+    "price": 94
+  },
+  "050.3": {
+    "id": "050.3",
+    "kind": "filler"
+  },
+  "050.4": {
+    "id": "050.4",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "050.5": {
+    "id": "050.5",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "051.1": {
+    "id": "051.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "051.2": {
+    "id": "051.2",
+    "kind": "echo",
+    "part": "case fan",
+    "price": 42
+  },
+  "051.3": {
+    "id": "051.3",
+    "kind": "echo",
+    "part": "UPS battery",
+    "price": 117
+  },
+  "051.4": {
+    "id": "051.4",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "052.1": {
+    "id": "052.1",
+    "kind": "filler"
+  },
+  "052.2": {
+    "id": "052.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "052.3": {
+    "id": "052.3",
+    "kind": "filler"
+  },
+  "052.4": {
+    "id": "052.4",
+    "kind": "filler"
+  },
+  "053.1": {
+    "id": "053.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "053.2": {
+    "id": "053.2",
+    "kind": "unpriced",
+    "part": "power supply"
+  },
+  "053.3": {
+    "id": "053.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "054.1": {
+    "id": "054.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "054.2": {
+    "id": "054.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "054.3": {
+    "id": "054.3",
+    "kind": "echo",
+    "part": "server case",
+    "price": 161
+  },
+  "055.1": {
+    "id": "055.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "055.2": {
+    "id": "055.2",
+    "kind": "filler"
+  },
+  "056.1": {
+    "id": "056.1",
+    "kind": "purchase",
+    "part": "10G network card",
+    "price": 94,
+    "shop": "TechHaven"
+  },
+  "056.2": {
+    "id": "056.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 689,
+    "shop": "Bitwise Depot"
+  },
+  "056.3": {
+    "id": "056.3",
+    "kind": "filler"
+  },
+  "057.1": {
+    "id": "057.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "057.2": {
+    "id": "057.2",
+    "kind": "change",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "old": 689
+  },
+  "057.3": {
+    "id": "057.3",
+    "kind": "echo",
+    "part": "10G network card",
+    "price": 94
+  },
+  "057.4": {
+    "id": "057.4",
+    "kind": "echo",
+    "part": "UPS battery",
+    "price": 117
+  },
+  "058.1": {
+    "id": "058.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "058.2": {
+    "id": "058.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "059.1": {
+    "id": "059.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "059.2": {
+    "id": "059.2",
+    "kind": "filler"
+  },
+  "059.3": {
+    "id": "059.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "060.1": {
+    "id": "060.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "060.2": {
+    "id": "060.2",
+    "kind": "filler"
+  },
+  "060.3": {
+    "id": "060.3",
+    "kind": "filler"
+  },
+  "061.1": {
+    "id": "061.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "061.2": {
+    "id": "061.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "061.3": {
+    "id": "061.3",
+    "kind": "filler"
+  },
+  "062.1": {
+    "id": "062.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "062.2": {
+    "id": "062.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "062.3": {
+    "id": "062.3",
+    "kind": "filler"
+  },
+  "062.4": {
+    "id": "062.4",
+    "kind": "filler"
+  },
+  "063.1": {
+    "id": "063.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "063.2": {
+    "id": "063.2",
+    "kind": "echo",
+    "part": "thermal paste",
+    "price": 10
+  },
+  "063.3": {
+    "id": "063.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "064.1": {
+    "id": "064.1",
+    "kind": "filler"
+  },
+  "064.2": {
+    "id": "064.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "064.3": {
+    "id": "064.3",
+    "kind": "echo",
+    "part": "case fan",
+    "price": 42
+  },
+  "064.4": {
+    "id": "064.4",
+    "kind": "change",
+    "part": "RAM kit",
+    "price": 68,
+    "old": 90
+  },
+  "065.1": {
+    "id": "065.1",
+    "kind": "filler"
+  },
+  "065.2": {
+    "id": "065.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "065.3": {
+    "id": "065.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "066.1": {
+    "id": "066.1",
+    "kind": "filler"
+  },
+  "066.2": {
+    "id": "066.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "066.3": {
+    "id": "066.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "067.1": {
+    "id": "067.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "067.2": {
+    "id": "067.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 153,
+    "shop": "Volt & Co"
+  },
+  "067.3": {
+    "id": "067.3",
+    "kind": "filler"
+  },
+  "067.4": {
+    "id": "067.4",
+    "kind": "filler"
+  },
+  "068.1": {
+    "id": "068.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "068.2": {
+    "id": "068.2",
+    "kind": "filler"
+  },
+  "068.3": {
+    "id": "068.3",
+    "kind": "echo",
+    "part": "server case",
+    "price": 161
+  },
+  "069.1": {
+    "id": "069.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "069.2": {
+    "id": "069.2",
+    "kind": "change",
+    "part": "NVMe SSD",
+    "price": 109,
+    "old": 153
+  },
+  "069.3": {
+    "id": "069.3",
+    "kind": "unpriced",
+    "part": "power supply"
+  },
+  "069.4": {
+    "id": "069.4",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "070.1": {
+    "id": "070.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "070.2": {
+    "id": "070.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "071.1": {
+    "id": "071.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "071.2": {
+    "id": "071.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "072.1": {
+    "id": "072.1",
+    "kind": "filler"
+  },
+  "072.2": {
+    "id": "072.2",
+    "kind": "change",
+    "part": "server case",
+    "price": 202,
+    "old": 161
+  },
+  "072.3": {
+    "id": "072.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "072.4": {
+    "id": "072.4",
+    "kind": "filler"
+  },
+  "073.1": {
+    "id": "073.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "073.2": {
+    "id": "073.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "074.1": {
+    "id": "074.1",
+    "kind": "filler"
+  },
+  "074.2": {
+    "id": "074.2",
+    "kind": "filler"
+  },
+  "074.3": {
+    "id": "074.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "074.4": {
+    "id": "074.4",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "075.1": {
+    "id": "075.1",
+    "kind": "filler"
+  },
+  "075.2": {
+    "id": "075.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "075.3": {
+    "id": "075.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "076.1": {
+    "id": "076.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "076.2": {
+    "id": "076.2",
+    "kind": "change",
+    "part": "case fan",
+    "price": 29,
+    "old": 42
+  },
+  "076.3": {
+    "id": "076.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "076.4": {
+    "id": "076.4",
+    "kind": "echo",
+    "part": "RAM kit",
+    "price": 68
+  },
+  "077.1": {
+    "id": "077.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "077.2": {
+    "id": "077.2",
+    "kind": "filler"
+  },
+  "077.3": {
+    "id": "077.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "078.1": {
+    "id": "078.1",
+    "kind": "filler"
+  },
+  "078.2": {
+    "id": "078.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "078.3": {
+    "id": "078.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "079.1": {
+    "id": "079.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "079.2": {
+    "id": "079.2",
+    "kind": "change",
+    "part": "10G network card",
+    "price": 120,
+    "old": 94
+  },
+  "079.3": {
+    "id": "079.3",
+    "kind": "filler"
+  },
+  "080.1": {
+    "id": "080.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "080.2": {
+    "id": "080.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "081.1": {
+    "id": "081.1",
+    "kind": "filler"
+  },
+  "081.2": {
+    "id": "081.2",
+    "kind": "filler"
+  },
+  "081.3": {
+    "id": "081.3",
+    "kind": "filler"
+  },
+  "081.4": {
+    "id": "081.4",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "081.5": {
+    "id": "081.5",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "082.1": {
+    "id": "082.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "082.2": {
+    "id": "082.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "083.1": {
+    "id": "083.1",
+    "kind": "filler"
+  },
+  "083.2": {
+    "id": "083.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "084.1": {
+    "id": "084.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "084.2": {
+    "id": "084.2",
+    "kind": "filler"
+  },
+  "084.3": {
+    "id": "084.3",
+    "kind": "echo",
+    "part": "case fan",
+    "price": 29
+  },
+  "085.1": {
+    "id": "085.1",
+    "kind": "filler"
+  },
+  "085.2": {
+    "id": "085.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "085.3": {
+    "id": "085.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "085.4": {
+    "id": "085.4",
+    "kind": "filler"
+  },
+  "086.1": {
+    "id": "086.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "086.2": {
+    "id": "086.2",
+    "kind": "filler"
+  },
+  "086.3": {
+    "id": "086.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "087.1": {
+    "id": "087.1",
+    "kind": "filler"
+  },
+  "087.2": {
+    "id": "087.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "087.3": {
+    "id": "087.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "087.4": {
+    "id": "087.4",
+    "kind": "filler"
+  },
+  "088.1": {
+    "id": "088.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "088.2": {
+    "id": "088.2",
+    "kind": "filler"
+  },
+  "088.3": {
+    "id": "088.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "088.4": {
+    "id": "088.4",
+    "kind": "filler"
+  },
+  "089.1": {
+    "id": "089.1",
+    "kind": "filler"
+  },
+  "089.2": {
+    "id": "089.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "089.3": {
+    "id": "089.3",
+    "kind": "filler"
+  },
+  "089.4": {
+    "id": "089.4",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "089.5": {
+    "id": "089.5",
+    "kind": "filler"
+  },
+  "090.1": {
+    "id": "090.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "090.2": {
+    "id": "090.2",
+    "kind": "filler"
+  },
+  "090.3": {
+    "id": "090.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "090.4": {
+    "id": "090.4",
+    "kind": "filler"
+  },
+  "090.5": {
+    "id": "090.5",
+    "kind": "change",
+    "part": "thermal paste",
+    "price": 7,
+    "old": 10
+  },
+  "091.1": {
+    "id": "091.1",
+    "kind": "filler"
+  },
+  "091.2": {
+    "id": "091.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "091.3": {
+    "id": "091.3",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "091.4": {
+    "id": "091.4",
+    "kind": "filler"
+  },
+  "091.5": {
+    "id": "091.5",
+    "kind": "filler"
+  },
+  "092.1": {
+    "id": "092.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "092.2": {
+    "id": "092.2",
+    "kind": "filler"
+  },
+  "093.1": {
+    "id": "093.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "093.2": {
+    "id": "093.2",
+    "kind": "filler"
+  },
+  "093.3": {
+    "id": "093.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "094.1": {
+    "id": "094.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "094.2": {
+    "id": "094.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "095.1": {
+    "id": "095.1",
+    "kind": "purchase",
+    "part": "server case",
+    "price": 202,
+    "shop": "Mainframe Mart"
+  },
+  "095.2": {
+    "id": "095.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "095.3": {
+    "id": "095.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "096.1": {
+    "id": "096.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "096.2": {
+    "id": "096.2",
+    "kind": "filler"
+  },
+  "096.3": {
+    "id": "096.3",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "097.1": {
+    "id": "097.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "097.2": {
+    "id": "097.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "097.3": {
+    "id": "097.3",
+    "kind": "filler"
+  },
+  "097.4": {
+    "id": "097.4",
+    "kind": "filler"
+  },
+  "097.5": {
+    "id": "097.5",
+    "kind": "filler"
+  },
+  "098.1": {
+    "id": "098.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "098.2": {
+    "id": "098.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "098.3": {
+    "id": "098.3",
+    "kind": "filler"
+  },
+  "098.4": {
+    "id": "098.4",
+    "kind": "filler"
+  },
+  "098.5": {
+    "id": "098.5",
+    "kind": "filler"
+  },
+  "099.1": {
+    "id": "099.1",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "099.2": {
+    "id": "099.2",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "099.3": {
+    "id": "099.3",
+    "kind": "filler"
+  },
+  "100.1": {
+    "id": "100.1",
+    "kind": "check",
+    "part": "Nvidia GPU",
+    "price": 574,
+    "shop": "Bitwise Depot"
+  },
+  "100.2": {
+    "id": "100.2",
+    "kind": "check",
+    "part": "NVMe SSD",
+    "price": 109,
+    "shop": "Volt & Co"
+  },
+  "100.3": {
+    "id": "100.3",
+    "kind": "filler"
+  }
+}

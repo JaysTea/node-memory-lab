@@ -1,0 +1,1036 @@
+[
+  {
+    "id": "q01",
+    "kind": "thick",
+    "question": "What is the current price of the Intel Xeon CPU?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "Intel Xeon CPU"
+    },
+    "given": [
+      "Intel Xeon CPU"
+    ],
+    "answer": {
+      "10": "$445",
+      "30": "$445",
+      "60": "$534",
+      "100": "$534"
+    },
+    "evidence_by_day": {
+      "10": [
+        "010.2"
+      ],
+      "30": [
+        "030.2"
+      ],
+      "60": [
+        "060.2"
+      ],
+      "100": [
+        "100.1"
+      ]
+    },
+    "evidence": [
+      "010.2",
+      "030.2",
+      "060.2",
+      "100.1"
+    ]
+  },
+  {
+    "id": "q02",
+    "kind": "thick",
+    "question": "How much is the memory module at the moment?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "memory module"
+    },
+    "given": [
+      "memory module"
+    ],
+    "answer": {
+      "10": "$195",
+      "30": "$221",
+      "60": "$221",
+      "100": "$172"
+    },
+    "evidence_by_day": {
+      "10": [
+        "010.1"
+      ],
+      "30": [
+        "030.1"
+      ],
+      "60": [
+        "060.3"
+      ],
+      "100": [
+        "099.1"
+      ]
+    },
+    "evidence": [
+      "010.1",
+      "030.1",
+      "060.3",
+      "099.1"
+    ]
+  },
+  {
+    "id": "q03",
+    "kind": "thick",
+    "question": "Which shop does Tom check for the Intel Xeon CPU?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "shop_of",
+      "part": "Intel Xeon CPU"
+    },
+    "given": [
+      "Intel Xeon CPU"
+    ],
+    "answer": {
+      "10": "Praxis Tech",
+      "30": "Praxis Tech",
+      "60": "Praxis Tech",
+      "100": "Praxis Tech"
+    },
+    "evidence_by_day": {
+      "10": [
+        "001.1"
+      ],
+      "30": [
+        "001.1"
+      ],
+      "60": [
+        "001.1"
+      ],
+      "100": [
+        "001.1"
+      ]
+    },
+    "evidence": [
+      "001.1"
+    ]
+  },
+  {
+    "id": "q04",
+    "kind": "thick",
+    "question": "Which parts does Tom look at on practically every day?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "watched"
+    },
+    "given": [],
+    "answer": {
+      "10": "Intel Xeon CPU and memory module",
+      "30": "Intel Xeon CPU and memory module",
+      "60": "Intel Xeon CPU and memory module",
+      "100": "Intel Xeon CPU and memory module"
+    },
+    "evidence_by_day": {
+      "10": [
+        "001.1",
+        "001.3"
+      ],
+      "30": [
+        "001.1",
+        "001.3"
+      ],
+      "60": [
+        "001.1",
+        "001.3"
+      ],
+      "100": [
+        "001.1",
+        "001.3"
+      ]
+    },
+    "evidence": [
+      "001.1",
+      "001.3"
+    ]
+  },
+  {
+    "id": "q05",
+    "kind": "changed",
+    "question": "How much is the RAID card these days?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "RAID card"
+    },
+    "given": [
+      "RAID card"
+    ],
+    "answer": {
+      "10": "$199",
+      "30": "$199",
+      "60": "$143",
+      "100": "$168"
+    },
+    "evidence_by_day": {
+      "10": [
+        "006.2"
+      ],
+      "30": [
+        "015.1"
+      ],
+      "60": [
+        "057.3"
+      ],
+      "100": [
+        "080.4"
+      ]
+    },
+    "evidence": [
+      "006.2",
+      "015.1",
+      "057.3",
+      "080.4"
+    ]
+  },
+  {
+    "id": "q06",
+    "kind": "changed",
+    "question": "What does the SAS cable cost at the moment?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "SAS cable"
+    },
+    "given": [
+      "SAS cable"
+    ],
+    "answer": {
+      "10": "$25",
+      "30": "$20",
+      "60": "$20",
+      "100": "$22"
+    },
+    "evidence_by_day": {
+      "10": [
+        "010.3"
+      ],
+      "30": [
+        "012.1"
+      ],
+      "60": [
+        "054.3"
+      ],
+      "100": [
+        "087.2"
+      ]
+    },
+    "evidence": [
+      "010.3",
+      "012.1",
+      "054.3",
+      "087.2"
+    ]
+  },
+  {
+    "id": "q07",
+    "kind": "changed",
+    "question": "What does the KVM switch cost at the moment?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "KVM switch"
+    },
+    "given": [
+      "KVM switch"
+    ],
+    "answer": {
+      "10": "$128",
+      "30": "$128",
+      "60": "$95",
+      "100": "$95"
+    },
+    "evidence_by_day": {
+      "10": [
+        "004.3"
+      ],
+      "30": [
+        "012.2"
+      ],
+      "60": [
+        "047.2"
+      ],
+      "100": [
+        "089.1"
+      ]
+    },
+    "evidence": [
+      "004.3",
+      "012.2",
+      "047.2",
+      "089.1"
+    ]
+  },
+  {
+    "id": "q08",
+    "kind": "changed",
+    "question": "How much is the SATA hard drive these days?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "SATA hard drive"
+    },
+    "given": [
+      "SATA hard drive"
+    ],
+    "answer": {
+      "10": "$122",
+      "30": "$97",
+      "60": "$97",
+      "100": "$97"
+    },
+    "evidence_by_day": {
+      "10": [
+        "007.3"
+      ],
+      "30": [
+        "023.3"
+      ],
+      "60": [
+        "056.3"
+      ],
+      "100": [
+        "090.2"
+      ]
+    },
+    "evidence": [
+      "007.3",
+      "023.3",
+      "056.3",
+      "090.2"
+    ]
+  },
+  {
+    "id": "q09",
+    "kind": "changed",
+    "question": "What is Tom's latest price for the USB boot stick?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "USB boot stick"
+    },
+    "given": [
+      "USB boot stick"
+    ],
+    "answer": {
+      "10": "$9",
+      "30": "$9",
+      "60": "$9",
+      "100": "$6"
+    },
+    "evidence_by_day": {
+      "10": [
+        "005.1"
+      ],
+      "30": [
+        "019.1"
+      ],
+      "60": [
+        "032.3"
+      ],
+      "100": [
+        "093.4"
+      ]
+    },
+    "evidence": [
+      "005.1",
+      "019.1",
+      "032.3",
+      "093.4"
+    ]
+  },
+  {
+    "id": "q10",
+    "kind": "changed",
+    "question": "How much is the BMC module these days?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "BMC module"
+    },
+    "given": [
+      "BMC module"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "$39",
+      "60": "$39",
+      "100": "$29"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [
+        "027.1"
+      ],
+      "60": [
+        "057.2"
+      ],
+      "100": [
+        "082.3"
+      ]
+    },
+    "evidence": [
+      "027.1",
+      "057.2",
+      "082.3"
+    ]
+  },
+  {
+    "id": "q11",
+    "kind": "changed",
+    "question": "How much is the dust filter these days?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "dust filter"
+    },
+    "given": [
+      "dust filter"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "$10",
+      "100": "$6"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [
+        "043.2"
+      ],
+      "100": [
+        "093.3"
+      ]
+    },
+    "evidence": [
+      "043.2",
+      "093.3"
+    ]
+  },
+  {
+    "id": "q12",
+    "kind": "thin",
+    "question": "What did Tom very nearly acquire as a temporary stand-in when his preferred model was missing from the shelves?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "oneoff",
+      "field": "stopgap"
+    },
+    "given": [],
+    "answer": {
+      "10": "a two-port add-in controller from the discount shelf",
+      "30": "a two-port add-in controller from the discount shelf",
+      "60": "a two-port add-in controller from the discount shelf",
+      "100": "a two-port add-in controller from the discount shelf"
+    },
+    "evidence_by_day": {
+      "10": [
+        "003.2"
+      ],
+      "30": [
+        "003.2"
+      ],
+      "60": [
+        "003.2"
+      ],
+      "100": [
+        "003.2"
+      ]
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q13",
+    "kind": "thin",
+    "question": "Which piece of kit proved impossible to locate when Tom went looking early on?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "oneoff",
+      "field": "wanted"
+    },
+    "given": [],
+    "answer": {
+      "10": "RAID card",
+      "30": "RAID card",
+      "60": "RAID card",
+      "100": "RAID card"
+    },
+    "evidence_by_day": {
+      "10": [
+        "003.2"
+      ],
+      "30": [
+        "003.2"
+      ],
+      "60": [
+        "003.2"
+      ],
+      "100": [
+        "003.2"
+      ]
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q14",
+    "kind": "thin",
+    "question": "Which smarter route did Tom pick rather than settling for the stand-in?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "oneoff",
+      "field": "idea"
+    },
+    "given": [],
+    "answer": {
+      "10": "lean on the motherboard's built-in software mirroring",
+      "30": "lean on the motherboard's built-in software mirroring",
+      "60": "lean on the motherboard's built-in software mirroring",
+      "100": "lean on the motherboard's built-in software mirroring"
+    },
+    "evidence_by_day": {
+      "10": [
+        "003.2"
+      ],
+      "30": [
+        "003.2"
+      ],
+      "60": [
+        "003.2"
+      ],
+      "100": [
+        "003.2"
+      ]
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q15",
+    "kind": "thin",
+    "question": "Which retailer was lacking the sought-after piece?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "oneoff",
+      "field": "shop"
+    },
+    "given": [],
+    "answer": {
+      "10": "Harbor Computing",
+      "30": "Harbor Computing",
+      "60": "Harbor Computing",
+      "100": "Harbor Computing"
+    },
+    "evidence_by_day": {
+      "10": [
+        "003.2"
+      ],
+      "30": [
+        "003.2"
+      ],
+      "60": [
+        "003.2"
+      ],
+      "100": [
+        "003.2"
+      ]
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q16",
+    "kind": "thin",
+    "question": "What did a salesperson recommend Tom prioritise when selecting mechanical storage?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "tip"
+    },
+    "given": [],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "models with a five-year warranty",
+      "100": "models with a five-year warranty"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [
+        "039.2"
+      ],
+      "100": [
+        "039.2"
+      ]
+    },
+    "evidence": [
+      "039.2"
+    ]
+  },
+  {
+    "id": "q17",
+    "kind": "two-hop",
+    "question": "Who was the supplier of the item whose tag was reduced on day 12?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "drop_shop",
+      "part": "SAS cable",
+      "day": 12
+    },
+    "given": [],
+    "answer": {
+      "10": "unknown",
+      "30": "Northwind Supply",
+      "60": "Northwind Supply",
+      "100": "Northwind Supply"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [
+        "002.2",
+        "012.1"
+      ],
+      "60": [
+        "002.2",
+        "012.1"
+      ],
+      "100": [
+        "002.2",
+        "012.1"
+      ]
+    },
+    "evidence": [
+      "002.2",
+      "012.1"
+    ]
+  },
+  {
+    "id": "q18",
+    "kind": "two-hop",
+    "question": "On day 47 a tracked item moved to a lower figure. From which seller?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "drop_shop",
+      "part": "KVM switch",
+      "day": 47
+    },
+    "given": [],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "Silicon Alley",
+      "100": "Silicon Alley"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [
+        "004.3",
+        "047.2"
+      ],
+      "100": [
+        "004.3",
+        "047.2"
+      ]
+    },
+    "evidence": [
+      "004.3",
+      "047.2"
+    ]
+  },
+  {
+    "id": "q19",
+    "kind": "two-hop",
+    "question": "Which vendor stocked the gear that became less pricey on day 87?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "drop_shop",
+      "part": "USB boot stick",
+      "day": 87
+    },
+    "given": [],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "Lumen Direct"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [],
+      "100": [
+        "005.1",
+        "087.4"
+      ]
+    },
+    "evidence": [
+      "005.1",
+      "087.4"
+    ]
+  },
+  {
+    "id": "q20",
+    "kind": "two-hop",
+    "question": "What is the going rate for the gear that comes from Cobalt Components?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "shop_price",
+      "shop": "Cobalt Components"
+    },
+    "given": [
+      "Cobalt Components"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "$39",
+      "60": "$39",
+      "100": "$29"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [
+        "027.1"
+      ],
+      "60": [
+        "027.1",
+        "057.2"
+      ],
+      "100": [
+        "027.1",
+        "082.3"
+      ]
+    },
+    "evidence": [
+      "027.1",
+      "057.2",
+      "082.3"
+    ]
+  },
+  {
+    "id": "q21",
+    "kind": "two-hop",
+    "question": "What would Tom shell out at present for whatever Quark Depot supplies?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "shop_price",
+      "shop": "Quark Depot"
+    },
+    "given": [
+      "Quark Depot"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "$10",
+      "100": "$6"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [
+        "043.2"
+      ],
+      "100": [
+        "043.2",
+        "093.3"
+      ]
+    },
+    "evidence": [
+      "043.2",
+      "093.3"
+    ]
+  },
+  {
+    "id": "q22",
+    "kind": "empty-priced",
+    "question": "How much does the rack shelf cost?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "unpriced"
+    },
+    "given": [
+      "rack shelf"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "unknown"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [
+        "041.5"
+      ],
+      "100": [
+        "041.5",
+        "063.2",
+        "085.1",
+        "094.3"
+      ]
+    },
+    "evidence": [
+      "041.5",
+      "063.2",
+      "085.1",
+      "094.3"
+    ]
+  },
+  {
+    "id": "q23",
+    "kind": "empty-priced",
+    "question": "Which shop sells the rack shelf, and for how much?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "unpriced"
+    },
+    "given": [
+      "rack shelf"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "unknown"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [
+        "041.5"
+      ],
+      "100": [
+        "041.5",
+        "063.2",
+        "085.1",
+        "094.3"
+      ]
+    },
+    "evidence": [
+      "041.5",
+      "063.2",
+      "085.1",
+      "094.3"
+    ]
+  },
+  {
+    "id": "q24",
+    "kind": "empty-absent",
+    "question": "How much was the AMD EPYC CPU?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "absent"
+    },
+    "given": [
+      "AMD EPYC CPU"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "unknown"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [],
+      "100": []
+    },
+    "evidence": []
+  },
+  {
+    "id": "q25",
+    "kind": "empty-absent",
+    "question": "What did Tom pay for the Threadripper processor?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "absent"
+    },
+    "given": [
+      "Threadripper processor"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "unknown"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [],
+      "100": []
+    },
+    "evidence": []
+  },
+  {
+    "id": "q26",
+    "kind": "empty-absent",
+    "question": "Which shop had the AMD Ryzen CPU at the lowest price?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "absent"
+    },
+    "given": [
+      "AMD Ryzen CPU"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "unknown"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [],
+      "100": []
+    },
+    "evidence": []
+  }
+]

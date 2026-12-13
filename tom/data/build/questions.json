@@ -1,0 +1,1045 @@
+[
+  {
+    "id": "q01",
+    "kind": "thick",
+    "question": "What is the current price of the Nvidia GPU?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "Nvidia GPU"
+    },
+    "given": [
+      "Nvidia GPU"
+    ],
+    "answer": {
+      "10": "$689",
+      "30": "$689",
+      "60": "$574",
+      "100": "$574"
+    },
+    "evidence_by_day": {
+      "10": [
+        "010.1"
+      ],
+      "30": [
+        "030.2"
+      ],
+      "60": [
+        "060.1"
+      ],
+      "100": [
+        "100.1"
+      ]
+    },
+    "evidence": [
+      "010.1",
+      "030.2",
+      "060.1",
+      "100.1"
+    ]
+  },
+  {
+    "id": "q02",
+    "kind": "thick",
+    "question": "How much is the NVMe SSD at the moment?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "NVMe SSD"
+    },
+    "given": [
+      "NVMe SSD"
+    ],
+    "answer": {
+      "10": "$123",
+      "30": "$153",
+      "60": "$153",
+      "100": "$109"
+    },
+    "evidence_by_day": {
+      "10": [
+        "009.2"
+      ],
+      "30": [
+        "030.1"
+      ],
+      "60": [
+        "059.3"
+      ],
+      "100": [
+        "100.2"
+      ]
+    },
+    "evidence": [
+      "009.2",
+      "030.1",
+      "059.3",
+      "100.2"
+    ]
+  },
+  {
+    "id": "q03",
+    "kind": "thick",
+    "question": "Which shop does Tom check for the Nvidia GPU?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "shop_of",
+      "part": "Nvidia GPU"
+    },
+    "given": [
+      "Nvidia GPU"
+    ],
+    "answer": {
+      "10": "Bitwise Depot",
+      "30": "Bitwise Depot",
+      "60": "Bitwise Depot",
+      "100": "Bitwise Depot"
+    },
+    "evidence_by_day": {
+      "10": [
+        "001.1"
+      ],
+      "30": [
+        "001.1"
+      ],
+      "60": [
+        "001.1"
+      ],
+      "100": [
+        "001.1"
+      ]
+    },
+    "evidence": [
+      "001.1"
+    ]
+  },
+  {
+    "id": "q04",
+    "kind": "thick",
+    "question": "Which parts does Tom look at on practically every day?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "watched"
+    },
+    "given": [],
+    "answer": {
+      "10": "Nvidia GPU and NVMe SSD",
+      "30": "Nvidia GPU and NVMe SSD",
+      "60": "Nvidia GPU and NVMe SSD",
+      "100": "Nvidia GPU and NVMe SSD"
+    },
+    "evidence_by_day": {
+      "10": [
+        "001.1",
+        "001.2"
+      ],
+      "30": [
+        "001.1",
+        "001.2"
+      ],
+      "60": [
+        "001.1",
+        "001.2"
+      ],
+      "100": [
+        "001.1",
+        "001.2"
+      ]
+    },
+    "evidence": [
+      "001.1",
+      "001.2"
+    ]
+  },
+  {
+    "id": "q05",
+    "kind": "changed",
+    "question": "What is Tom's latest price for the CPU cooler?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "CPU cooler"
+    },
+    "given": [
+      "CPU cooler"
+    ],
+    "answer": {
+      "10": "$64",
+      "30": "$45",
+      "60": "$45",
+      "100": "$45"
+    },
+    "evidence_by_day": {
+      "10": [
+        "005.3"
+      ],
+      "30": [
+        "026.2"
+      ],
+      "60": [
+        "050.1"
+      ],
+      "100": [
+        "050.1"
+      ]
+    },
+    "evidence": [
+      "005.3",
+      "026.2",
+      "050.1"
+    ]
+  },
+  {
+    "id": "q06",
+    "kind": "changed",
+    "question": "What does the thermal paste cost at the moment?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "thermal paste"
+    },
+    "given": [
+      "thermal paste"
+    ],
+    "answer": {
+      "10": "$15",
+      "30": "$15",
+      "60": "$10",
+      "100": "$7"
+    },
+    "evidence_by_day": {
+      "10": [
+        "008.1"
+      ],
+      "30": [
+        "026.3"
+      ],
+      "60": [
+        "044.2"
+      ],
+      "100": [
+        "090.5"
+      ]
+    },
+    "evidence": [
+      "008.1",
+      "026.3",
+      "044.2",
+      "090.5"
+    ]
+  },
+  {
+    "id": "q07",
+    "kind": "changed",
+    "question": "What does the RAM kit cost at the moment?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "RAM kit"
+    },
+    "given": [
+      "RAM kit"
+    ],
+    "answer": {
+      "10": "$142",
+      "30": "$90",
+      "60": "$90",
+      "100": "$68"
+    },
+    "evidence_by_day": {
+      "10": [
+        "005.1"
+      ],
+      "30": [
+        "014.1"
+      ],
+      "60": [
+        "033.1"
+      ],
+      "100": [
+        "076.4"
+      ]
+    },
+    "evidence": [
+      "005.1",
+      "014.1",
+      "033.1",
+      "076.4"
+    ]
+  },
+  {
+    "id": "q08",
+    "kind": "changed",
+    "question": "What is Tom's latest price for the UPS battery?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "UPS battery"
+    },
+    "given": [
+      "UPS battery"
+    ],
+    "answer": {
+      "10": "$152",
+      "30": "$152",
+      "60": "$117",
+      "100": "$117"
+    },
+    "evidence_by_day": {
+      "10": [
+        "003.2"
+      ],
+      "30": [
+        "003.2"
+      ],
+      "60": [
+        "057.4"
+      ],
+      "100": [
+        "057.4"
+      ]
+    },
+    "evidence": [
+      "003.2",
+      "057.4"
+    ]
+  },
+  {
+    "id": "q09",
+    "kind": "changed",
+    "question": "How much is the case fan these days?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "case fan"
+    },
+    "given": [
+      "case fan"
+    ],
+    "answer": {
+      "10": "$42",
+      "30": "$42",
+      "60": "$42",
+      "100": "$29"
+    },
+    "evidence_by_day": {
+      "10": [
+        "004.1"
+      ],
+      "30": [
+        "015.4"
+      ],
+      "60": [
+        "051.2"
+      ],
+      "100": [
+        "084.3"
+      ]
+    },
+    "evidence": [
+      "004.1",
+      "015.4",
+      "051.2",
+      "084.3"
+    ]
+  },
+  {
+    "id": "q10",
+    "kind": "changed",
+    "question": "How much is the server case these days?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "server case"
+    },
+    "given": [
+      "server case"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "$161",
+      "60": "$161",
+      "100": "$202"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [
+        "026.4"
+      ],
+      "60": [
+        "054.3"
+      ],
+      "100": [
+        "095.1"
+      ]
+    },
+    "evidence": [
+      "026.4",
+      "054.3",
+      "095.1"
+    ]
+  },
+  {
+    "id": "q11",
+    "kind": "changed",
+    "question": "What is Tom's latest price for the 10G network card?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "price",
+      "part": "10G network card"
+    },
+    "given": [
+      "10G network card"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "$94",
+      "100": "$120"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [
+        "057.3"
+      ],
+      "100": [
+        "079.2"
+      ]
+    },
+    "evidence": [
+      "057.3",
+      "079.2"
+    ]
+  },
+  {
+    "id": "q12",
+    "kind": "thin",
+    "question": "What did Tom very nearly acquire as a temporary stand-in when his preferred model was missing from the shelves?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "oneoff",
+      "field": "stopgap"
+    },
+    "given": [],
+    "answer": {
+      "10": "a cheap clip-on cooler from the clearance bin",
+      "30": "a cheap clip-on cooler from the clearance bin",
+      "60": "a cheap clip-on cooler from the clearance bin",
+      "100": "a cheap clip-on cooler from the clearance bin"
+    },
+    "evidence_by_day": {
+      "10": [
+        "003.4"
+      ],
+      "30": [
+        "003.4"
+      ],
+      "60": [
+        "003.4"
+      ],
+      "100": [
+        "003.4"
+      ]
+    },
+    "evidence": [
+      "003.4"
+    ]
+  },
+  {
+    "id": "q13",
+    "kind": "thin",
+    "question": "Which piece of kit proved impossible to locate when Tom went looking early on?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "oneoff",
+      "field": "wanted"
+    },
+    "given": [],
+    "answer": {
+      "10": "CPU cooler",
+      "30": "CPU cooler",
+      "60": "CPU cooler",
+      "100": "CPU cooler"
+    },
+    "evidence_by_day": {
+      "10": [
+        "003.4"
+      ],
+      "30": [
+        "003.4"
+      ],
+      "60": [
+        "003.4"
+      ],
+      "100": [
+        "003.4"
+      ]
+    },
+    "evidence": [
+      "003.4"
+    ]
+  },
+  {
+    "id": "q14",
+    "kind": "thin",
+    "question": "Which smarter route did Tom pick rather than settling for the stand-in?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "oneoff",
+      "field": "idea"
+    },
+    "given": [],
+    "answer": {
+      "10": "borrow the spare tower cooler from the retired lab workstation",
+      "30": "borrow the spare tower cooler from the retired lab workstation",
+      "60": "borrow the spare tower cooler from the retired lab workstation",
+      "100": "borrow the spare tower cooler from the retired lab workstation"
+    },
+    "evidence_by_day": {
+      "10": [
+        "003.4"
+      ],
+      "30": [
+        "003.4"
+      ],
+      "60": [
+        "003.4"
+      ],
+      "100": [
+        "003.4"
+      ]
+    },
+    "evidence": [
+      "003.4"
+    ]
+  },
+  {
+    "id": "q15",
+    "kind": "thin",
+    "question": "Which retailer was lacking the sought-after piece?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "oneoff",
+      "field": "shop"
+    },
+    "given": [],
+    "answer": {
+      "10": "Nimbus Hardware",
+      "30": "Nimbus Hardware",
+      "60": "Nimbus Hardware",
+      "100": "Nimbus Hardware"
+    },
+    "evidence_by_day": {
+      "10": [
+        "003.4"
+      ],
+      "30": [
+        "003.4"
+      ],
+      "60": [
+        "003.4"
+      ],
+      "100": [
+        "003.4"
+      ]
+    },
+    "evidence": [
+      "003.4"
+    ]
+  },
+  {
+    "id": "q16",
+    "kind": "thin",
+    "question": "What did a salesperson recommend Tom prioritise when selecting memory?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "tip"
+    },
+    "given": [],
+    "answer": {
+      "10": "unknown",
+      "30": "ECC modules",
+      "60": "ECC modules",
+      "100": "ECC modules"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [
+        "025.2"
+      ],
+      "60": [
+        "025.2"
+      ],
+      "100": [
+        "025.2"
+      ]
+    },
+    "evidence": [
+      "025.2"
+    ]
+  },
+  {
+    "id": "q17",
+    "kind": "two-hop",
+    "question": "Who was the supplier of the item whose tag was reduced on day 14?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "drop_shop",
+      "part": "RAM kit",
+      "day": 14
+    },
+    "given": [],
+    "answer": {
+      "10": "unknown",
+      "30": "Pixel Parts",
+      "60": "Pixel Parts",
+      "100": "Pixel Parts"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [
+        "005.1",
+        "014.1"
+      ],
+      "60": [
+        "005.1",
+        "014.1"
+      ],
+      "100": [
+        "005.1",
+        "014.1"
+      ]
+    },
+    "evidence": [
+      "005.1",
+      "014.1"
+    ]
+  },
+  {
+    "id": "q18",
+    "kind": "two-hop",
+    "question": "Which vendor stocked the gear that became less pricey on day 43?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "drop_shop",
+      "part": "UPS battery",
+      "day": 43
+    },
+    "given": [],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "Circuit Alley",
+      "100": "Circuit Alley"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [
+        "003.2",
+        "043.4"
+      ],
+      "100": [
+        "003.2",
+        "043.4"
+      ]
+    },
+    "evidence": [
+      "003.2",
+      "043.4"
+    ]
+  },
+  {
+    "id": "q19",
+    "kind": "two-hop",
+    "question": "On day 76 a tracked item moved to a lower figure. From which seller?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "drop_shop",
+      "part": "case fan",
+      "day": 76
+    },
+    "given": [],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "Gadget Barn"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [],
+      "100": [
+        "004.1",
+        "076.2"
+      ]
+    },
+    "evidence": [
+      "004.1",
+      "076.2"
+    ]
+  },
+  {
+    "id": "q20",
+    "kind": "two-hop",
+    "question": "What is the going rate for the gear that comes from Mainframe Mart?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "shop_price",
+      "shop": "Mainframe Mart"
+    },
+    "given": [
+      "Mainframe Mart"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "$161",
+      "60": "$161",
+      "100": "$202"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [
+        "026.4"
+      ],
+      "60": [
+        "026.4",
+        "054.3"
+      ],
+      "100": [
+        "026.4",
+        "095.1"
+      ]
+    },
+    "evidence": [
+      "026.4",
+      "054.3",
+      "095.1"
+    ]
+  },
+  {
+    "id": "q21",
+    "kind": "two-hop",
+    "question": "What would Tom shell out at present for whatever TechHaven supplies?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "shop_price",
+      "shop": "TechHaven"
+    },
+    "given": [
+      "TechHaven"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "$94",
+      "100": "$120"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [
+        "043.1",
+        "057.3"
+      ],
+      "100": [
+        "043.1",
+        "079.2"
+      ]
+    },
+    "evidence": [
+      "043.1",
+      "057.3",
+      "079.2"
+    ]
+  },
+  {
+    "id": "q22",
+    "kind": "empty-priced",
+    "question": "How much does the power supply cost?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "unpriced"
+    },
+    "given": [
+      "power supply"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "unknown"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [
+        "019.3"
+      ],
+      "60": [
+        "019.3",
+        "038.3",
+        "053.2"
+      ],
+      "100": [
+        "019.3",
+        "038.3",
+        "053.2",
+        "069.3"
+      ]
+    },
+    "evidence": [
+      "019.3",
+      "038.3",
+      "053.2",
+      "069.3"
+    ]
+  },
+  {
+    "id": "q23",
+    "kind": "empty-priced",
+    "question": "Which shop sells the power supply, and for how much?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "unpriced"
+    },
+    "given": [
+      "power supply"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "unknown"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [
+        "019.3"
+      ],
+      "60": [
+        "019.3",
+        "038.3",
+        "053.2"
+      ],
+      "100": [
+        "019.3",
+        "038.3",
+        "053.2",
+        "069.3"
+      ]
+    },
+    "evidence": [
+      "019.3",
+      "038.3",
+      "053.2",
+      "069.3"
+    ]
+  },
+  {
+    "id": "q24",
+    "kind": "empty-absent",
+    "question": "How much was the AMD GPU?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "absent"
+    },
+    "given": [
+      "AMD GPU"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "unknown"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [],
+      "100": []
+    },
+    "evidence": []
+  },
+  {
+    "id": "q25",
+    "kind": "empty-absent",
+    "question": "What did Tom pay for the Radeon graphics card?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "absent"
+    },
+    "given": [
+      "Radeon graphics card"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "unknown"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [],
+      "100": []
+    },
+    "evidence": []
+  },
+  {
+    "id": "q26",
+    "kind": "empty-absent",
+    "question": "Which shop had the AMD graphics card at the lowest price?",
+    "ask_days": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "target": {
+      "t": "absent"
+    },
+    "given": [
+      "AMD graphics card"
+    ],
+    "answer": {
+      "10": "unknown",
+      "30": "unknown",
+      "60": "unknown",
+      "100": "unknown"
+    },
+    "evidence_by_day": {
+      "10": [],
+      "30": [],
+      "60": [],
+      "100": []
+    },
+    "evidence": []
+  }
+]

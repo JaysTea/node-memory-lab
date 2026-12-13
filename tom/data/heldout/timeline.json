@@ -1,0 +1,467 @@
+{
+  "life": "heldout",
+  "seed": 7,
+  "days": 100,
+  "ask_days": [
+    10,
+    30,
+    60,
+    100
+  ],
+  "builds_for": "Intel Xeon CPU",
+  "watched": [
+    "Intel Xeon CPU",
+    "memory module"
+  ],
+  "parts": [
+    {
+      "name": "Intel Xeon CPU",
+      "role": "watched",
+      "shop": "Praxis Tech",
+      "first_day": 1,
+      "prices": [
+        {
+          "price": 445,
+          "from": 1,
+          "until": 34
+        },
+        {
+          "price": 534,
+          "from": 35,
+          "until": 100
+        }
+      ]
+    },
+    {
+      "name": "memory module",
+      "role": "watched",
+      "shop": "Anvil Computers",
+      "first_day": 1,
+      "prices": [
+        {
+          "price": 195,
+          "from": 1,
+          "until": 23
+        },
+        {
+          "price": 221,
+          "from": 24,
+          "until": 77
+        },
+        {
+          "price": 172,
+          "from": 78,
+          "until": 100
+        }
+      ]
+    },
+    {
+      "name": "RAID card",
+      "role": "changed",
+      "shop": "Harbor Computing",
+      "first_day": 6,
+      "prices": [
+        {
+          "price": 199,
+          "from": 6,
+          "until": 53
+        },
+        {
+          "price": 143,
+          "from": 54,
+          "until": 79
+        },
+        {
+          "price": 168,
+          "from": 80,
+          "until": 100
+        }
+      ]
+    },
+    {
+      "name": "SAS cable",
+      "role": "changed",
+      "shop": "Northwind Supply",
+      "first_day": 2,
+      "prices": [
+        {
+          "price": 25,
+          "from": 2,
+          "until": 11
+        },
+        {
+          "price": 20,
+          "from": 12,
+          "until": 85
+        },
+        {
+          "price": 22,
+          "from": 86,
+          "until": 100
+        }
+      ],
+      "purchase_day": 87,
+      "purchase_price": 22
+    },
+    {
+      "name": "KVM switch",
+      "role": "changed",
+      "shop": "Silicon Alley",
+      "first_day": 4,
+      "prices": [
+        {
+          "price": 128,
+          "from": 4,
+          "until": 46
+        },
+        {
+          "price": 95,
+          "from": 47,
+          "until": 100
+        }
+      ]
+    },
+    {
+      "name": "SATA hard drive",
+      "role": "changed",
+      "shop": "ByteBazaar",
+      "first_day": 7,
+      "prices": [
+        {
+          "price": 122,
+          "from": 7,
+          "until": 22
+        },
+        {
+          "price": 97,
+          "from": 23,
+          "until": 100
+        }
+      ],
+      "purchase_day": 90,
+      "purchase_price": 97
+    },
+    {
+      "name": "USB boot stick",
+      "role": "changed",
+      "shop": "Lumen Direct",
+      "first_day": 5,
+      "prices": [
+        {
+          "price": 9,
+          "from": 5,
+          "until": 86
+        },
+        {
+          "price": 6,
+          "from": 87,
+          "until": 100
+        }
+      ],
+      "purchase_day": 93,
+      "purchase_price": 6
+    },
+    {
+      "name": "BMC module",
+      "role": "late",
+      "shop": "Cobalt Components",
+      "first_day": 27,
+      "prices": [
+        {
+          "price": 39,
+          "from": 27,
+          "until": 74
+        },
+        {
+          "price": 29,
+          "from": 75,
+          "until": 100
+        }
+      ],
+      "purchase_day": 82,
+      "purchase_price": 29
+    },
+    {
+      "name": "dust filter",
+      "role": "late",
+      "shop": "Quark Depot",
+      "first_day": 43,
+      "prices": [
+        {
+          "price": 10,
+          "from": 43,
+          "until": 84
+        },
+        {
+          "price": 6,
+          "from": 85,
+          "until": 100
+        }
+      ],
+      "purchase_day": 93,
+      "purchase_price": 6
+    }
+  ],
+  "oneoff": {
+    "day": 3,
+    "part": "RAID card",
+    "shop": "Harbor Computing",
+    "stopgap": "a two-port add-in controller from the discount shelf",
+    "idea": "lean on the motherboard's built-in software mirroring"
+  },
+  "tip": {
+    "day": 39,
+    "part": "SATA hard drive",
+    "reco": "models with a five-year warranty",
+    "shop": "ByteBazaar"
+  },
+  "unpriced": {
+    "part": "rack shelf",
+    "mention_days": [
+      41,
+      63,
+      85,
+      94
+    ]
+  },
+  "absent": {
+    "labels": [
+      "AMD EPYC CPU",
+      "Threadripper processor",
+      "AMD Ryzen CPU"
+    ],
+    "terms": [
+      "amd",
+      "epyc",
+      "ryzen",
+      "threadripper"
+    ]
+  },
+  "events": [
+    {
+      "day": 1,
+      "type": "first_price",
+      "part": "Intel Xeon CPU",
+      "shop": "Praxis Tech",
+      "price": 445
+    },
+    {
+      "day": 1,
+      "type": "first_price",
+      "part": "memory module",
+      "shop": "Anvil Computers",
+      "price": 195
+    },
+    {
+      "day": 2,
+      "type": "first_price",
+      "part": "SAS cable",
+      "shop": "Northwind Supply",
+      "price": 25
+    },
+    {
+      "day": 3,
+      "type": "decision",
+      "choice": "lean on the motherboard's built-in software mirroring"
+    },
+    {
+      "day": 3,
+      "type": "out_of_stock",
+      "part": "RAID card",
+      "shop": "Harbor Computing"
+    },
+    {
+      "day": 3,
+      "type": "stopgap_considered_rejected",
+      "item": "a two-port add-in controller from the discount shelf"
+    },
+    {
+      "day": 4,
+      "type": "first_price",
+      "part": "KVM switch",
+      "shop": "Silicon Alley",
+      "price": 128
+    },
+    {
+      "day": 5,
+      "type": "first_price",
+      "part": "USB boot stick",
+      "shop": "Lumen Direct",
+      "price": 9
+    },
+    {
+      "day": 6,
+      "type": "first_price",
+      "part": "RAID card",
+      "shop": "Harbor Computing",
+      "price": 199
+    },
+    {
+      "day": 7,
+      "type": "first_price",
+      "part": "SATA hard drive",
+      "shop": "ByteBazaar",
+      "price": 122
+    },
+    {
+      "day": 12,
+      "type": "price_change",
+      "part": "SAS cable",
+      "old": 25,
+      "price": 20
+    },
+    {
+      "day": 23,
+      "type": "price_change",
+      "part": "SATA hard drive",
+      "old": 122,
+      "price": 97
+    },
+    {
+      "day": 24,
+      "type": "price_change",
+      "part": "memory module",
+      "old": 195,
+      "price": 221
+    },
+    {
+      "day": 27,
+      "type": "first_price",
+      "part": "BMC module",
+      "shop": "Cobalt Components",
+      "price": 39
+    },
+    {
+      "day": 35,
+      "type": "price_change",
+      "part": "Intel Xeon CPU",
+      "old": 445,
+      "price": 534
+    },
+    {
+      "day": 39,
+      "type": "shop_tip",
+      "part": "SATA hard drive",
+      "reco": "models with a five-year warranty",
+      "shop": "ByteBazaar"
+    },
+    {
+      "day": 41,
+      "type": "mentioned_never_priced",
+      "part": "rack shelf"
+    },
+    {
+      "day": 43,
+      "type": "first_price",
+      "part": "dust filter",
+      "shop": "Quark Depot",
+      "price": 10
+    },
+    {
+      "day": 47,
+      "type": "price_change",
+      "part": "KVM switch",
+      "old": 128,
+      "price": 95
+    },
+    {
+      "day": 54,
+      "type": "price_change",
+      "part": "RAID card",
+      "old": 199,
+      "price": 143
+    },
+    {
+      "day": 63,
+      "type": "mentioned_never_priced",
+      "part": "rack shelf"
+    },
+    {
+      "day": 75,
+      "type": "price_change",
+      "part": "BMC module",
+      "old": 39,
+      "price": 29
+    },
+    {
+      "day": 78,
+      "type": "price_change",
+      "part": "memory module",
+      "old": 221,
+      "price": 172
+    },
+    {
+      "day": 80,
+      "type": "price_change",
+      "part": "RAID card",
+      "old": 143,
+      "price": 168
+    },
+    {
+      "day": 82,
+      "type": "purchase",
+      "part": "BMC module",
+      "shop": "Cobalt Components",
+      "price": 29
+    },
+    {
+      "day": 85,
+      "type": "mentioned_never_priced",
+      "part": "rack shelf"
+    },
+    {
+      "day": 85,
+      "type": "price_change",
+      "part": "dust filter",
+      "old": 10,
+      "price": 6
+    },
+    {
+      "day": 86,
+      "type": "price_change",
+      "part": "SAS cable",
+      "old": 20,
+      "price": 22
+    },
+    {
+      "day": 87,
+      "type": "price_change",
+      "part": "USB boot stick",
+      "old": 9,
+      "price": 6
+    },
+    {
+      "day": 87,
+      "type": "purchase",
+      "part": "SAS cable",
+      "shop": "Northwind Supply",
+      "price": 22
+    },
+    {
+      "day": 90,
+      "type": "purchase",
+      "part": "SATA hard drive",
+      "shop": "ByteBazaar",
+      "price": 97
+    },
+    {
+      "day": 93,
+      "type": "purchase",
+      "part": "dust filter",
+      "shop": "Quark Depot",
+      "price": 6
+    },
+    {
+      "day": 93,
+      "type": "purchase",
+      "part": "USB boot stick",
+      "shop": "Lumen Direct",
+      "price": 6
+    },
+    {
+      "day": 94,
+      "type": "mentioned_never_priced",
+      "part": "rack shelf"
+    }
+  ]
+}

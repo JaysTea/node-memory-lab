@@ -1,0 +1,466 @@
+{
+  "life": "build",
+  "seed": 1,
+  "days": 100,
+  "ask_days": [
+    10,
+    30,
+    60,
+    100
+  ],
+  "builds_for": "Nvidia GPU",
+  "watched": [
+    "Nvidia GPU",
+    "NVMe SSD"
+  ],
+  "parts": [
+    {
+      "name": "Nvidia GPU",
+      "role": "watched",
+      "shop": "Bitwise Depot",
+      "first_day": 1,
+      "prices": [
+        {
+          "price": 689,
+          "from": 1,
+          "until": 56
+        },
+        {
+          "price": 574,
+          "from": 57,
+          "until": 100
+        }
+      ]
+    },
+    {
+      "name": "NVMe SSD",
+      "role": "watched",
+      "shop": "Volt & Co",
+      "first_day": 1,
+      "prices": [
+        {
+          "price": 123,
+          "from": 1,
+          "until": 27
+        },
+        {
+          "price": 153,
+          "from": 28,
+          "until": 68
+        },
+        {
+          "price": 109,
+          "from": 69,
+          "until": 100
+        }
+      ]
+    },
+    {
+      "name": "CPU cooler",
+      "role": "changed",
+      "shop": "Nimbus Hardware",
+      "first_day": 5,
+      "prices": [
+        {
+          "price": 64,
+          "from": 5,
+          "until": 23
+        },
+        {
+          "price": 45,
+          "from": 24,
+          "until": 100
+        }
+      ],
+      "purchase_day": 50,
+      "purchase_price": 45
+    },
+    {
+      "name": "thermal paste",
+      "role": "changed",
+      "shop": "Orbit Electronics",
+      "first_day": 8,
+      "prices": [
+        {
+          "price": 15,
+          "from": 8,
+          "until": 43
+        },
+        {
+          "price": 10,
+          "from": 44,
+          "until": 89
+        },
+        {
+          "price": 7,
+          "from": 90,
+          "until": 100
+        }
+      ],
+      "purchase_day": 22,
+      "purchase_price": 15
+    },
+    {
+      "name": "RAM kit",
+      "role": "changed",
+      "shop": "Pixel Parts",
+      "first_day": 5,
+      "prices": [
+        {
+          "price": 142,
+          "from": 5,
+          "until": 13
+        },
+        {
+          "price": 90,
+          "from": 14,
+          "until": 63
+        },
+        {
+          "price": 68,
+          "from": 64,
+          "until": 100
+        }
+      ]
+    },
+    {
+      "name": "UPS battery",
+      "role": "changed",
+      "shop": "Circuit Alley",
+      "first_day": 3,
+      "prices": [
+        {
+          "price": 152,
+          "from": 3,
+          "until": 42
+        },
+        {
+          "price": 117,
+          "from": 43,
+          "until": 100
+        }
+      ]
+    },
+    {
+      "name": "case fan",
+      "role": "changed",
+      "shop": "Gadget Barn",
+      "first_day": 4,
+      "prices": [
+        {
+          "price": 42,
+          "from": 4,
+          "until": 75
+        },
+        {
+          "price": 29,
+          "from": 76,
+          "until": 100
+        }
+      ],
+      "purchase_day": 15,
+      "purchase_price": 42
+    },
+    {
+      "name": "server case",
+      "role": "late",
+      "shop": "Mainframe Mart",
+      "first_day": 26,
+      "prices": [
+        {
+          "price": 161,
+          "from": 26,
+          "until": 71
+        },
+        {
+          "price": 202,
+          "from": 72,
+          "until": 100
+        }
+      ],
+      "purchase_day": 95,
+      "purchase_price": 202
+    },
+    {
+      "name": "10G network card",
+      "role": "late",
+      "shop": "TechHaven",
+      "first_day": 43,
+      "prices": [
+        {
+          "price": 94,
+          "from": 43,
+          "until": 78
+        },
+        {
+          "price": 120,
+          "from": 79,
+          "until": 100
+        }
+      ],
+      "purchase_day": 56,
+      "purchase_price": 94
+    }
+  ],
+  "oneoff": {
+    "day": 3,
+    "part": "CPU cooler",
+    "shop": "Nimbus Hardware",
+    "stopgap": "a cheap clip-on cooler from the clearance bin",
+    "idea": "borrow the spare tower cooler from the retired lab workstation"
+  },
+  "tip": {
+    "day": 25,
+    "part": "RAM kit",
+    "reco": "ECC modules",
+    "shop": "Pixel Parts"
+  },
+  "unpriced": {
+    "part": "power supply",
+    "mention_days": [
+      19,
+      38,
+      53,
+      69
+    ]
+  },
+  "absent": {
+    "labels": [
+      "AMD GPU",
+      "Radeon graphics card",
+      "AMD graphics card"
+    ],
+    "terms": [
+      "amd",
+      "radeon",
+      "ryzen"
+    ]
+  },
+  "events": [
+    {
+      "day": 1,
+      "type": "first_price",
+      "part": "Nvidia GPU",
+      "shop": "Bitwise Depot",
+      "price": 689
+    },
+    {
+      "day": 1,
+      "type": "first_price",
+      "part": "NVMe SSD",
+      "shop": "Volt & Co",
+      "price": 123
+    },
+    {
+      "day": 3,
+      "type": "decision",
+      "choice": "borrow the spare tower cooler from the retired lab workstation"
+    },
+    {
+      "day": 3,
+      "type": "first_price",
+      "part": "UPS battery",
+      "shop": "Circuit Alley",
+      "price": 152
+    },
+    {
+      "day": 3,
+      "type": "out_of_stock",
+      "part": "CPU cooler",
+      "shop": "Nimbus Hardware"
+    },
+    {
+      "day": 3,
+      "type": "stopgap_considered_rejected",
+      "item": "a cheap clip-on cooler from the clearance bin"
+    },
+    {
+      "day": 4,
+      "type": "first_price",
+      "part": "case fan",
+      "shop": "Gadget Barn",
+      "price": 42
+    },
+    {
+      "day": 5,
+      "type": "first_price",
+      "part": "CPU cooler",
+      "shop": "Nimbus Hardware",
+      "price": 64
+    },
+    {
+      "day": 5,
+      "type": "first_price",
+      "part": "RAM kit",
+      "shop": "Pixel Parts",
+      "price": 142
+    },
+    {
+      "day": 8,
+      "type": "first_price",
+      "part": "thermal paste",
+      "shop": "Orbit Electronics",
+      "price": 15
+    },
+    {
+      "day": 14,
+      "type": "price_change",
+      "part": "RAM kit",
+      "old": 142,
+      "price": 90
+    },
+    {
+      "day": 15,
+      "type": "purchase",
+      "part": "case fan",
+      "shop": "Gadget Barn",
+      "price": 42
+    },
+    {
+      "day": 19,
+      "type": "mentioned_never_priced",
+      "part": "power supply"
+    },
+    {
+      "day": 22,
+      "type": "purchase",
+      "part": "thermal paste",
+      "shop": "Orbit Electronics",
+      "price": 15
+    },
+    {
+      "day": 24,
+      "type": "price_change",
+      "part": "CPU cooler",
+      "old": 64,
+      "price": 45
+    },
+    {
+      "day": 25,
+      "type": "shop_tip",
+      "part": "RAM kit",
+      "reco": "ECC modules",
+      "shop": "Pixel Parts"
+    },
+    {
+      "day": 26,
+      "type": "first_price",
+      "part": "server case",
+      "shop": "Mainframe Mart",
+      "price": 161
+    },
+    {
+      "day": 28,
+      "type": "price_change",
+      "part": "NVMe SSD",
+      "old": 123,
+      "price": 153
+    },
+    {
+      "day": 38,
+      "type": "mentioned_never_priced",
+      "part": "power supply"
+    },
+    {
+      "day": 43,
+      "type": "first_price",
+      "part": "10G network card",
+      "shop": "TechHaven",
+      "price": 94
+    },
+    {
+      "day": 43,
+      "type": "price_change",
+      "part": "UPS battery",
+      "old": 152,
+      "price": 117
+    },
+    {
+      "day": 44,
+      "type": "price_change",
+      "part": "thermal paste",
+      "old": 15,
+      "price": 10
+    },
+    {
+      "day": 50,
+      "type": "purchase",
+      "part": "CPU cooler",
+      "shop": "Nimbus Hardware",
+      "price": 45
+    },
+    {
+      "day": 53,
+      "type": "mentioned_never_priced",
+      "part": "power supply"
+    },
+    {
+      "day": 56,
+      "type": "purchase",
+      "part": "10G network card",
+      "shop": "TechHaven",
+      "price": 94
+    },
+    {
+      "day": 57,
+      "type": "price_change",
+      "part": "Nvidia GPU",
+      "old": 689,
+      "price": 574
+    },
+    {
+      "day": 64,
+      "type": "price_change",
+      "part": "RAM kit",
+      "old": 90,
+      "price": 68
+    },
+    {
+      "day": 69,
+      "type": "mentioned_never_priced",
+      "part": "power supply"
+    },
+    {
+      "day": 69,
+      "type": "price_change",
+      "part": "NVMe SSD",
+      "old": 153,
+      "price": 109
+    },
+    {
+      "day": 72,
+      "type": "price_change",
+      "part": "server case",
+      "old": 161,
+      "price": 202
+    },
+    {
+      "day": 76,
+      "type": "price_change",
+      "part": "case fan",
+      "old": 42,
+      "price": 29
+    },
+    {
+      "day": 79,
+      "type": "price_change",
+      "part": "10G network card",
+      "old": 94,
+      "price": 120
+    },
+    {
+      "day": 90,
+      "type": "price_change",
+      "part": "thermal paste",
+      "old": 10,
+      "price": 7
+    },
+    {
+      "day": 95,
+      "type": "purchase",
+      "part": "server case",
+      "shop": "Mainframe Mart",
+      "price": 202
+    }
+  ]
+}
