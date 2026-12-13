@@ -34,7 +34,7 @@ class Node:
 
 #Designed to have no direction
 class Link:
-    def __init__(self,node1, node2):
+    def __init__(self,node1, node2, link_weight = 0.5):
         self.node_pair = (node1,node2)
 
         # Give append itself to the nodes but give a unique index?
@@ -45,7 +45,7 @@ class Link:
         
 
     def get_connected_node(self, node):
-        find_index = math.abs(1 - self.node_pair.index(node))
+        find_index = abs(1 - self.node_pair.index(node))
         return self.node_pair[find_index]
 
     def decay(self):
@@ -89,7 +89,7 @@ class NodeMemory:
         return 1 / base;
 
     # Check node and correlation with exisiting nodes
-    def correlationLink(self, new_node, correlation_min = 0.3):
+    def correlationLink(self, new_node, correlation_min = 0.5):
         # If it is the first, don't bother, leave its link empty.
         if (not len(self.node_list) == 0):
             # Now there are links, we loop first to see the highest correlation and store the node at the same time.
@@ -131,7 +131,7 @@ class NodeMemory:
                 else:
                     for node in self.node_list:
                         if (len(node.link_list) == 1):
-                            Link(node,new_node)
+                            Link(node,new_node,0.1)
                             break
 
     # Best match of the question
@@ -165,12 +165,36 @@ class NodeMemory:
 
     # read from file
 
+# --- viewer export (added by Fabi at his request, 13 Dec): writes view/graph.json for view/graph.html ---
+# It only READS the memory: node ids are positions in node_list, each link is written once.
+def export_graph(node_memory, texts, path="view/graph.json", label=""):
+    import json
+    index = {id(node): i for i, node in enumerate(node_memory.node_list)}
+    nodes = [{"id": i, "text": texts[i] if i < len(texts) else "", "links": len(node.link_list)}
+             for i, node in enumerate(node_memory.node_list)]
+    seen, links = set(), []
+    for node in node_memory.node_list:
+        for link in node.link_list:
+            if id(link) in seen:
+                continue
+            seen.add(id(link))
+            a, b = link.node_pair
+            if id(a) in index and id(b) in index:
+                links.append({"a": index[id(a)], "b": index[id(b)], "w": round(link.weight, 4),
+                              "shared words": sorted(a.words & b.words)})
+    with open(path, "w") as f:
+        json.dump({"label": label, "nodes": nodes, "links": links}, f, indent=1)
+    print("Wrote {0}: {1} nodes, {2} links".format(path, len(nodes), len(links)))
+
 def main():
     dataset = data("notes.txt")
     print ("Added {0} lines\n".format(len(dataset)))
 
     print ("Creating Node Memory")
     node_memory = NodeMemory(dataset)
+
+    # for the viewer (view/graph.html)
+    export_graph(node_memory, dataset, label="notes.txt, his first linking rule")
 
     #print(nodeMemory.node_list[-1].words)
     for node in node_memory.node_list:
