@@ -1,18 +1,20 @@
 import string
+import math
 
 def data(filename):
     with open(filename) as f:
-        dataList = []
+        data_list = []
         for line in f:
-            dataList.append(line.strip('\n'))
+            data_list.append(line.strip('\n'))
 
-        return dataList
+        return data_list
     
 class Node:
     def __init__(self, line):
         self.words = set()
         self.date_in = 0
         self.date_out = 0
+        self.link_list = []
         words = self.createWordSet(line)
 
     def createWordSet(self, line):
@@ -30,6 +32,28 @@ class Node:
             else: 
                 self.words.add(word)
 
+#Designed to have no direction
+class Link:
+    def __init__(self,node1, node2):
+        self.node_pair = (node1,node2)
+
+        # Give append itself to the nodes but give a unique index?
+        node1.link_list.append(self)
+        node2.link_list.append(self)
+
+        self.weight = 0.5
+        
+
+    def get_connected_node(self, node):
+        find_index = math.abs(1 - self.node_pair.index(node))
+        return self.node_pair[find_index]
+
+    def decay(self):
+        self.weight = self.weight * 0.95
+
+    def strengthen(self):
+        self.weight += (1 - self.weight) * 0.2
+
 class NodeMemory:
     def __init__(self, data_list):
         self.word_dict = {}
@@ -45,6 +69,10 @@ class NodeMemory:
                 self.word_dict[word] += 1
             else:
                 self.word_dict[word] = 1
+
+        # check its correlation and add linkage
+        self.correlationLink (new_node)
+
         return new_node
 
     # Use add node to add to node_list
@@ -60,6 +88,53 @@ class NodeMemory:
 
         return 1 / base;
 
+    # Check node and correlation with exisiting nodes
+    def correlationLink(self, new_node, correlation_min = 0.3):
+        # If it is the first, don't bother, leave its link empty.
+        if (not len(self.node_list) == 0):
+            # Now there are links, we loop first to see the highest correlation and store the node at the same time.
+            best_correlation = correlation_min
+
+            #reset to 0 once a new higher score is found
+            list_of_similar_correlation = []
+
+            for node in self.node_list:
+                match_score = 0
+
+                # Calculate the node correlation
+                for word in node.words & new_node.words:
+                    match_score += self.weight(word)
+
+                # Now we will be checking if the calculated correlation is similar or more.
+                # We always take more, if the same we will add to the list
+                if (match_score > best_correlation):
+                    list_of_similar_correlation.clear()
+                    list_of_similar_correlation.append(node)
+                    best_correlation = match_score
+
+                elif (math.isclose(match_score,best_correlation)):
+                    list_of_similar_correlation.append(node)
+
+            # Now we have a list of nodes that are correlated with existing nodes.
+            if (len(list_of_similar_correlation) != 0):
+                for node in list_of_similar_correlation:
+                    Link(node,new_node)
+
+            # If no correlated, it will find a node with the least links
+            else:
+                # If memory only has one node right now then we just link the 2 at 0.5
+                if (len(self.node_list) == 1):
+                    current_node = self.node_list[0]
+                    Link(current_node,new_node)
+
+                #just find the first node with 1 link
+                else:
+                    for node in self.node_list:
+                        if (len(node.link_list) == 1):
+                            Link(node,new_node)
+                            break
+
+    # Best match of the question
     def getBestMatch(self, line, bestmatch=3):
         # Split into words || Actually we can this into a node as well,
         # that way we can save this as something to be consolidated as well?
