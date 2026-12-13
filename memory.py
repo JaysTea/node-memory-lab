@@ -41,7 +41,7 @@ class Link:
         node1.link_list.append(self)
         node2.link_list.append(self)
 
-        self.weight = 0.5
+        self.weight = link_weight
         
 
     def get_connected_node(self, node):
