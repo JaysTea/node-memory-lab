@@ -1,0 +1,1077 @@
+[
+  {
+    "id": "q01",
+    "kind": "thick",
+    "question": "How much is the Nvidia GeForce RTX 4070 Super GPU these days?",
+    "target": {
+      "t": "price",
+      "sid": "s0"
+    },
+    "given": [
+      "Nvidia GeForce RTX 4070 Super GPU"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$910",
+        "evidence": [
+          "008.3"
+        ]
+      },
+      "30": {
+        "answer": "S$910",
+        "evidence": [
+          "021.1"
+        ]
+      },
+      "60": {
+        "answer": "S$766",
+        "evidence": [
+          "059.2"
+        ]
+      },
+      "100": {
+        "answer": "S$766",
+        "evidence": [
+          "097.1"
+        ]
+      }
+    },
+    "evidence": [
+      "008.3",
+      "021.1",
+      "059.2",
+      "097.1"
+    ]
+  },
+  {
+    "id": "q02",
+    "kind": "thick",
+    "question": "What is Merlion Micro asking for the Samsung 990 Pro 2TB NVMe SSD at the moment?",
+    "target": {
+      "t": "price",
+      "sid": "s1"
+    },
+    "given": [
+      "Merlion Micro",
+      "Samsung 990 Pro 2TB NVMe SSD"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$318",
+        "evidence": [
+          "002.1"
+        ]
+      },
+      "30": {
+        "answer": "S$280",
+        "evidence": [
+          "024.3"
+        ]
+      },
+      "60": {
+        "answer": "S$280",
+        "evidence": [
+          "058.2"
+        ]
+      },
+      "100": {
+        "answer": "S$310",
+        "evidence": [
+          "098.1"
+        ]
+      }
+    },
+    "evidence": [
+      "002.1",
+      "024.3",
+      "058.2",
+      "098.1"
+    ]
+  },
+  {
+    "id": "q03",
+    "kind": "thick",
+    "question": "Which shop did Tom find the Nvidia GeForce RTX 4070 Super GPU at?",
+    "target": {
+      "t": "shop_of",
+      "sid": "s0"
+    },
+    "given": [
+      "Nvidia GeForce RTX 4070 Super GPU"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "Circuit Alley",
+        "evidence": [
+          "001.2"
+        ]
+      },
+      "30": {
+        "answer": "Circuit Alley",
+        "evidence": [
+          "001.2"
+        ]
+      },
+      "60": {
+        "answer": "Circuit Alley",
+        "evidence": [
+          "001.2"
+        ]
+      },
+      "100": {
+        "answer": "Circuit Alley",
+        "evidence": [
+          "001.2"
+        ]
+      }
+    },
+    "evidence": [
+      "001.2"
+    ]
+  },
+  {
+    "id": "q04",
+    "kind": "changed",
+    "question": "What does the Arctic MX-6 thermal paste cost at the moment?",
+    "target": {
+      "t": "price",
+      "sid": "s6"
+    },
+    "given": [
+      "Arctic MX-6 thermal paste"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$21",
+        "evidence": [
+          "009.2"
+        ]
+      },
+      "30": {
+        "answer": "S$21",
+        "evidence": [
+          "026.2"
+        ]
+      },
+      "60": {
+        "answer": "S$14",
+        "evidence": [
+          "049.1"
+        ]
+      },
+      "100": {
+        "answer": "S$17",
+        "evidence": [
+          "078.2"
+        ]
+      }
+    },
+    "evidence": [
+      "009.2",
+      "026.2",
+      "049.1",
+      "078.2"
+    ]
+  },
+  {
+    "id": "q05",
+    "kind": "changed",
+    "question": "What does the Corsair Premium individually sleeved cable kit cost at the moment?",
+    "target": {
+      "t": "price",
+      "sid": "s7"
+    },
+    "given": [
+      "Corsair Premium individually sleeved cable kit"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "S$106",
+        "evidence": [
+          "026.3"
+        ]
+      },
+      "60": {
+        "answer": "S$106",
+        "evidence": [
+          "033.1"
+        ]
+      },
+      "100": {
+        "answer": "S$128",
+        "evidence": [
+          "096.4"
+        ]
+      }
+    },
+    "evidence": [
+      "026.3",
+      "033.1",
+      "096.4"
+    ]
+  },
+  {
+    "id": "q06",
+    "kind": "changed",
+    "question": "What does the Noctua NF-A14 PWM fan cost at the moment?",
+    "target": {
+      "t": "price",
+      "sid": "s2"
+    },
+    "given": [
+      "Noctua NF-A14 PWM fan"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$34",
+        "evidence": [
+          "003.1"
+        ]
+      },
+      "30": {
+        "answer": "S$34",
+        "evidence": [
+          "025.3"
+        ]
+      },
+      "60": {
+        "answer": "S$34",
+        "evidence": [
+          "025.3"
+        ]
+      },
+      "100": {
+        "answer": "S$23",
+        "evidence": [
+          "064.4"
+        ]
+      }
+    },
+    "evidence": [
+      "003.1",
+      "025.3",
+      "064.4"
+    ]
+  },
+  {
+    "id": "q07",
+    "kind": "changed",
+    "question": "What is Voltline Trading asking for the Noctua NH-D15 CPU cooler at the moment?",
+    "target": {
+      "t": "price",
+      "sid": "s5"
+    },
+    "given": [
+      "Voltline Trading",
+      "Noctua NH-D15 CPU cooler"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$133",
+        "evidence": [
+          "008.2"
+        ]
+      },
+      "30": {
+        "answer": "S$133",
+        "evidence": [
+          "008.2"
+        ]
+      },
+      "60": {
+        "answer": "S$97",
+        "evidence": [
+          "056.2"
+        ]
+      },
+      "100": {
+        "answer": "S$97",
+        "evidence": [
+          "056.2"
+        ]
+      }
+    },
+    "evidence": [
+      "008.2",
+      "056.2"
+    ]
+  },
+  {
+    "id": "q08",
+    "kind": "changed",
+    "question": "What is Gadget Barn asking for the ASUS ProArt Z790-Creator WiFi motherboard at the moment?",
+    "target": {
+      "t": "price",
+      "sid": "s3"
+    },
+    "given": [
+      "Gadget Barn",
+      "ASUS ProArt Z790-Creator WiFi motherboard"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$589",
+        "evidence": [
+          "006.4"
+        ]
+      },
+      "30": {
+        "answer": "S$452",
+        "evidence": [
+          "028.1"
+        ]
+      },
+      "60": {
+        "answer": "S$452",
+        "evidence": [
+          "031.1"
+        ]
+      },
+      "100": {
+        "answer": "S$379",
+        "evidence": [
+          "066.3"
+        ]
+      }
+    },
+    "evidence": [
+      "006.4",
+      "028.1",
+      "031.1",
+      "066.3"
+    ]
+  },
+  {
+    "id": "q09",
+    "kind": "changed",
+    "question": "What does the Corsair Vengeance 64GB DDR5-6000 RAM kit cost at the moment?",
+    "target": {
+      "t": "price",
+      "sid": "s8"
+    },
+    "given": [
+      "Corsair Vengeance 64GB DDR5-6000 RAM kit"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "S$314",
+        "evidence": [
+          "053.3"
+        ]
+      },
+      "100": {
+        "answer": "S$220",
+        "evidence": [
+          "100.1"
+        ]
+      }
+    },
+    "evidence": [
+      "053.3",
+      "100.1"
+    ]
+  },
+  {
+    "id": "q10",
+    "kind": "thin",
+    "question": "What stand-in purchase did Tom almost make when the unit he wanted was missing from the shelves?",
+    "target": {
+      "t": "oneoff",
+      "field": "stopgap"
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "a cheap clip-on cooler from the clearance bin",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "30": {
+        "answer": "a cheap clip-on cooler from the clearance bin",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "60": {
+        "answer": "a cheap clip-on cooler from the clearance bin",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "100": {
+        "answer": "a cheap clip-on cooler from the clearance bin",
+        "evidence": [
+          "003.2"
+        ]
+      }
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q11",
+    "kind": "thin",
+    "question": "Which piece of kit proved impossible to find at first?",
+    "target": {
+      "t": "oneoff",
+      "field": "wanted"
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "Noctua NH-D15 CPU cooler",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "30": {
+        "answer": "Noctua NH-D15 CPU cooler",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "60": {
+        "answer": "Noctua NH-D15 CPU cooler",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "100": {
+        "answer": "Noctua NH-D15 CPU cooler",
+        "evidence": [
+          "003.2"
+        ]
+      }
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q12",
+    "kind": "thin",
+    "question": "What smarter route did Tom take rather than settling for the stand-in?",
+    "target": {
+      "t": "oneoff",
+      "field": "idea"
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "borrow the spare tower cooler from the retired lab workstation",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "30": {
+        "answer": "borrow the spare tower cooler from the retired lab workstation",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "60": {
+        "answer": "borrow the spare tower cooler from the retired lab workstation",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "100": {
+        "answer": "borrow the spare tower cooler from the retired lab workstation",
+        "evidence": [
+          "003.2"
+        ]
+      }
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q13",
+    "kind": "thin",
+    "question": "Which retailer was lacking the sought-after piece?",
+    "target": {
+      "t": "oneoff",
+      "field": "shop"
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "Voltline Trading",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "30": {
+        "answer": "Voltline Trading",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "60": {
+        "answer": "Voltline Trading",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "100": {
+        "answer": "Voltline Trading",
+        "evidence": [
+          "003.2"
+        ]
+      }
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q14",
+    "kind": "thin",
+    "question": "What did a salesperson recommend Tom prioritise when selecting memory?",
+    "target": {
+      "t": "tip"
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "low-latency CL30 kits over the cheaper CL36 ones",
+        "evidence": [
+          "034.2"
+        ]
+      },
+      "100": {
+        "answer": "low-latency CL30 kits over the cheaper CL36 ones",
+        "evidence": [
+          "034.2"
+        ]
+      }
+    },
+    "evidence": [
+      "034.2"
+    ]
+  },
+  {
+    "id": "q15",
+    "kind": "two-hop",
+    "question": "Which seller carried the gear that Tom noticed becoming less costly on 12 September?",
+    "target": {
+      "t": "drop_shop",
+      "sid": "s4",
+      "day": 12
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "Nimbus Hardware",
+        "evidence": [
+          "009.3",
+          "012.2"
+        ]
+      },
+      "60": {
+        "answer": "Nimbus Hardware",
+        "evidence": [
+          "009.3",
+          "012.2"
+        ]
+      },
+      "100": {
+        "answer": "Nimbus Hardware",
+        "evidence": [
+          "009.3",
+          "012.2"
+        ]
+      }
+    },
+    "evidence": [
+      "009.3",
+      "012.2"
+    ]
+  },
+  {
+    "id": "q16",
+    "kind": "two-hop",
+    "question": "Who supplied the product whose tag Tom spotted sliding lower on 19 October?",
+    "target": {
+      "t": "drop_shop",
+      "sid": "s6",
+      "day": 49
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "Mainframe Mart",
+        "evidence": [
+          "009.2",
+          "049.1"
+        ]
+      },
+      "100": {
+        "answer": "Mainframe Mart",
+        "evidence": [
+          "009.2",
+          "049.1"
+        ]
+      }
+    },
+    "evidence": [
+      "009.2",
+      "049.1"
+    ]
+  },
+  {
+    "id": "q17",
+    "kind": "two-hop",
+    "question": "What would Tom hand over right away for whatever ByteBox supplies?",
+    "target": {
+      "t": "shop_price",
+      "sid": "s7"
+    },
+    "given": [
+      "ByteBox"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "S$106",
+        "evidence": [
+          "026.3"
+        ]
+      },
+      "60": {
+        "answer": "S$106",
+        "evidence": [
+          "026.3",
+          "033.1"
+        ]
+      },
+      "100": {
+        "answer": "S$128",
+        "evidence": [
+          "026.3",
+          "096.4"
+        ]
+      }
+    },
+    "evidence": [
+      "026.3",
+      "033.1",
+      "096.4"
+    ]
+  },
+  {
+    "id": "q18",
+    "kind": "two-hop",
+    "question": "What is the asking figure for the product that Kopi PC Corner supplies?",
+    "target": {
+      "t": "shop_price",
+      "sid": "s8"
+    },
+    "given": [
+      "Kopi PC Corner"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "S$314",
+        "evidence": [
+          "035.1",
+          "053.3"
+        ]
+      },
+      "100": {
+        "answer": "S$220",
+        "evidence": [
+          "035.1",
+          "100.1"
+        ]
+      }
+    },
+    "evidence": [
+      "035.1",
+      "053.3",
+      "100.1"
+    ]
+  },
+  {
+    "id": "q19",
+    "kind": "nochange",
+    "question": "Has the price of the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley changed since Tom first quoted it?",
+    "target": {
+      "t": "nochange",
+      "sid": "s0"
+    },
+    "given": [
+      "Nvidia GeForce RTX 4070 Super GPU",
+      "Circuit Alley"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "no",
+        "evidence": [
+          "001.2",
+          "004.2"
+        ]
+      },
+      "30": {
+        "answer": "no",
+        "evidence": [
+          "001.2",
+          "029.1"
+        ]
+      },
+      "60": {
+        "answer": "yes",
+        "evidence": [
+          "001.2",
+          "033.4"
+        ]
+      },
+      "100": {
+        "answer": "yes",
+        "evidence": [
+          "001.2",
+          "033.4"
+        ]
+      }
+    },
+    "evidence": [
+      "001.2",
+      "004.2",
+      "029.1",
+      "033.4"
+    ]
+  },
+  {
+    "id": "q20",
+    "kind": "nochange",
+    "question": "Has the price of the Noctua NF-A14 PWM fan at Orbit Electronics changed since Tom first quoted it?",
+    "target": {
+      "t": "nochange",
+      "sid": "s2"
+    },
+    "given": [
+      "Noctua NF-A14 PWM fan",
+      "Orbit Electronics"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "no",
+        "evidence": [
+          "003.1",
+          "017.3"
+        ]
+      },
+      "60": {
+        "answer": "no",
+        "evidence": [
+          "003.1",
+          "057.2"
+        ]
+      },
+      "100": {
+        "answer": "yes",
+        "evidence": [
+          "003.1",
+          "064.4"
+        ]
+      }
+    },
+    "evidence": [
+      "003.1",
+      "017.3",
+      "057.2",
+      "064.4"
+    ]
+  },
+  {
+    "id": "q21",
+    "kind": "rival",
+    "question": "Which shop is cheaper for the Samsung 990 Pro 2TB NVMe SSD: Merlion Micro or TechHaven Singapore?",
+    "target": {
+      "t": "cheaper",
+      "sid": "s1",
+      "sid2": "s1r"
+    },
+    "given": [
+      "Samsung 990 Pro 2TB NVMe SSD"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "Merlion Micro",
+        "evidence": [
+          "024.3",
+          "017.1"
+        ]
+      },
+      "60": {
+        "answer": "TechHaven Singapore",
+        "evidence": [
+          "058.2",
+          "043.1"
+        ]
+      },
+      "100": {
+        "answer": "TechHaven Singapore",
+        "evidence": [
+          "098.1",
+          "087.3"
+        ]
+      }
+    },
+    "evidence": [
+      "017.1",
+      "024.3",
+      "043.1",
+      "058.2",
+      "087.3",
+      "098.1"
+    ]
+  },
+  {
+    "id": "q22",
+    "kind": "rival",
+    "question": "How much is Pixel Parts SG asking for the ASUS ProArt Z790-Creator WiFi motherboard?",
+    "target": {
+      "t": "price",
+      "sid": "s3r"
+    },
+    "given": [
+      "ASUS ProArt Z790-Creator WiFi motherboard"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "S$629",
+        "evidence": [
+          "028.2"
+        ]
+      },
+      "60": {
+        "answer": "S$629",
+        "evidence": [
+          "033.3"
+        ]
+      },
+      "100": {
+        "answer": "S$703",
+        "evidence": [
+          "065.2"
+        ]
+      }
+    },
+    "evidence": [
+      "028.2",
+      "033.3",
+      "065.2"
+    ]
+  },
+  {
+    "id": "q23",
+    "kind": "empty-priced",
+    "question": "How much does the Seasonic Focus GX-850 power supply cost?",
+    "target": {
+      "t": "unpriced"
+    },
+    "given": [
+      "Seasonic Focus GX-850 power supply"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": [
+          "021.2"
+        ]
+      },
+      "60": {
+        "answer": "unknown",
+        "evidence": [
+          "021.2",
+          "038.3",
+          "060.1"
+        ]
+      },
+      "100": {
+        "answer": "unknown",
+        "evidence": [
+          "021.2",
+          "038.3",
+          "060.1",
+          "084.1"
+        ]
+      }
+    },
+    "evidence": [
+      "021.2",
+      "038.3",
+      "060.1",
+      "084.1"
+    ]
+  },
+  {
+    "id": "q24",
+    "kind": "empty-priced",
+    "question": "Which shop sells the Seasonic Focus GX-850 power supply, and for how much?",
+    "target": {
+      "t": "unpriced"
+    },
+    "given": [
+      "Seasonic Focus GX-850 power supply"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": [
+          "021.2"
+        ]
+      },
+      "60": {
+        "answer": "unknown",
+        "evidence": [
+          "021.2",
+          "038.3",
+          "060.1"
+        ]
+      },
+      "100": {
+        "answer": "unknown",
+        "evidence": [
+          "021.2",
+          "038.3",
+          "060.1",
+          "084.1"
+        ]
+      }
+    },
+    "evidence": [
+      "021.2",
+      "038.3",
+      "060.1",
+      "084.1"
+    ]
+  },
+  {
+    "id": "q25",
+    "kind": "empty-absent",
+    "question": "How much was the AMD GPU?",
+    "target": {
+      "t": "absent"
+    },
+    "given": [
+      "AMD GPU"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "100": {
+        "answer": "unknown",
+        "evidence": []
+      }
+    },
+    "evidence": []
+  },
+  {
+    "id": "q26",
+    "kind": "empty-absent",
+    "question": "What did Tom pay for the Radeon graphics card?",
+    "target": {
+      "t": "absent"
+    },
+    "given": [
+      "Radeon graphics card"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "100": {
+        "answer": "unknown",
+        "evidence": []
+      }
+    },
+    "evidence": []
+  }
+]

@@ -1,0 +1,551 @@
+{
+  "life": "heldout",
+  "seed": 29,
+  "start": "2026-09-01",
+  "days": 100,
+  "ask_days": [
+    10,
+    30,
+    60,
+    100
+  ],
+  "builds_for": "Intel Xeon Silver 4314 CPU",
+  "parts": [
+    {
+      "cat": "CPU",
+      "product": "Intel Xeon Silver 4314 CPU",
+      "alias": "Xeon 4314",
+      "lo": 700,
+      "hi": 1000,
+      "both": "Xeon 4314 CPU",
+      "idx": 0,
+      "role": "watched",
+      "windows": [
+        [
+          31,
+          59
+        ]
+      ],
+      "rival": null,
+      "two_hop": false,
+      "nochange_q": true,
+      "series": [
+        {
+          "id": "s0",
+          "kind": "primary",
+          "shop": "Praxis Tech",
+          "first_day": 1,
+          "prices": [
+            {
+              "price": 913,
+              "from": 1,
+              "until": 45
+            },
+            {
+              "price": 605,
+              "from": 46,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "RAM",
+      "product": "Kingston Server Premier 32GB DDR4-3200 ECC RAM",
+      "alias": "Server Premier",
+      "lo": 180,
+      "hi": 300,
+      "both": "Server Premier RAM",
+      "idx": 1,
+      "role": "watched",
+      "windows": [
+        [
+          11,
+          29
+        ],
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": "s1r",
+      "two_hop": false,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s1",
+          "kind": "primary",
+          "shop": "Lumen Direct",
+          "first_day": 1,
+          "prices": [
+            {
+              "price": 231,
+              "from": 1,
+              "until": 23
+            },
+            {
+              "price": 171,
+              "from": 24,
+              "until": 74
+            },
+            {
+              "price": 151,
+              "from": 75,
+              "until": 100
+            }
+          ]
+        },
+        {
+          "id": "s1r",
+          "kind": "rival",
+          "shop": "Tanjong Tech",
+          "first_day": 19,
+          "prices": [
+            {
+              "price": 226,
+              "from": 19,
+              "until": 28
+            },
+            {
+              "price": 258,
+              "from": 29,
+              "until": 87
+            },
+            {
+              "price": 287,
+              "from": 88,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "KVM switch",
+      "product": "TESmart 4-port HDMI KVM switch",
+      "alias": "TESmart",
+      "lo": 110,
+      "hi": 230,
+      "both": "TESmart KVM switch",
+      "idx": 2,
+      "role": "changed",
+      "windows": [
+        [
+          11,
+          29
+        ]
+      ],
+      "rival": "s2r",
+      "two_hop": false,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s2",
+          "kind": "primary",
+          "shop": "Harbor Computing",
+          "first_day": 8,
+          "prices": [
+            {
+              "price": 160,
+              "from": 8,
+              "until": 27
+            },
+            {
+              "price": 102,
+              "from": 28,
+              "until": 100
+            }
+          ]
+        },
+        {
+          "id": "s2r",
+          "kind": "rival",
+          "shop": "Cobalt Components",
+          "first_day": 13,
+          "prices": [
+            {
+              "price": 178,
+              "from": 13,
+              "until": 63
+            },
+            {
+              "price": 206,
+              "from": 64,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "rail kit",
+      "product": "StarTech 2U sliding rack rail kit",
+      "alias": "StarTech rails",
+      "lo": 80,
+      "hi": 150,
+      "both": "StarTech rails rail kit",
+      "idx": 3,
+      "role": "changed",
+      "windows": [
+        [
+          31,
+          59
+        ],
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": "s3r",
+      "two_hop": false,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s3",
+          "kind": "primary",
+          "shop": "Northwind Supply",
+          "first_day": 4,
+          "prices": [
+            {
+              "price": 92,
+              "from": 4,
+              "until": 58
+            },
+            {
+              "price": 76,
+              "from": 59,
+              "until": 76
+            },
+            {
+              "price": 95,
+              "from": 77,
+              "until": 100
+            }
+          ]
+        },
+        {
+          "id": "s3r",
+          "kind": "rival",
+          "shop": "Quark Depot",
+          "first_day": 18,
+          "prices": [
+            {
+              "price": 86,
+              "from": 18,
+              "until": 61
+            },
+            {
+              "price": 69,
+              "from": 62,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "dust filter",
+      "product": "SilverStone FF141 dust filter",
+      "alias": "FF141",
+      "lo": 14,
+      "hi": 30,
+      "both": "FF141 dust filter",
+      "idx": 4,
+      "role": "changed",
+      "windows": [
+        [
+          11,
+          29
+        ],
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": null,
+      "two_hop": true,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s4",
+          "kind": "primary",
+          "shop": "Silicon Alley",
+          "first_day": 5,
+          "prices": [
+            {
+              "price": 20,
+              "from": 5,
+              "until": 14
+            },
+            {
+              "price": 16,
+              "from": 15,
+              "until": 86
+            },
+            {
+              "price": 14,
+              "from": 87,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "breakout cable",
+      "product": "Broadcom SFF-8643 to SATA breakout cable",
+      "alias": "SFF-8643",
+      "lo": 28,
+      "hi": 60,
+      "both": "SFF-8643 breakout cable",
+      "idx": 5,
+      "role": "changed",
+      "windows": [
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": null,
+      "two_hop": false,
+      "nochange_q": true,
+      "series": [
+        {
+          "id": "s5",
+          "kind": "primary",
+          "shop": "Rivet & Co",
+          "first_day": 2,
+          "prices": [
+            {
+              "price": 46,
+              "from": 2,
+              "until": 71
+            },
+            {
+              "price": 33,
+              "from": 72,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "RAID card",
+      "product": "Broadcom MegaRAID 9361-8i RAID card",
+      "alias": "MegaRAID",
+      "lo": 420,
+      "hi": 720,
+      "both": "MegaRAID RAID card",
+      "idx": 6,
+      "role": "changed",
+      "windows": [
+        [
+          31,
+          59
+        ]
+      ],
+      "rival": null,
+      "two_hop": true,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s6",
+          "kind": "primary",
+          "shop": "Kestrel Hardware",
+          "first_day": 9,
+          "prices": [
+            {
+              "price": 491,
+              "from": 9,
+              "until": 34
+            },
+            {
+              "price": 436,
+              "from": 35,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "hard drive",
+      "product": "Seagate IronWolf Pro 8TB hard drive",
+      "alias": "IronWolf",
+      "lo": 280,
+      "hi": 420,
+      "both": "IronWolf hard drive",
+      "idx": 7,
+      "role": "late",
+      "windows": [
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": null,
+      "two_hop": true,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s7",
+          "kind": "primary",
+          "shop": "Sunbird PC",
+          "first_day": 22,
+          "prices": [
+            {
+              "price": 355,
+              "from": 22,
+              "until": 88
+            },
+            {
+              "price": 242,
+              "from": 89,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "fan",
+      "product": "Noctua NF-F12 industrialPPC fan",
+      "alias": "NF-F12",
+      "lo": 26,
+      "hi": 46,
+      "both": "NF-F12 fan",
+      "idx": 8,
+      "role": "late",
+      "windows": [
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": null,
+      "two_hop": true,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s8",
+          "kind": "primary",
+          "shop": "Anvil Computers",
+          "first_day": 43,
+          "prices": [
+            {
+              "price": 46,
+              "from": 43,
+              "until": 80
+            },
+            {
+              "price": 37,
+              "from": 81,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cpart": 5,
+  "drops": [
+    4,
+    6
+  ],
+  "rivals": [
+    1,
+    2,
+    3
+  ],
+  "purchase_parts": [
+    3,
+    2,
+    8,
+    4,
+    6
+  ],
+  "oneoff": {
+    "day": 3,
+    "part": 6,
+    "cat": "RAID card",
+    "shop": "Kestrel Hardware",
+    "stopgap": "a no-name two-port SATA add-in controller from the discount shelf",
+    "idea": "use the motherboard's built-in software mirroring"
+  },
+  "tip": {
+    "day": 43,
+    "part": 7,
+    "cat": "hard drive",
+    "reco": "models with a five-year warranty",
+    "shop": "Sunbird PC",
+    "qdesc": "mechanical storage"
+  },
+  "unpriced": {
+    "cat": "rack shelf",
+    "product": "StarTech 2U rack shelf",
+    "alias": "StarTech shelf",
+    "lo": 0,
+    "hi": 0,
+    "both": "StarTech shelf",
+    "mention_days": [
+      31,
+      59,
+      81,
+      83
+    ]
+  },
+  "absent": {
+    "labels": [
+      "AMD EPYC CPU",
+      "Threadripper processor"
+    ],
+    "terms": [
+      "amd",
+      "epyc",
+      "ryzen",
+      "threadripper"
+    ]
+  },
+  "purchases": [
+    {
+      "part": 2,
+      "day": 38,
+      "price": 102
+    },
+    {
+      "part": 3,
+      "day": 43,
+      "price": 92
+    },
+    {
+      "part": 4,
+      "day": 59,
+      "price": 16
+    },
+    {
+      "part": 8,
+      "day": 62,
+      "price": 46
+    },
+    {
+      "part": 6,
+      "day": 73,
+      "price": 436
+    }
+  ],
+  "away_days": [
+    10,
+    11,
+    12,
+    30,
+    36,
+    52,
+    58,
+    68,
+    74,
+    76,
+    85
+  ]
+}

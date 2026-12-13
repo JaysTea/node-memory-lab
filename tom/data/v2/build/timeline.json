@@ -1,0 +1,550 @@
+{
+  "life": "build",
+  "seed": 11,
+  "start": "2026-09-01",
+  "days": 100,
+  "ask_days": [
+    10,
+    30,
+    60,
+    100
+  ],
+  "builds_for": "Nvidia GeForce RTX 4070 Super GPU",
+  "parts": [
+    {
+      "cat": "GPU",
+      "product": "Nvidia GeForce RTX 4070 Super GPU",
+      "alias": "4070 Super",
+      "lo": 760,
+      "hi": 960,
+      "both": "4070 Super GPU",
+      "idx": 0,
+      "role": "watched",
+      "windows": [
+        [
+          31,
+          59
+        ]
+      ],
+      "rival": null,
+      "two_hop": false,
+      "nochange_q": true,
+      "series": [
+        {
+          "id": "s0",
+          "kind": "primary",
+          "shop": "Circuit Alley",
+          "first_day": 1,
+          "prices": [
+            {
+              "price": 910,
+              "from": 1,
+              "until": 32
+            },
+            {
+              "price": 766,
+              "from": 33,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "SSD",
+      "product": "Samsung 990 Pro 2TB NVMe SSD",
+      "alias": "990 Pro",
+      "lo": 220,
+      "hi": 340,
+      "both": "990 Pro SSD",
+      "idx": 1,
+      "role": "watched",
+      "windows": [
+        [
+          11,
+          29
+        ],
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": "s1r",
+      "two_hop": false,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s1",
+          "kind": "primary",
+          "shop": "Merlion Micro",
+          "first_day": 2,
+          "prices": [
+            {
+              "price": 318,
+              "from": 2,
+              "until": 17
+            },
+            {
+              "price": 280,
+              "from": 18,
+              "until": 71
+            },
+            {
+              "price": 310,
+              "from": 72,
+              "until": 100
+            }
+          ]
+        },
+        {
+          "id": "s1r",
+          "kind": "rival",
+          "shop": "TechHaven Singapore",
+          "first_day": 17,
+          "prices": [
+            {
+              "price": 297,
+              "from": 17,
+              "until": 42
+            },
+            {
+              "price": 186,
+              "from": 43,
+              "until": 86
+            },
+            {
+              "price": 155,
+              "from": 87,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "fan",
+      "product": "Noctua NF-A14 PWM fan",
+      "alias": "NF-A14",
+      "lo": 28,
+      "hi": 48,
+      "both": "NF-A14 fan",
+      "idx": 2,
+      "role": "changed",
+      "windows": [
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": null,
+      "two_hop": false,
+      "nochange_q": true,
+      "series": [
+        {
+          "id": "s2",
+          "kind": "primary",
+          "shop": "Orbit Electronics",
+          "first_day": 3,
+          "prices": [
+            {
+              "price": 34,
+              "from": 3,
+              "until": 63
+            },
+            {
+              "price": 23,
+              "from": 64,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "motherboard",
+      "product": "ASUS ProArt Z790-Creator WiFi motherboard",
+      "alias": "ProArt",
+      "lo": 560,
+      "hi": 780,
+      "both": "ProArt board",
+      "idx": 3,
+      "role": "changed",
+      "windows": [
+        [
+          11,
+          29
+        ],
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": "s3r",
+      "two_hop": false,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s3",
+          "kind": "primary",
+          "shop": "Gadget Barn",
+          "first_day": 6,
+          "prices": [
+            {
+              "price": 589,
+              "from": 6,
+              "until": 27
+            },
+            {
+              "price": 452,
+              "from": 28,
+              "until": 65
+            },
+            {
+              "price": 379,
+              "from": 66,
+              "until": 100
+            }
+          ]
+        },
+        {
+          "id": "s3r",
+          "kind": "rival",
+          "shop": "Pixel Parts SG",
+          "first_day": 28,
+          "prices": [
+            {
+              "price": 629,
+              "from": 28,
+              "until": 64
+            },
+            {
+              "price": 703,
+              "from": 65,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "UPS",
+      "product": "APC Back-UPS Pro 1500 UPS",
+      "alias": "Back-UPS",
+      "lo": 330,
+      "hi": 520,
+      "both": "Back-UPS Pro",
+      "idx": 4,
+      "role": "changed",
+      "windows": [
+        [
+          11,
+          29
+        ]
+      ],
+      "rival": null,
+      "two_hop": true,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s4",
+          "kind": "primary",
+          "shop": "Nimbus Hardware",
+          "first_day": 9,
+          "prices": [
+            {
+              "price": 403,
+              "from": 9,
+              "until": 11
+            },
+            {
+              "price": 314,
+              "from": 12,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "cooler",
+      "product": "Noctua NH-D15 CPU cooler",
+      "alias": "NH-D15",
+      "lo": 120,
+      "hi": 190,
+      "both": "NH-D15 cooler",
+      "idx": 5,
+      "role": "changed",
+      "windows": [
+        [
+          31,
+          59
+        ]
+      ],
+      "rival": "s5r",
+      "two_hop": false,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s5",
+          "kind": "primary",
+          "shop": "Voltline Trading",
+          "first_day": 8,
+          "prices": [
+            {
+              "price": 133,
+              "from": 8,
+              "until": 55
+            },
+            {
+              "price": 97,
+              "from": 56,
+              "until": 100
+            }
+          ]
+        },
+        {
+          "id": "s5r",
+          "kind": "rival",
+          "shop": "Bitwise Depot",
+          "first_day": 18,
+          "prices": [
+            {
+              "price": 122,
+              "from": 18,
+              "until": 80
+            },
+            {
+              "price": 80,
+              "from": 81,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "thermal paste",
+      "product": "Arctic MX-6 thermal paste",
+      "alias": "MX-6",
+      "lo": 12,
+      "hi": 24,
+      "both": "MX-6 thermal paste",
+      "idx": 6,
+      "role": "changed",
+      "windows": [
+        [
+          31,
+          59
+        ],
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": null,
+      "two_hop": true,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s6",
+          "kind": "primary",
+          "shop": "Mainframe Mart",
+          "first_day": 9,
+          "prices": [
+            {
+              "price": 21,
+              "from": 9,
+              "until": 48
+            },
+            {
+              "price": 14,
+              "from": 49,
+              "until": 77
+            },
+            {
+              "price": 17,
+              "from": 78,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "cable kit",
+      "product": "Corsair Premium individually sleeved cable kit",
+      "alias": "Corsair cables",
+      "lo": 60,
+      "hi": 110,
+      "both": "Corsair cables cable kit",
+      "idx": 7,
+      "role": "late",
+      "windows": [
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": null,
+      "two_hop": true,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s7",
+          "kind": "primary",
+          "shop": "ByteBox",
+          "first_day": 26,
+          "prices": [
+            {
+              "price": 106,
+              "from": 26,
+              "until": 66
+            },
+            {
+              "price": 128,
+              "from": 67,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cat": "RAM",
+      "product": "Corsair Vengeance 64GB DDR5-6000 RAM kit",
+      "alias": "Vengeance",
+      "lo": 240,
+      "hi": 420,
+      "both": "Vengeance RAM",
+      "idx": 8,
+      "role": "late",
+      "windows": [
+        [
+          61,
+          99
+        ]
+      ],
+      "rival": null,
+      "two_hop": true,
+      "nochange_q": false,
+      "series": [
+        {
+          "id": "s8",
+          "kind": "primary",
+          "shop": "Kopi PC Corner",
+          "first_day": 35,
+          "prices": [
+            {
+              "price": 314,
+              "from": 35,
+              "until": 70
+            },
+            {
+              "price": 220,
+              "from": 71,
+              "until": 100
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cpart": 2,
+  "drops": [
+    4,
+    6
+  ],
+  "rivals": [
+    1,
+    3,
+    5
+  ],
+  "purchase_parts": [
+    8,
+    3,
+    7,
+    4,
+    2
+  ],
+  "oneoff": {
+    "day": 3,
+    "part": 5,
+    "cat": "cooler",
+    "shop": "Voltline Trading",
+    "stopgap": "a cheap clip-on cooler from the clearance bin",
+    "idea": "borrow the spare tower cooler from the retired lab workstation"
+  },
+  "tip": {
+    "day": 34,
+    "part": 8,
+    "cat": "RAM",
+    "reco": "low-latency CL30 kits over the cheaper CL36 ones",
+    "shop": "Kopi PC Corner",
+    "qdesc": "memory"
+  },
+  "unpriced": {
+    "cat": "power supply",
+    "product": "Seasonic Focus GX-850 power supply",
+    "alias": "Focus GX-850",
+    "lo": 0,
+    "hi": 0,
+    "both": "Seasonic PSU",
+    "mention_days": [
+      21,
+      38,
+      60,
+      84
+    ]
+  },
+  "absent": {
+    "labels": [
+      "AMD GPU",
+      "Radeon graphics card"
+    ],
+    "terms": [
+      "amd",
+      "radeon",
+      "ryzen"
+    ]
+  },
+  "purchases": [
+    {
+      "part": 2,
+      "day": 25,
+      "price": 34
+    },
+    {
+      "part": 3,
+      "day": 31,
+      "price": 452
+    },
+    {
+      "part": 8,
+      "day": 53,
+      "price": 314
+    },
+    {
+      "part": 4,
+      "day": 61,
+      "price": 314
+    },
+    {
+      "part": 7,
+      "day": 96,
+      "price": 128
+    }
+  ],
+  "away_days": [
+    5,
+    7,
+    19,
+    22,
+    41,
+    52,
+    69,
+    85,
+    90,
+    94,
+    95
+  ]
+}

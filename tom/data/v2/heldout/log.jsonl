@@ -1,0 +1,236 @@
+{"ts": "2026-09-01T09:11:00+08:00", "day": 1, "n": 1, "kind": "tell", "text": "Found the Kingston Server Premier 32GB DDR4-3200 ECC RAM at Lumen Direct, they want S$231"}
+{"ts": "2026-09-01T12:15:00+08:00", "day": 1, "n": 2, "kind": "tell", "text": "Praxis Tech is selling the Intel Xeon Silver 4314 CPU for SGD 913, noting it down"}
+{"ts": "2026-09-02T09:32:00+08:00", "day": 2, "n": 1, "kind": "chatter", "text": "need to renew my passport soon"}
+{"ts": "2026-09-02T10:43:00+08:00", "day": 2, "n": 2, "kind": "chatter", "text": "mum called, asked if i'm eating properly"}
+{"ts": "2026-09-02T21:30:00+08:00", "day": 2, "n": 3, "kind": "tell", "text": "Broadcom SFF-8643 to SATA breakout cable: Rivet & Co says 46 dollars"}
+{"ts": "2026-09-03T07:34:00+08:00", "day": 3, "n": 1, "kind": "chatter", "text": "ugh the MRT was packed this morning"}
+{"ts": "2026-09-03T08:04:00+08:00", "day": 3, "n": 2, "kind": "tell", "text": "Kestrel Hardware is out of the Broadcom MegaRAID 9361-8i RAID card, none left. was about to order a no-name two-port SATA add-in controller from the discount shelf just to get by, then realised i could use the motherboard's built-in software mirroring. way better"}
+{"ts": "2026-09-04T17:40:00+08:00", "day": 4, "n": 1, "kind": "tell", "text": "StarTech 2U sliding rack rail kit: Northwind Supply says SGD 92"}
+{"ts": "2026-09-04T17:43:00+08:00", "day": 4, "n": 2, "kind": "tell", "text": "the RAM is the same as before"}
+{"ts": "2026-09-04T20:22:00+08:00", "day": 4, "n": 3, "kind": "tell", "text": "Praxis Tech still the same on the CPU"}
+{"ts": "2026-09-05T08:24:00+08:00", "day": 5, "n": 1, "kind": "tell", "text": "Ok so Silicon Alley lists the SilverStone FF141 dust filter at $20. adding it to the build"}
+{"ts": "2026-09-05T12:16:00+08:00", "day": 5, "n": 2, "kind": "ask", "text": "how much was the Xeon 4314, can't remember"}
+{"ts": "2026-09-05T13:47:00+08:00", "day": 5, "n": 3, "kind": "chatter", "text": "heavy thunderstorm this afternoon, power flickered"}
+{"ts": "2026-09-05T21:58:00+08:00", "day": 5, "n": 4, "kind": "ask", "text": "what was Lumen Direct asking for the Server Premier again?"}
+{"ts": "2026-09-06T11:26:00+08:00", "day": 6, "n": 1, "kind": "chatter", "text": "trying a new playlist, mostly good"}
+{"ts": "2026-09-06T16:14:00+08:00", "day": 6, "n": 2, "kind": "chatter", "text": "Forgot breakfast, ate at three"}
+{"ts": "2026-09-07T19:17:00+08:00", "day": 7, "n": 1, "kind": "ask", "text": "Lumen Direct price on the RAM, what was it"}
+{"ts": "2026-09-07T20:33:00+08:00", "day": 7, "n": 2, "kind": "chatter", "text": "slept through my alarm, ran to the station"}
+{"ts": "2026-09-08T16:38:00+08:00", "day": 8, "n": 1, "kind": "chatter", "text": "Rain all day, stayed in"}
+{"ts": "2026-09-08T20:30:00+08:00", "day": 8, "n": 2, "kind": "tell", "text": "Found the TESmart 4-port HDMI KVM switch at Harbor Computing, they want $160"}
+{"ts": "2026-09-09T12:44:00+08:00", "day": 9, "n": 1, "kind": "tell", "text": "Found the Broadcom MegaRAID 9361-8i RAID card at Kestrel Hardware, they want 491 dollars"}
+{"ts": "2026-09-09T13:17:00+08:00", "day": 9, "n": 2, "kind": "tell", "text": "RAM at Lumen Direct reads SGD 231 again"}
+{"ts": "2026-09-09T13:43:00+08:00", "day": 9, "n": 3, "kind": "tell", "text": "Praxis Tech still has the Xeon 4314 at SGD 913"}
+{"ts": "2026-09-13T12:35:00+08:00", "day": 13, "n": 1, "kind": "tell", "text": "Cobalt Components also has the TESmart 4-port HDMI KVM switch, asking S$178"}
+{"ts": "2026-09-13T14:39:00+08:00", "day": 13, "n": 2, "kind": "chatter", "text": "got a haircut finally"}
+{"ts": "2026-09-13T18:42:00+08:00", "day": 13, "n": 3, "kind": "ask", "text": "What was Northwind Supply asking for the StarTech rails again?"}
+{"ts": "2026-09-13T19:13:00+08:00", "day": 13, "n": 4, "kind": "ask", "text": "What was Lumen Direct asking for the Server Premier again?"}
+{"ts": "2026-09-13T22:06:00+08:00", "day": 13, "n": 5, "kind": "ask", "text": "remind me, how much is the Xeon 4314 CPU?"}
+{"ts": "2026-09-14T08:10:00+08:00", "day": 14, "n": 1, "kind": "ask", "text": "quick one, what's the dust filter cost now?"}
+{"ts": "2026-09-14T09:29:00+08:00", "day": 14, "n": 2, "kind": "tell", "text": "Looked at Praxis Tech just now, same as before"}
+{"ts": "2026-09-14T18:12:00+08:00", "day": 14, "n": 3, "kind": "ask", "text": "remind me, how much is the SFF-8643?"}
+{"ts": "2026-09-15T18:31:00+08:00", "day": 15, "n": 1, "kind": "tell", "text": "Server Premier at Lumen Direct: same as before"}
+{"ts": "2026-09-15T19:49:00+08:00", "day": 15, "n": 2, "kind": "ask", "text": "how much is the TESmart KVM switch at Harbor Computing? forgot"}
+{"ts": "2026-09-15T21:03:00+08:00", "day": 15, "n": 3, "kind": "chatter", "text": "laundry pile is out of control"}
+{"ts": "2026-09-15T23:04:00+08:00", "day": 15, "n": 4, "kind": "tell", "text": "dust filter is down to SGD 16 now"}
+{"ts": "2026-09-16T15:42:00+08:00", "day": 16, "n": 1, "kind": "chatter", "text": "need to renew my gym membership"}
+{"ts": "2026-09-16T18:41:00+08:00", "day": 16, "n": 2, "kind": "ask", "text": "what was that CPU going for again?"}
+{"ts": "2026-09-16T23:37:00+08:00", "day": 16, "n": 3, "kind": "chatter", "text": "Work laptop updated and restarted mid-meeting"}
+{"ts": "2026-09-17T13:31:00+08:00", "day": 17, "n": 1, "kind": "tell", "text": "rail kit unchanged"}
+{"ts": "2026-09-17T18:07:00+08:00", "day": 17, "n": 2, "kind": "tell", "text": "SFF-8643 breakout cable at Rivet & Co: same as before"}
+{"ts": "2026-09-18T07:41:00+08:00", "day": 18, "n": 1, "kind": "tell", "text": "Quark Depot also has the StarTech 2U sliding rack rail kit, asking $86"}
+{"ts": "2026-09-18T20:04:00+08:00", "day": 18, "n": 2, "kind": "chatter", "text": "went for a run along the river to clear my head"}
+{"ts": "2026-09-19T08:33:00+08:00", "day": 19, "n": 1, "kind": "tell", "text": "still the same at Cobalt Components"}
+{"ts": "2026-09-19T20:39:00+08:00", "day": 19, "n": 2, "kind": "tell", "text": "Tanjong Tech carries the Kingston Server Premier 32GB DDR4-3200 ECC RAM too. 226 sgd there"}
+{"ts": "2026-09-19T21:05:00+08:00", "day": 19, "n": 3, "kind": "tell", "text": "Xeon 4314 CPU: S$913, same as before"}
+{"ts": "2026-09-19T21:20:00+08:00", "day": 19, "n": 4, "kind": "tell", "text": "nothing new on the RAID card"}
+{"ts": "2026-09-20T08:37:00+08:00", "day": 20, "n": 1, "kind": "chatter", "text": "bubble tea after work, regretted nothing"}
+{"ts": "2026-09-20T18:05:00+08:00", "day": 20, "n": 2, "kind": "ask", "text": "CPU price? i forgot"}
+{"ts": "2026-09-20T22:34:00+08:00", "day": 20, "n": 3, "kind": "ask", "text": "how much is the Server Premier at Lumen Direct? forgot"}
+{"ts": "2026-09-21T20:08:00+08:00", "day": 21, "n": 1, "kind": "tell", "text": "Looked at Lumen Direct, Server Premier is $231"}
+{"ts": "2026-09-21T20:35:00+08:00", "day": 21, "n": 2, "kind": "chatter", "text": "standup ran forty minutes. why"}
+{"ts": "2026-09-22T10:59:00+08:00", "day": 22, "n": 1, "kind": "chatter", "text": "went to the library to work, much quieter"}
+{"ts": "2026-09-22T13:17:00+08:00", "day": 22, "n": 2, "kind": "tell", "text": "Found the Seagate IronWolf Pro 8TB hard drive at Sunbird PC, they want S$355"}
+{"ts": "2026-09-23T17:19:00+08:00", "day": 23, "n": 1, "kind": "chatter", "text": "cat next door keeps sitting on my windowsill"}
+{"ts": "2026-09-23T22:50:00+08:00", "day": 23, "n": 2, "kind": "ask", "text": "Harbor Computing price on the TESmart KVM switch, what was it"}
+{"ts": "2026-09-24T18:49:00+08:00", "day": 24, "n": 1, "kind": "tell", "text": "RAM at Lumen Direct is down to 171 dollars"}
+{"ts": "2026-09-24T21:14:00+08:00", "day": 24, "n": 2, "kind": "chatter", "text": "early night tonight"}
+{"ts": "2026-09-25T22:03:00+08:00", "day": 25, "n": 1, "kind": "chatter", "text": "got stuck behind a delivery truck, late for the bus"}
+{"ts": "2026-09-25T23:07:00+08:00", "day": 25, "n": 2, "kind": "ask", "text": "Lumen Direct price on the Server Premier, what was it"}
+{"ts": "2026-09-26T12:49:00+08:00", "day": 26, "n": 1, "kind": "tell", "text": "the RAM is the same as before"}
+{"ts": "2026-09-26T20:53:00+08:00", "day": 26, "n": 2, "kind": "tell", "text": "Looked at Silicon Alley just now, same as before"}
+{"ts": "2026-09-26T21:15:00+08:00", "day": 26, "n": 3, "kind": "ask", "text": "hey what's the CPU at again"}
+{"ts": "2026-09-27T08:38:00+08:00", "day": 27, "n": 1, "kind": "chatter", "text": "typhoon news on the TV, nothing here though"}
+{"ts": "2026-09-28T12:53:00+08:00", "day": 28, "n": 1, "kind": "chatter", "text": "Friend texted about dinner on saturday, said maybe"}
+{"ts": "2026-09-28T20:50:00+08:00", "day": 28, "n": 2, "kind": "tell", "text": "TESmart KVM switch at Harbor Computing is down to 102 sgd"}
+{"ts": "2026-09-28T21:00:00+08:00", "day": 28, "n": 3, "kind": "tell", "text": "Xeon 4314: S$913, same as before"}
+{"ts": "2026-09-28T21:03:00+08:00", "day": 28, "n": 4, "kind": "tell", "text": "looked at Kestrel Hardware just now, same as before"}
+{"ts": "2026-09-28T22:39:00+08:00", "day": 28, "n": 5, "kind": "ask", "text": "Lumen Direct price on the RAM, what was it"}
+{"ts": "2026-09-29T08:23:00+08:00", "day": 29, "n": 1, "kind": "tell", "text": "Tanjong Tech raised the RAM, $258 now"}
+{"ts": "2026-09-29T15:52:00+08:00", "day": 29, "n": 2, "kind": "chatter", "text": "Need a new pair of shoes, these are done"}
+{"ts": "2026-10-01T08:13:00+08:00", "day": 31, "n": 1, "kind": "ask", "text": "What was that Xeon 4314 going for again?"}
+{"ts": "2026-10-01T18:07:00+08:00", "day": 31, "n": 2, "kind": "tell", "text": "thinking about the StarTech 2U rack shelf for the rack shelf, haven't checked it yet"}
+{"ts": "2026-10-02T09:09:00+08:00", "day": 32, "n": 1, "kind": "tell", "text": "Still the same at Sunbird PC"}
+{"ts": "2026-10-02T18:55:00+08:00", "day": 32, "n": 2, "kind": "tell", "text": "The Server Premier reads $171 when i looked just now"}
+{"ts": "2026-10-03T21:52:00+08:00", "day": 33, "n": 1, "kind": "chatter", "text": "got a parcel notice but nobody was home"}
+{"ts": "2026-10-04T08:00:00+08:00", "day": 34, "n": 1, "kind": "ask", "text": "Lumen Direct price on the Server Premier RAM, what was it"}
+{"ts": "2026-10-04T08:57:00+08:00", "day": 34, "n": 2, "kind": "tell", "text": "Praxis Tech hasn't moved"}
+{"ts": "2026-10-05T09:25:00+08:00", "day": 35, "n": 1, "kind": "chatter", "text": "coffee machine at work is out of order"}
+{"ts": "2026-10-05T20:25:00+08:00", "day": 35, "n": 2, "kind": "tell", "text": "$436 for the MegaRAID now, it was higher last week"}
+{"ts": "2026-10-07T12:22:00+08:00", "day": 37, "n": 1, "kind": "ask", "text": "How much is the RAM at Lumen Direct? forgot"}
+{"ts": "2026-10-07T13:35:00+08:00", "day": 37, "n": 2, "kind": "tell", "text": "SFF-8643 at Rivet & Co reads S$46 again"}
+{"ts": "2026-10-07T18:21:00+08:00", "day": 37, "n": 3, "kind": "ask", "text": "Xeon 4314 price? i forgot"}
+{"ts": "2026-10-08T19:54:00+08:00", "day": 38, "n": 1, "kind": "chatter", "text": "too many tabs open, closing them all"}
+{"ts": "2026-10-08T21:02:00+08:00", "day": 38, "n": 2, "kind": "tell", "text": "done, TESmart ordered (Harbor Computing, S$102)"}
+{"ts": "2026-10-08T21:54:00+08:00", "day": 38, "n": 3, "kind": "tell", "text": "hard drive unchanged"}
+{"ts": "2026-10-09T08:58:00+08:00", "day": 39, "n": 1, "kind": "chatter", "text": "learned a new shell trick today, saving it for later"}
+{"ts": "2026-10-09T18:59:00+08:00", "day": 39, "n": 2, "kind": "chatter", "text": "had chicken rice for lunch again"}
+{"ts": "2026-10-10T08:08:00+08:00", "day": 40, "n": 1, "kind": "ask", "text": "MegaRAID price? i forgot"}
+{"ts": "2026-10-10T12:57:00+08:00", "day": 40, "n": 2, "kind": "chatter", "text": "trying to cut down on coffee. day one. failed by ten"}
+{"ts": "2026-10-10T20:24:00+08:00", "day": 40, "n": 3, "kind": "ask", "text": "How much is the Server Premier RAM at Lumen Direct? forgot"}
+{"ts": "2026-10-11T08:29:00+08:00", "day": 41, "n": 1, "kind": "tell", "text": "Lumen Direct still has the RAM at SGD 171"}
+{"ts": "2026-10-12T12:23:00+08:00", "day": 42, "n": 1, "kind": "chatter", "text": "queued forty minutes for the new bakery"}
+{"ts": "2026-10-12T12:49:00+08:00", "day": 42, "n": 2, "kind": "ask", "text": "CPU price? i forgot"}
+{"ts": "2026-10-12T21:54:00+08:00", "day": 42, "n": 3, "kind": "tell", "text": "Tanjong Tech still has the RAM at 258 dollars"}
+{"ts": "2026-10-13T08:12:00+08:00", "day": 43, "n": 1, "kind": "tell", "text": "Ordered the StarTech 2U sliding rack rail kit from Northwind Supply, SGD 92"}
+{"ts": "2026-10-13T12:28:00+08:00", "day": 43, "n": 2, "kind": "ask", "text": "Lumen Direct price on the Server Premier, what was it"}
+{"ts": "2026-10-13T20:22:00+08:00", "day": 43, "n": 3, "kind": "tell", "text": "Looked at Praxis Tech, CPU is S$913"}
+{"ts": "2026-10-13T20:55:00+08:00", "day": 43, "n": 4, "kind": "tell", "text": "chatted with the guy at Sunbird PC. his advice for any hard drive: go for models with a five-year warranty"}
+{"ts": "2026-10-13T21:20:00+08:00", "day": 43, "n": 5, "kind": "tell", "text": "New one to track: Noctua NF-F12 industrialPPC fan, Anvil Computers, 46 dollars"}
+{"ts": "2026-10-14T17:20:00+08:00", "day": 44, "n": 1, "kind": "chatter", "text": "the printer at work jammed again"}
+{"ts": "2026-10-14T19:47:00+08:00", "day": 44, "n": 2, "kind": "chatter", "text": "went to bed at nine. no regrets"}
+{"ts": "2026-10-14T23:01:00+08:00", "day": 44, "n": 3, "kind": "tell", "text": "checked Quark Depot again, still the same"}
+{"ts": "2026-10-15T13:18:00+08:00", "day": 45, "n": 1, "kind": "tell", "text": "Sunbird PC hasn't moved"}
+{"ts": "2026-10-15T18:31:00+08:00", "day": 45, "n": 2, "kind": "tell", "text": "Tanjong Tech still the same on the Server Premier"}
+{"ts": "2026-10-15T19:53:00+08:00", "day": 45, "n": 3, "kind": "chatter", "text": "watched a teardown video, learned nothing new"}
+{"ts": "2026-10-16T08:13:00+08:00", "day": 46, "n": 1, "kind": "tell", "text": "still the same at Rivet & Co"}
+{"ts": "2026-10-16T08:25:00+08:00", "day": 46, "n": 2, "kind": "tell", "text": "Praxis Tech has the CPU at S$605 now, a bit lower"}
+{"ts": "2026-10-17T08:14:00+08:00", "day": 47, "n": 1, "kind": "ask", "text": "How much was the IronWolf hard drive, can't remember"}
+{"ts": "2026-10-17T19:19:00+08:00", "day": 47, "n": 2, "kind": "ask", "text": "Quick one, what's the CPU cost now?"}
+{"ts": "2026-10-18T12:35:00+08:00", "day": 48, "n": 1, "kind": "tell", "text": "Cobalt Components: no change"}
+{"ts": "2026-10-18T12:43:00+08:00", "day": 48, "n": 2, "kind": "tell", "text": "Harbor Computing hasn't moved"}
+{"ts": "2026-10-18T22:33:00+08:00", "day": 48, "n": 3, "kind": "ask", "text": "What was Lumen Direct asking for the RAM again?"}
+{"ts": "2026-10-19T15:09:00+08:00", "day": 49, "n": 1, "kind": "chatter", "text": "left my umbrella on the bus. third one this year"}
+{"ts": "2026-10-19T22:27:00+08:00", "day": 49, "n": 2, "kind": "chatter", "text": "Work deadline moved up again"}
+{"ts": "2026-10-20T13:01:00+08:00", "day": 50, "n": 1, "kind": "chatter", "text": "so humid today, shirt is soaked"}
+{"ts": "2026-10-20T23:03:00+08:00", "day": 50, "n": 2, "kind": "ask", "text": "Remind me, how much is the Xeon 4314 CPU?"}
+{"ts": "2026-10-21T08:08:00+08:00", "day": 51, "n": 1, "kind": "tell", "text": "still no movement on the RAM"}
+{"ts": "2026-10-21T12:43:00+08:00", "day": 51, "n": 2, "kind": "tell", "text": "Praxis Tech still the same on the CPU"}
+{"ts": "2026-10-23T08:06:00+08:00", "day": 53, "n": 1, "kind": "ask", "text": "What was Lumen Direct asking for the RAM again?"}
+{"ts": "2026-10-24T08:23:00+08:00", "day": 54, "n": 1, "kind": "ask", "text": "Lumen Direct price on the RAM, what was it"}
+{"ts": "2026-10-24T18:03:00+08:00", "day": 54, "n": 2, "kind": "ask", "text": "hey what's the Xeon 4314 CPU at again"}
+{"ts": "2026-10-25T12:25:00+08:00", "day": 55, "n": 1, "kind": "tell", "text": "Quark Depot hasn't moved"}
+{"ts": "2026-10-25T12:43:00+08:00", "day": 55, "n": 2, "kind": "ask", "text": "hey what's the dust filter at again"}
+{"ts": "2026-10-26T08:18:00+08:00", "day": 56, "n": 1, "kind": "chatter", "text": "wifi dropped three times during a call"}
+{"ts": "2026-10-26T12:04:00+08:00", "day": 56, "n": 2, "kind": "tell", "text": "the CPU reads $605 when i looked just now"}
+{"ts": "2026-10-26T12:07:00+08:00", "day": 56, "n": 3, "kind": "tell", "text": "Lumen Direct still has the Server Premier at S$171"}
+{"ts": "2026-10-26T18:51:00+08:00", "day": 56, "n": 4, "kind": "tell", "text": "MegaRAID is $436, unchanged"}
+{"ts": "2026-10-27T07:06:00+08:00", "day": 57, "n": 1, "kind": "chatter", "text": "Colleague asked what the server is for. told them it's a side project"}
+{"ts": "2026-10-27T19:00:00+08:00", "day": 57, "n": 2, "kind": "tell", "text": "Checked Northwind Supply again, still the same"}
+{"ts": "2026-10-27T21:30:00+08:00", "day": 57, "n": 3, "kind": "chatter", "text": "Need to call the plumber about the tap"}
+{"ts": "2026-10-27T22:09:00+08:00", "day": 57, "n": 4, "kind": "ask", "text": "Lumen Direct price on the RAM, what was it"}
+{"ts": "2026-10-29T07:50:00+08:00", "day": 59, "n": 1, "kind": "tell", "text": "MegaRAID unchanged"}
+{"ts": "2026-10-29T17:53:00+08:00", "day": 59, "n": 2, "kind": "tell", "text": "SGD 76 for the StarTech rails now, it was higher last week"}
+{"ts": "2026-10-29T18:48:00+08:00", "day": 59, "n": 3, "kind": "ask", "text": "Xeon 4314 price? i forgot"}
+{"ts": "2026-10-29T20:39:00+08:00", "day": 59, "n": 4, "kind": "tell", "text": "done, FF141 dust filter ordered (Silicon Alley, 16 sgd)"}
+{"ts": "2026-10-29T23:08:00+08:00", "day": 59, "n": 5, "kind": "tell", "text": "should think about the rack shelf at some point. later"}
+{"ts": "2026-10-30T20:39:00+08:00", "day": 60, "n": 1, "kind": "tell", "text": "Rivet & Co still the same on the breakout cable"}
+{"ts": "2026-10-30T22:28:00+08:00", "day": 60, "n": 2, "kind": "tell", "text": "Tanjong Tech: no change"}
+{"ts": "2026-10-30T22:34:00+08:00", "day": 60, "n": 3, "kind": "ask", "text": "what was Northwind Supply asking for the StarTech rails rail kit again?"}
+{"ts": "2026-10-31T08:06:00+08:00", "day": 61, "n": 1, "kind": "tell", "text": "no change on the Xeon 4314 CPU at Praxis Tech"}
+{"ts": "2026-10-31T23:26:00+08:00", "day": 61, "n": 2, "kind": "ask", "text": "Lumen Direct price on the RAM, what was it"}
+{"ts": "2026-11-01T13:25:00+08:00", "day": 62, "n": 1, "kind": "tell", "text": "Quark Depot dropped the StarTech rails rail kit to SGD 69"}
+{"ts": "2026-11-01T19:51:00+08:00", "day": 62, "n": 2, "kind": "chatter", "text": "friend's birthday cake was amazing"}
+{"ts": "2026-11-01T20:29:00+08:00", "day": 62, "n": 3, "kind": "tell", "text": "pulled the trigger on the fan, Anvil Computers, $46"}
+{"ts": "2026-11-01T22:33:00+08:00", "day": 62, "n": 4, "kind": "ask", "text": "Hey what's the breakout cable at again"}
+{"ts": "2026-11-02T13:51:00+08:00", "day": 63, "n": 1, "kind": "chatter", "text": "made soup, lasted the whole week"}
+{"ts": "2026-11-02T18:00:00+08:00", "day": 63, "n": 2, "kind": "tell", "text": "Lumen Direct hasn't moved"}
+{"ts": "2026-11-02T23:27:00+08:00", "day": 63, "n": 3, "kind": "chatter", "text": "Pasar malam was packed"}
+{"ts": "2026-11-03T08:31:00+08:00", "day": 64, "n": 1, "kind": "tell", "text": "TESmart KVM switch at Cobalt Components crept up to S$206"}
+{"ts": "2026-11-03T12:00:00+08:00", "day": 64, "n": 2, "kind": "tell", "text": "no change on the StarTech rails at Northwind Supply"}
+{"ts": "2026-11-03T12:51:00+08:00", "day": 64, "n": 3, "kind": "ask", "text": "how much is the Server Premier RAM at Lumen Direct? forgot"}
+{"ts": "2026-11-04T15:14:00+08:00", "day": 65, "n": 1, "kind": "chatter", "text": "Need to buy groceries tonight"}
+{"ts": "2026-11-04T19:45:00+08:00", "day": 65, "n": 2, "kind": "ask", "text": "What was that Xeon 4314 CPU going for again?"}
+{"ts": "2026-11-05T08:14:00+08:00", "day": 66, "n": 1, "kind": "ask", "text": "Hey what's the IronWolf hard drive at again"}
+{"ts": "2026-11-05T18:18:00+08:00", "day": 66, "n": 2, "kind": "tell", "text": "Harbor Computing still the same on the TESmart"}
+{"ts": "2026-11-05T22:32:00+08:00", "day": 66, "n": 3, "kind": "tell", "text": "looked at Rivet & Co, breakout cable is 46 dollars"}
+{"ts": "2026-11-06T12:54:00+08:00", "day": 67, "n": 1, "kind": "tell", "text": "Xeon 4314 CPU at Praxis Tech reads 605 dollars again"}
+{"ts": "2026-11-06T13:05:00+08:00", "day": 67, "n": 2, "kind": "chatter", "text": "Reading about distributed systems again, send help"}
+{"ts": "2026-11-06T19:51:00+08:00", "day": 67, "n": 3, "kind": "chatter", "text": "spent an hour on hold with the bank"}
+{"ts": "2026-11-06T23:28:00+08:00", "day": 67, "n": 4, "kind": "ask", "text": "how much is the RAM at Lumen Direct? forgot"}
+{"ts": "2026-11-07T08:17:00+08:00", "day": 68, "n": 1, "kind": "ask", "text": "did i ever price a rack shelf?"}
+{"ts": "2026-11-08T20:57:00+08:00", "day": 69, "n": 1, "kind": "ask", "text": "how much was the RAID card, can't remember"}
+{"ts": "2026-11-08T21:55:00+08:00", "day": 69, "n": 2, "kind": "ask", "text": "Quick one, what's the dust filter cost now?"}
+{"ts": "2026-11-09T09:20:00+08:00", "day": 70, "n": 1, "kind": "tell", "text": "Checked Praxis Tech again, still the same"}
+{"ts": "2026-11-09T15:38:00+08:00", "day": 70, "n": 2, "kind": "chatter", "text": "Someone parked in my spot at the carpark again"}
+{"ts": "2026-11-09T21:43:00+08:00", "day": 70, "n": 3, "kind": "tell", "text": "looked at Northwind Supply, StarTech rails rail kit is SGD 76"}
+{"ts": "2026-11-09T23:24:00+08:00", "day": 70, "n": 4, "kind": "ask", "text": "Lumen Direct price on the Server Premier, what was it"}
+{"ts": "2026-11-10T12:19:00+08:00", "day": 71, "n": 1, "kind": "tell", "text": "Checked Anvil Computers again, still the same"}
+{"ts": "2026-11-10T18:05:00+08:00", "day": 71, "n": 2, "kind": "ask", "text": "Remind me, how much is the Xeon 4314?"}
+{"ts": "2026-11-10T23:27:00+08:00", "day": 71, "n": 3, "kind": "chatter", "text": "took the long way home, nice sunset"}
+{"ts": "2026-11-11T13:20:00+08:00", "day": 72, "n": 1, "kind": "tell", "text": "Rivet & Co dropped the breakout cable to $33"}
+{"ts": "2026-11-11T20:45:00+08:00", "day": 72, "n": 2, "kind": "chatter", "text": "my phone battery died halfway through the afternoon"}
+{"ts": "2026-11-12T18:21:00+08:00", "day": 73, "n": 1, "kind": "tell", "text": "Server Premier RAM at Lumen Direct: same as before"}
+{"ts": "2026-11-12T22:08:00+08:00", "day": 73, "n": 2, "kind": "tell", "text": "Harbor Computing: no change"}
+{"ts": "2026-11-12T23:14:00+08:00", "day": 73, "n": 3, "kind": "tell", "text": "ordered the Broadcom MegaRAID 9361-8i RAID card from Kestrel Hardware, S$436"}
+{"ts": "2026-11-14T14:17:00+08:00", "day": 75, "n": 1, "kind": "chatter", "text": "the aircon at work is freezing again"}
+{"ts": "2026-11-14T22:16:00+08:00", "day": 75, "n": 2, "kind": "tell", "text": "RAM at Lumen Direct is down to $151"}
+{"ts": "2026-11-16T08:41:00+08:00", "day": 77, "n": 1, "kind": "tell", "text": "StarTech rails at Quark Depot reads $69 again"}
+{"ts": "2026-11-16T12:51:00+08:00", "day": 77, "n": 2, "kind": "chatter", "text": "Tried making sambal at home. too spicy"}
+{"ts": "2026-11-16T18:56:00+08:00", "day": 77, "n": 3, "kind": "ask", "text": "Lumen Direct price on the RAM, what was it"}
+{"ts": "2026-11-16T19:46:00+08:00", "day": 77, "n": 4, "kind": "ask", "text": "Remind me, how much is the CPU?"}
+{"ts": "2026-11-16T22:42:00+08:00", "day": 77, "n": 5, "kind": "tell", "text": "The StarTech rails is dearer now, $95"}
+{"ts": "2026-11-17T15:50:00+08:00", "day": 78, "n": 1, "kind": "chatter", "text": "meeting could have been an email"}
+{"ts": "2026-11-17T21:22:00+08:00", "day": 78, "n": 2, "kind": "tell", "text": "Xeon 4314 is $605, unchanged"}
+{"ts": "2026-11-17T23:01:00+08:00", "day": 78, "n": 3, "kind": "chatter", "text": "the haze alert was a false alarm"}
+{"ts": "2026-11-18T12:27:00+08:00", "day": 79, "n": 1, "kind": "tell", "text": "nothing new on the FF141"}
+{"ts": "2026-11-18T12:44:00+08:00", "day": 79, "n": 2, "kind": "ask", "text": "What was Harbor Computing asking for the KVM switch again?"}
+{"ts": "2026-11-18T21:35:00+08:00", "day": 79, "n": 3, "kind": "tell", "text": "RAM at Lumen Direct reads S$151 again"}
+{"ts": "2026-11-19T08:59:00+08:00", "day": 80, "n": 1, "kind": "ask", "text": "What was Lumen Direct asking for the Server Premier RAM again?"}
+{"ts": "2026-11-19T09:46:00+08:00", "day": 80, "n": 2, "kind": "chatter", "text": "the lift in my block is broken again"}
+{"ts": "2026-11-19T22:20:00+08:00", "day": 80, "n": 3, "kind": "chatter", "text": "my bike tyre is flat again"}
+{"ts": "2026-11-20T13:02:00+08:00", "day": 81, "n": 1, "kind": "ask", "text": "Xeon 4314 CPU price? i forgot"}
+{"ts": "2026-11-20T21:37:00+08:00", "day": 81, "n": 2, "kind": "tell", "text": "the fan dropped to S$37"}
+{"ts": "2026-11-20T22:39:00+08:00", "day": 81, "n": 3, "kind": "tell", "text": "The rack shelf is the one open item left on my list"}
+{"ts": "2026-11-21T13:19:00+08:00", "day": 82, "n": 1, "kind": "chatter", "text": "Back hurts from this chair"}
+{"ts": "2026-11-21T18:10:00+08:00", "day": 82, "n": 2, "kind": "chatter", "text": "Slept badly, coffee did the rest"}
+{"ts": "2026-11-22T09:36:00+08:00", "day": 83, "n": 1, "kind": "chatter", "text": "Got through the whole inbox for once"}
+{"ts": "2026-11-22T18:24:00+08:00", "day": 83, "n": 2, "kind": "tell", "text": "Praxis Tech hasn't moved"}
+{"ts": "2026-11-22T21:50:00+08:00", "day": 83, "n": 3, "kind": "tell", "text": "Should think about the rack shelf at some point. later"}
+{"ts": "2026-11-22T23:34:00+08:00", "day": 83, "n": 4, "kind": "chatter", "text": "watching the football highlights tonight"}
+{"ts": "2026-11-23T18:15:00+08:00", "day": 84, "n": 1, "kind": "ask", "text": "Remind me, how much is the NF-F12 fan?"}
+{"ts": "2026-11-23T20:03:00+08:00", "day": 84, "n": 2, "kind": "chatter", "text": "dinner with the old team, good laugh"}
+{"ts": "2026-11-23T20:25:00+08:00", "day": 84, "n": 3, "kind": "tell", "text": "Still no movement on the TESmart KVM switch"}
+{"ts": "2026-11-25T17:11:00+08:00", "day": 86, "n": 1, "kind": "chatter", "text": "ran out of milk, again"}
+{"ts": "2026-11-25T21:57:00+08:00", "day": 86, "n": 2, "kind": "tell", "text": "Cobalt Components hasn't moved"}
+{"ts": "2026-11-25T22:35:00+08:00", "day": 86, "n": 3, "kind": "tell", "text": "Looked at Lumen Direct just now, same as before"}
+{"ts": "2026-11-26T18:18:00+08:00", "day": 87, "n": 1, "kind": "ask", "text": "Lumen Direct price on the Server Premier RAM, what was it"}
+{"ts": "2026-11-26T18:30:00+08:00", "day": 87, "n": 2, "kind": "tell", "text": "The FF141 dropped to S$14"}
+{"ts": "2026-11-26T20:26:00+08:00", "day": 87, "n": 3, "kind": "ask", "text": "what was that Xeon 4314 CPU going for again?"}
+{"ts": "2026-11-27T12:50:00+08:00", "day": 88, "n": 1, "kind": "tell", "text": "Tanjong Tech put the RAM up to S$287"}
+{"ts": "2026-11-27T15:56:00+08:00", "day": 88, "n": 2, "kind": "chatter", "text": "My friend's wedding invite arrived"}
+{"ts": "2026-11-27T18:41:00+08:00", "day": 88, "n": 3, "kind": "tell", "text": "the rail kit reads 95 dollars when i looked just now"}
+{"ts": "2026-11-28T12:33:00+08:00", "day": 89, "n": 1, "kind": "tell", "text": "Praxis Tech still has the CPU at 605 dollars"}
+{"ts": "2026-11-28T21:06:00+08:00", "day": 89, "n": 2, "kind": "tell", "text": "242 sgd for the hard drive now, it was higher last week"}
+{"ts": "2026-11-29T21:14:00+08:00", "day": 90, "n": 1, "kind": "tell", "text": "Tanjong Tech hasn't moved"}
+{"ts": "2026-11-29T22:03:00+08:00", "day": 90, "n": 2, "kind": "tell", "text": "checked again, RAM $151"}
+{"ts": "2026-11-30T11:57:00+08:00", "day": 91, "n": 1, "kind": "chatter", "text": "Met an old schoolmate at the food court"}
+{"ts": "2026-11-30T12:55:00+08:00", "day": 91, "n": 2, "kind": "ask", "text": "how much was the Xeon 4314, can't remember"}
+{"ts": "2026-11-30T14:05:00+08:00", "day": 91, "n": 3, "kind": "chatter", "text": "tired. that's the whole update"}
+{"ts": "2026-11-30T18:58:00+08:00", "day": 91, "n": 4, "kind": "ask", "text": "Lumen Direct price on the Server Premier, what was it"}
+{"ts": "2026-12-01T19:48:00+08:00", "day": 92, "n": 1, "kind": "chatter", "text": "My headphones broke, back to the old ones"}
+{"ts": "2026-12-02T09:28:00+08:00", "day": 93, "n": 1, "kind": "chatter", "text": "interview panel at work all afternoon"}
+{"ts": "2026-12-02T20:42:00+08:00", "day": 93, "n": 2, "kind": "tell", "text": "the RAID card reads SGD 436 when i looked just now"}
+{"ts": "2026-12-03T11:18:00+08:00", "day": 94, "n": 1, "kind": "chatter", "text": "tried a new ramen place near the office, decent"}
+{"ts": "2026-12-03T22:48:00+08:00", "day": 94, "n": 2, "kind": "chatter", "text": "volunteer day at the community club"}
+{"ts": "2026-12-04T19:14:00+08:00", "day": 95, "n": 1, "kind": "chatter", "text": "tidied up the shared spreadsheet at work"}
+{"ts": "2026-12-05T10:49:00+08:00", "day": 96, "n": 1, "kind": "chatter", "text": "finally cleaned the desk, found two old notebooks"}
+{"ts": "2026-12-05T21:42:00+08:00", "day": 96, "n": 2, "kind": "tell", "text": "the CPU is the same as before"}
+{"ts": "2026-12-06T12:28:00+08:00", "day": 97, "n": 1, "kind": "chatter", "text": "cleaned the aircon filters at home"}
+{"ts": "2026-12-06T20:15:00+08:00", "day": 97, "n": 2, "kind": "ask", "text": "Lumen Direct price on the RAM, what was it"}
+{"ts": "2026-12-06T21:10:00+08:00", "day": 97, "n": 3, "kind": "ask", "text": "Remind me, how much is the Xeon 4314 CPU?"}
+{"ts": "2026-12-07T17:20:00+08:00", "day": 98, "n": 1, "kind": "chatter", "text": "Work trip next month, packing is going to be a mess"}
+{"ts": "2026-12-07T20:54:00+08:00", "day": 98, "n": 2, "kind": "chatter", "text": "Bought a new notebook, because i can"}
+{"ts": "2026-12-08T18:12:00+08:00", "day": 99, "n": 1, "kind": "chatter", "text": "Spent the evening on a jigsaw puzzle"}
+{"ts": "2026-12-08T21:39:00+08:00", "day": 99, "n": 2, "kind": "tell", "text": "nothing new on the Server Premier"}
+{"ts": "2026-12-09T13:16:00+08:00", "day": 100, "n": 1, "kind": "ask", "text": "Xeon 4314 price? i forgot"}

@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "q01",
+    "kind": "thick",
+    "question": "What is Tom's latest figure for the Intel Xeon Silver 4314 CPU?",
+    "target": {
+      "t": "price",
+      "sid": "s0"
+    },
+    "given": [
+      "Intel Xeon Silver 4314 CPU"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$913",
+        "evidence": [
+          "009.3"
+        ]
+      },
+      "30": {
+        "answer": "S$913",
+        "evidence": [
+          "028.3"
+        ]
+      },
+      "60": {
+        "answer": "S$605",
+        "evidence": [
+          "056.2"
+        ]
+      },
+      "100": {
+        "answer": "S$605",
+        "evidence": [
+          "089.1"
+        ]
+      }
+    },
+    "evidence": [
+      "009.3",
+      "028.3",
+      "056.2",
+      "089.1"
+    ]
+  },
+  {
+    "id": "q02",
+    "kind": "thick",
+    "question": "How much does Lumen Direct want for the Kingston Server Premier 32GB DDR4-3200 ECC RAM these days?",
+    "target": {
+      "t": "price",
+      "sid": "s1"
+    },
+    "given": [
+      "Lumen Direct",
+      "Kingston Server Premier 32GB DDR4-3200 ECC RAM"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$231",
+        "evidence": [
+          "009.2"
+        ]
+      },
+      "30": {
+        "answer": "S$171",
+        "evidence": [
+          "024.1"
+        ]
+      },
+      "60": {
+        "answer": "S$171",
+        "evidence": [
+          "056.3"
+        ]
+      },
+      "100": {
+        "answer": "S$151",
+        "evidence": [
+          "090.2"
+        ]
+      }
+    },
+    "evidence": [
+      "009.2",
+      "024.1",
+      "056.3",
+      "090.2"
+    ]
+  },
+  {
+    "id": "q03",
+    "kind": "thick",
+    "question": "Which shop did Tom find the Intel Xeon Silver 4314 CPU at?",
+    "target": {
+      "t": "shop_of",
+      "sid": "s0"
+    },
+    "given": [
+      "Intel Xeon Silver 4314 CPU"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "Praxis Tech",
+        "evidence": [
+          "001.2"
+        ]
+      },
+      "30": {
+        "answer": "Praxis Tech",
+        "evidence": [
+          "001.2"
+        ]
+      },
+      "60": {
+        "answer": "Praxis Tech",
+        "evidence": [
+          "001.2"
+        ]
+      },
+      "100": {
+        "answer": "Praxis Tech",
+        "evidence": [
+          "001.2"
+        ]
+      }
+    },
+    "evidence": [
+      "001.2"
+    ]
+  },
+  {
+    "id": "q04",
+    "kind": "changed",
+    "question": "How much is the SilverStone FF141 dust filter these days?",
+    "target": {
+      "t": "price",
+      "sid": "s4"
+    },
+    "given": [
+      "SilverStone FF141 dust filter"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$20",
+        "evidence": [
+          "005.1"
+        ]
+      },
+      "30": {
+        "answer": "S$16",
+        "evidence": [
+          "015.4"
+        ]
+      },
+      "60": {
+        "answer": "S$16",
+        "evidence": [
+          "059.4"
+        ]
+      },
+      "100": {
+        "answer": "S$14",
+        "evidence": [
+          "087.2"
+        ]
+      }
+    },
+    "evidence": [
+      "005.1",
+      "015.4",
+      "059.4",
+      "087.2"
+    ]
+  },
+  {
+    "id": "q05",
+    "kind": "changed",
+    "question": "How much does Northwind Supply want for the StarTech 2U sliding rack rail kit these days?",
+    "target": {
+      "t": "price",
+      "sid": "s3"
+    },
+    "given": [
+      "Northwind Supply",
+      "StarTech 2U sliding rack rail kit"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$92",
+        "evidence": [
+          "004.1"
+        ]
+      },
+      "30": {
+        "answer": "S$92",
+        "evidence": [
+          "004.1"
+        ]
+      },
+      "60": {
+        "answer": "S$76",
+        "evidence": [
+          "059.2"
+        ]
+      },
+      "100": {
+        "answer": "S$95",
+        "evidence": [
+          "088.3"
+        ]
+      }
+    },
+    "evidence": [
+      "004.1",
+      "059.2",
+      "088.3"
+    ]
+  },
+  {
+    "id": "q06",
+    "kind": "changed",
+    "question": "What is Tom's latest figure for the Broadcom SFF-8643 to SATA breakout cable?",
+    "target": {
+      "t": "price",
+      "sid": "s5"
+    },
+    "given": [
+      "Broadcom SFF-8643 to SATA breakout cable"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$46",
+        "evidence": [
+          "002.3"
+        ]
+      },
+      "30": {
+        "answer": "S$46",
+        "evidence": [
+          "002.3"
+        ]
+      },
+      "60": {
+        "answer": "S$46",
+        "evidence": [
+          "037.2"
+        ]
+      },
+      "100": {
+        "answer": "S$33",
+        "evidence": [
+          "072.1"
+        ]
+      }
+    },
+    "evidence": [
+      "002.3",
+      "037.2",
+      "072.1"
+    ]
+  },
+  {
+    "id": "q07",
+    "kind": "changed",
+    "question": "How much is the Seagate IronWolf Pro 8TB hard drive these days?",
+    "target": {
+      "t": "price",
+      "sid": "s7"
+    },
+    "given": [
+      "Seagate IronWolf Pro 8TB hard drive"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "S$355",
+        "evidence": [
+          "022.2"
+        ]
+      },
+      "60": {
+        "answer": "S$355",
+        "evidence": [
+          "022.2"
+        ]
+      },
+      "100": {
+        "answer": "S$242",
+        "evidence": [
+          "089.2"
+        ]
+      }
+    },
+    "evidence": [
+      "022.2",
+      "089.2"
+    ]
+  },
+  {
+    "id": "q08",
+    "kind": "changed",
+    "question": "What is Tom's latest figure for the Broadcom MegaRAID 9361-8i RAID card?",
+    "target": {
+      "t": "price",
+      "sid": "s6"
+    },
+    "given": [
+      "Broadcom MegaRAID 9361-8i RAID card"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$491",
+        "evidence": [
+          "009.1"
+        ]
+      },
+      "30": {
+        "answer": "S$491",
+        "evidence": [
+          "009.1"
+        ]
+      },
+      "60": {
+        "answer": "S$436",
+        "evidence": [
+          "056.4"
+        ]
+      },
+      "100": {
+        "answer": "S$436",
+        "evidence": [
+          "093.2"
+        ]
+      }
+    },
+    "evidence": [
+      "009.1",
+      "056.4",
+      "093.2"
+    ]
+  },
+  {
+    "id": "q09",
+    "kind": "changed",
+    "question": "What is Harbor Computing asking for the TESmart 4-port HDMI KVM switch at the moment?",
+    "target": {
+      "t": "price",
+      "sid": "s2"
+    },
+    "given": [
+      "Harbor Computing",
+      "TESmart 4-port HDMI KVM switch"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "S$160",
+        "evidence": [
+          "008.2"
+        ]
+      },
+      "30": {
+        "answer": "S$102",
+        "evidence": [
+          "028.2"
+        ]
+      },
+      "60": {
+        "answer": "S$102",
+        "evidence": [
+          "038.2"
+        ]
+      },
+      "100": {
+        "answer": "S$102",
+        "evidence": [
+          "038.2"
+        ]
+      }
+    },
+    "evidence": [
+      "008.2",
+      "028.2",
+      "038.2"
+    ]
+  },
+  {
+    "id": "q10",
+    "kind": "thin",
+    "question": "What stand-in purchase did Tom almost make when the unit he wanted was missing from the shelves?",
+    "target": {
+      "t": "oneoff",
+      "field": "stopgap"
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "a no-name two-port SATA add-in controller from the discount shelf",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "30": {
+        "answer": "a no-name two-port SATA add-in controller from the discount shelf",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "60": {
+        "answer": "a no-name two-port SATA add-in controller from the discount shelf",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "100": {
+        "answer": "a no-name two-port SATA add-in controller from the discount shelf",
+        "evidence": [
+          "003.2"
+        ]
+      }
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q11",
+    "kind": "thin",
+    "question": "Which piece of kit proved impossible to find at first?",
+    "target": {
+      "t": "oneoff",
+      "field": "wanted"
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "Broadcom MegaRAID 9361-8i RAID card",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "30": {
+        "answer": "Broadcom MegaRAID 9361-8i RAID card",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "60": {
+        "answer": "Broadcom MegaRAID 9361-8i RAID card",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "100": {
+        "answer": "Broadcom MegaRAID 9361-8i RAID card",
+        "evidence": [
+          "003.2"
+        ]
+      }
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q12",
+    "kind": "thin",
+    "question": "What smarter route did Tom take rather than settling for the stand-in?",
+    "target": {
+      "t": "oneoff",
+      "field": "idea"
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "use the motherboard's built-in software mirroring",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "30": {
+        "answer": "use the motherboard's built-in software mirroring",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "60": {
+        "answer": "use the motherboard's built-in software mirroring",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "100": {
+        "answer": "use the motherboard's built-in software mirroring",
+        "evidence": [
+          "003.2"
+        ]
+      }
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q13",
+    "kind": "thin",
+    "question": "Which retailer was lacking the sought-after piece?",
+    "target": {
+      "t": "oneoff",
+      "field": "shop"
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "Kestrel Hardware",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "30": {
+        "answer": "Kestrel Hardware",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "60": {
+        "answer": "Kestrel Hardware",
+        "evidence": [
+          "003.2"
+        ]
+      },
+      "100": {
+        "answer": "Kestrel Hardware",
+        "evidence": [
+          "003.2"
+        ]
+      }
+    },
+    "evidence": [
+      "003.2"
+    ]
+  },
+  {
+    "id": "q14",
+    "kind": "thin",
+    "question": "What did a salesperson recommend Tom prioritise when selecting mechanical storage?",
+    "target": {
+      "t": "tip"
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "models with a five-year warranty",
+        "evidence": [
+          "043.4"
+        ]
+      },
+      "100": {
+        "answer": "models with a five-year warranty",
+        "evidence": [
+          "043.4"
+        ]
+      }
+    },
+    "evidence": [
+      "043.4"
+    ]
+  },
+  {
+    "id": "q15",
+    "kind": "two-hop",
+    "question": "Which seller carried the gear that Tom noticed becoming less costly on 15 September?",
+    "target": {
+      "t": "drop_shop",
+      "sid": "s4",
+      "day": 15
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "Silicon Alley",
+        "evidence": [
+          "005.1",
+          "015.4"
+        ]
+      },
+      "60": {
+        "answer": "Silicon Alley",
+        "evidence": [
+          "005.1",
+          "015.4"
+        ]
+      },
+      "100": {
+        "answer": "Silicon Alley",
+        "evidence": [
+          "005.1",
+          "015.4"
+        ]
+      }
+    },
+    "evidence": [
+      "005.1",
+      "015.4"
+    ]
+  },
+  {
+    "id": "q16",
+    "kind": "two-hop",
+    "question": "Who supplied the product whose tag Tom spotted sliding lower on 5 October?",
+    "target": {
+      "t": "drop_shop",
+      "sid": "s6",
+      "day": 35
+    },
+    "given": [],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "Kestrel Hardware",
+        "evidence": [
+          "009.1",
+          "035.2"
+        ]
+      },
+      "100": {
+        "answer": "Kestrel Hardware",
+        "evidence": [
+          "009.1",
+          "035.2"
+        ]
+      }
+    },
+    "evidence": [
+      "009.1",
+      "035.2"
+    ]
+  },
+  {
+    "id": "q17",
+    "kind": "two-hop",
+    "question": "What would Tom hand over right away for whatever Sunbird PC supplies?",
+    "target": {
+      "t": "shop_price",
+      "sid": "s7"
+    },
+    "given": [
+      "Sunbird PC"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "S$355",
+        "evidence": [
+          "022.2"
+        ]
+      },
+      "60": {
+        "answer": "S$355",
+        "evidence": [
+          "022.2"
+        ]
+      },
+      "100": {
+        "answer": "S$242",
+        "evidence": [
+          "022.2",
+          "089.2"
+        ]
+      }
+    },
+    "evidence": [
+      "022.2",
+      "089.2"
+    ]
+  },
+  {
+    "id": "q18",
+    "kind": "two-hop",
+    "question": "What is the asking figure for the product that Anvil Computers supplies?",
+    "target": {
+      "t": "shop_price",
+      "sid": "s8"
+    },
+    "given": [
+      "Anvil Computers"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "S$46",
+        "evidence": [
+          "043.5"
+        ]
+      },
+      "100": {
+        "answer": "S$37",
+        "evidence": [
+          "043.5",
+          "081.2"
+        ]
+      }
+    },
+    "evidence": [
+      "043.5",
+      "081.2"
+    ]
+  },
+  {
+    "id": "q19",
+    "kind": "nochange",
+    "question": "Has the price of the Intel Xeon Silver 4314 CPU at Praxis Tech changed since Tom first quoted it?",
+    "target": {
+      "t": "nochange",
+      "sid": "s0"
+    },
+    "given": [
+      "Intel Xeon Silver 4314 CPU",
+      "Praxis Tech"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "no",
+        "evidence": [
+          "001.2",
+          "004.3"
+        ]
+      },
+      "30": {
+        "answer": "no",
+        "evidence": [
+          "001.2",
+          "014.2"
+        ]
+      },
+      "60": {
+        "answer": "yes",
+        "evidence": [
+          "001.2",
+          "046.2"
+        ]
+      },
+      "100": {
+        "answer": "yes",
+        "evidence": [
+          "001.2",
+          "046.2"
+        ]
+      }
+    },
+    "evidence": [
+      "001.2",
+      "004.3",
+      "014.2",
+      "046.2"
+    ]
+  },
+  {
+    "id": "q20",
+    "kind": "nochange",
+    "question": "Has the price of the Broadcom SFF-8643 to SATA breakout cable at Rivet & Co changed since Tom first quoted it?",
+    "target": {
+      "t": "nochange",
+      "sid": "s5"
+    },
+    "given": [
+      "Broadcom SFF-8643 to SATA breakout cable",
+      "Rivet & Co"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "no",
+        "evidence": [
+          "002.3",
+          "017.2"
+        ]
+      },
+      "60": {
+        "answer": "no",
+        "evidence": [
+          "002.3",
+          "060.1"
+        ]
+      },
+      "100": {
+        "answer": "yes",
+        "evidence": [
+          "002.3",
+          "072.1"
+        ]
+      }
+    },
+    "evidence": [
+      "002.3",
+      "017.2",
+      "060.1",
+      "072.1"
+    ]
+  },
+  {
+    "id": "q21",
+    "kind": "rival",
+    "question": "Which shop is cheaper for the Kingston Server Premier 32GB DDR4-3200 ECC RAM: Lumen Direct or Tanjong Tech?",
+    "target": {
+      "t": "cheaper",
+      "sid": "s1",
+      "sid2": "s1r"
+    },
+    "given": [
+      "Kingston Server Premier 32GB DDR4-3200 ECC RAM"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "Lumen Direct",
+        "evidence": [
+          "024.1",
+          "029.1"
+        ]
+      },
+      "60": {
+        "answer": "Lumen Direct",
+        "evidence": [
+          "056.3",
+          "042.3"
+        ]
+      },
+      "100": {
+        "answer": "Lumen Direct",
+        "evidence": [
+          "090.2",
+          "088.1"
+        ]
+      }
+    },
+    "evidence": [
+      "024.1",
+      "029.1",
+      "042.3",
+      "056.3",
+      "088.1",
+      "090.2"
+    ]
+  },
+  {
+    "id": "q22",
+    "kind": "rival",
+    "question": "How much is Cobalt Components asking for the TESmart 4-port HDMI KVM switch?",
+    "target": {
+      "t": "price",
+      "sid": "s2r"
+    },
+    "given": [
+      "TESmart 4-port HDMI KVM switch"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "S$178",
+        "evidence": [
+          "013.1"
+        ]
+      },
+      "60": {
+        "answer": "S$178",
+        "evidence": [
+          "013.1"
+        ]
+      },
+      "100": {
+        "answer": "S$206",
+        "evidence": [
+          "064.1"
+        ]
+      }
+    },
+    "evidence": [
+      "013.1",
+      "064.1"
+    ]
+  },
+  {
+    "id": "q23",
+    "kind": "empty-priced",
+    "question": "How much does the StarTech 2U rack shelf cost?",
+    "target": {
+      "t": "unpriced"
+    },
+    "given": [
+      "StarTech 2U rack shelf"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "unknown",
+        "evidence": [
+          "031.2",
+          "059.5"
+        ]
+      },
+      "100": {
+        "answer": "unknown",
+        "evidence": [
+          "031.2",
+          "059.5",
+          "081.3",
+          "083.3"
+        ]
+      }
+    },
+    "evidence": [
+      "031.2",
+      "059.5",
+      "081.3",
+      "083.3"
+    ]
+  },
+  {
+    "id": "q24",
+    "kind": "empty-priced",
+    "question": "Which shop sells the StarTech 2U rack shelf, and for how much?",
+    "target": {
+      "t": "unpriced"
+    },
+    "given": [
+      "StarTech 2U rack shelf"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "unknown",
+        "evidence": [
+          "031.2",
+          "059.5"
+        ]
+      },
+      "100": {
+        "answer": "unknown",
+        "evidence": [
+          "031.2",
+          "059.5",
+          "081.3",
+          "083.3"
+        ]
+      }
+    },
+    "evidence": [
+      "031.2",
+      "059.5",
+      "081.3",
+      "083.3"
+    ]
+  },
+  {
+    "id": "q25",
+    "kind": "empty-absent",
+    "question": "How much was the AMD EPYC CPU?",
+    "target": {
+      "t": "absent"
+    },
+    "given": [
+      "AMD EPYC CPU"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "100": {
+        "answer": "unknown",
+        "evidence": []
+      }
+    },
+    "evidence": []
+  },
+  {
+    "id": "q26",
+    "kind": "empty-absent",
+    "question": "What did Tom pay for the Threadripper processor?",
+    "target": {
+      "t": "absent"
+    },
+    "given": [
+      "Threadripper processor"
+    ],
+    "as_of": {
+      "10": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "30": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "60": {
+        "answer": "unknown",
+        "evidence": []
+      },
+      "100": {
+        "answer": "unknown",
+        "evidence": []
+      }
+    },
+    "evidence": []
+  }
+]

@@ -1,0 +1,2859 @@
+[
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "001.1",
+    "day": 1,
+    "ts": "2026-09-01T08:09:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": 910,
+    "id": "001.2",
+    "day": 1,
+    "ts": "2026-09-01T21:13:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": 318,
+    "id": "002.1",
+    "day": 2,
+    "ts": "2026-09-02T13:29:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": "fan",
+    "sid": "s2",
+    "shop": "Orbit Electronics",
+    "price": 34,
+    "id": "003.1",
+    "day": 3,
+    "ts": "2026-09-03T17:47:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": "cooler",
+    "sid": null,
+    "shop": "Voltline Trading",
+    "price": null,
+    "id": "003.2",
+    "day": 3,
+    "ts": "2026-09-03T20:31:00+08:00",
+    "log_kind": "tell",
+    "fact": "oneoff"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "003.3",
+    "day": 3,
+    "ts": "2026-09-03T22:20:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "003.4",
+    "day": 3,
+    "ts": "2026-09-03T22:55:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "004.1",
+    "day": 4,
+    "ts": "2026-09-04T08:01:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": null,
+    "id": "004.2",
+    "day": 4,
+    "ts": "2026-09-04T13:07:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "006.1",
+    "day": 6,
+    "ts": "2026-09-06T08:37:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "006.2",
+    "day": 6,
+    "ts": "2026-09-06T11:44:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "006.3",
+    "day": 6,
+    "ts": "2026-09-06T18:08:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3",
+    "shop": "Gadget Barn",
+    "price": 589,
+    "id": "006.4",
+    "day": 6,
+    "ts": "2026-09-06T22:25:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "008.1",
+    "day": 8,
+    "ts": "2026-09-08T18:20:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "cooler",
+    "sid": "s5",
+    "shop": "Voltline Trading",
+    "price": 133,
+    "id": "008.2",
+    "day": 8,
+    "ts": "2026-09-08T18:29:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": 910,
+    "id": "008.3",
+    "day": 8,
+    "ts": "2026-09-08T20:03:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "008.4",
+    "day": 8,
+    "ts": "2026-09-08T22:34:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "009.1",
+    "day": 9,
+    "ts": "2026-09-09T07:17:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "thermal paste",
+    "sid": "s6",
+    "shop": "Mainframe Mart",
+    "price": 21,
+    "id": "009.2",
+    "day": 9,
+    "ts": "2026-09-09T07:44:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": "UPS",
+    "sid": "s4",
+    "shop": "Nimbus Hardware",
+    "price": 403,
+    "id": "009.3",
+    "day": 9,
+    "ts": "2026-09-09T12:10:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s3"
+    },
+    "id": "010.1",
+    "day": 10,
+    "ts": "2026-09-10T13:05:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "010.2",
+    "day": 10,
+    "ts": "2026-09-10T13:25:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "fan",
+    "sid": "s2",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s2"
+    },
+    "id": "010.3",
+    "day": 10,
+    "ts": "2026-09-10T19:54:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "011.1",
+    "day": 11,
+    "ts": "2026-09-11T07:40:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": 318,
+    "id": "012.1",
+    "day": 12,
+    "ts": "2026-09-12T13:02:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "UPS",
+    "sid": "s4",
+    "shop": "Nimbus Hardware",
+    "price": 314,
+    "id": "012.2",
+    "day": 12,
+    "ts": "2026-09-12T21:56:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "013.1",
+    "day": 13,
+    "ts": "2026-09-13T09:11:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "013.2",
+    "day": 13,
+    "ts": "2026-09-13T13:27:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "014.1",
+    "day": 14,
+    "ts": "2026-09-14T16:32:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "014.2",
+    "day": 14,
+    "ts": "2026-09-14T21:10:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "014.3",
+    "day": 14,
+    "ts": "2026-09-14T22:48:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "015.1",
+    "day": 15,
+    "ts": "2026-09-15T14:51:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": null,
+    "id": "016.1",
+    "day": 16,
+    "ts": "2026-09-16T22:18:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1r",
+    "shop": "TechHaven Singapore",
+    "price": 297,
+    "id": "017.1",
+    "day": 17,
+    "ts": "2026-09-17T17:36:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "017.2",
+    "day": 17,
+    "ts": "2026-09-17T18:09:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "fan",
+    "sid": "s2",
+    "shop": "Orbit Electronics",
+    "price": null,
+    "id": "017.3",
+    "day": 17,
+    "ts": "2026-09-17T18:13:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": 280,
+    "id": "018.1",
+    "day": 18,
+    "ts": "2026-09-18T08:58:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": "cooler",
+    "sid": "s5r",
+    "shop": "Bitwise Depot",
+    "price": 122,
+    "id": "018.2",
+    "day": 18,
+    "ts": "2026-09-18T12:00:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": "thermal paste",
+    "sid": "s6",
+    "shop": "Mainframe Mart",
+    "price": null,
+    "id": "018.3",
+    "day": 18,
+    "ts": "2026-09-18T22:17:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3",
+    "shop": "Gadget Barn",
+    "price": null,
+    "id": "018.4",
+    "day": 18,
+    "ts": "2026-09-18T23:08:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "020.1",
+    "day": 20,
+    "ts": "2026-09-20T19:02:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "020.2",
+    "day": 20,
+    "ts": "2026-09-20T19:55:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "shop",
+      "sid": "s0"
+    },
+    "id": "020.3",
+    "day": 20,
+    "ts": "2026-09-20T23:02:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": 910,
+    "id": "021.1",
+    "day": 21,
+    "ts": "2026-09-21T20:35:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "power supply",
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "021.2",
+    "day": 21,
+    "ts": "2026-09-21T21:39:00+08:00",
+    "log_kind": "tell",
+    "fact": "unpriced"
+  },
+  {
+    "cat": "cooler",
+    "sid": "s5r",
+    "shop": "Bitwise Depot",
+    "price": null,
+    "id": "021.3",
+    "day": 21,
+    "ts": "2026-09-21T21:50:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3",
+    "shop": "Gadget Barn",
+    "price": null,
+    "id": "021.4",
+    "day": 21,
+    "ts": "2026-09-21T22:39:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "shop",
+      "sid": "s0"
+    },
+    "id": "023.1",
+    "day": 23,
+    "ts": "2026-09-23T08:46:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "024.1",
+    "day": 24,
+    "ts": "2026-09-24T16:45:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "024.2",
+    "day": 24,
+    "ts": "2026-09-24T19:26:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": 280,
+    "id": "024.3",
+    "day": 24,
+    "ts": "2026-09-24T21:28:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "025.1",
+    "day": 25,
+    "ts": "2026-09-25T14:00:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "025.2",
+    "day": 25,
+    "ts": "2026-09-25T19:08:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "fan",
+    "sid": "s2",
+    "shop": "Orbit Electronics",
+    "price": 34,
+    "id": "025.3",
+    "day": 25,
+    "ts": "2026-09-25T21:48:00+08:00",
+    "log_kind": "tell",
+    "fact": "purchase"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "026.1",
+    "day": 26,
+    "ts": "2026-09-26T12:16:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "thermal paste",
+    "sid": "s6",
+    "shop": "Mainframe Mart",
+    "price": 21,
+    "id": "026.2",
+    "day": 26,
+    "ts": "2026-09-26T18:19:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "cable kit",
+    "sid": "s7",
+    "shop": "ByteBox",
+    "price": 106,
+    "id": "026.3",
+    "day": 26,
+    "ts": "2026-09-26T21:29:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": null,
+    "id": "027.1",
+    "day": 27,
+    "ts": "2026-09-27T18:18:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "027.2",
+    "day": 27,
+    "ts": "2026-09-27T22:50:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3",
+    "shop": "Gadget Barn",
+    "price": 452,
+    "id": "028.1",
+    "day": 28,
+    "ts": "2026-09-28T08:27:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3r",
+    "shop": "Pixel Parts SG",
+    "price": 629,
+    "id": "028.2",
+    "day": 28,
+    "ts": "2026-09-28T12:30:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "028.3",
+    "day": 28,
+    "ts": "2026-09-28T19:25:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "cooler",
+    "sid": "s5",
+    "shop": "Voltline Trading",
+    "price": null,
+    "id": "028.4",
+    "day": 28,
+    "ts": "2026-09-28T21:26:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "028.5",
+    "day": 28,
+    "ts": "2026-09-28T21:27:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": null,
+    "id": "029.1",
+    "day": 29,
+    "ts": "2026-09-29T21:41:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "030.1",
+    "day": 30,
+    "ts": "2026-09-30T19:22:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3",
+    "shop": "Gadget Barn",
+    "price": 452,
+    "id": "031.1",
+    "day": 31,
+    "ts": "2026-10-01T17:54:00+08:00",
+    "log_kind": "tell",
+    "fact": "purchase"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "031.2",
+    "day": 31,
+    "ts": "2026-10-01T18:34:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "031.3",
+    "day": 31,
+    "ts": "2026-10-01T19:04:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "032.1",
+    "day": 32,
+    "ts": "2026-10-02T14:12:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "032.2",
+    "day": 32,
+    "ts": "2026-10-02T16:58:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "cable kit",
+    "sid": "s7",
+    "shop": "ByteBox",
+    "price": 106,
+    "id": "033.1",
+    "day": 33,
+    "ts": "2026-10-03T08:06:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "033.2",
+    "day": 33,
+    "ts": "2026-10-03T10:06:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3r",
+    "shop": "Pixel Parts SG",
+    "price": 629,
+    "id": "033.3",
+    "day": 33,
+    "ts": "2026-10-03T13:01:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": 766,
+    "id": "033.4",
+    "day": 33,
+    "ts": "2026-10-03T22:32:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": 280,
+    "id": "033.5",
+    "day": 33,
+    "ts": "2026-10-03T22:34:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "034.1",
+    "day": 34,
+    "ts": "2026-10-04T12:47:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "RAM",
+    "sid": null,
+    "shop": "Kopi PC Corner",
+    "price": null,
+    "id": "034.2",
+    "day": 34,
+    "ts": "2026-10-04T13:35:00+08:00",
+    "log_kind": "tell",
+    "fact": "tip"
+  },
+  {
+    "cat": "UPS",
+    "sid": "s4",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s4"
+    },
+    "id": "034.3",
+    "day": 34,
+    "ts": "2026-10-04T19:47:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "034.4",
+    "day": 34,
+    "ts": "2026-10-04T20:26:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "RAM",
+    "sid": "s8",
+    "shop": "Kopi PC Corner",
+    "price": 314,
+    "id": "035.1",
+    "day": 35,
+    "ts": "2026-10-05T21:17:00+08:00",
+    "log_kind": "tell",
+    "fact": "first"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": 766,
+    "id": "036.1",
+    "day": 36,
+    "ts": "2026-10-06T17:31:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "cooler",
+    "sid": "s5",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s5"
+    },
+    "id": "036.2",
+    "day": 36,
+    "ts": "2026-10-06T19:21:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3",
+    "shop": "Gadget Barn",
+    "price": null,
+    "id": "036.3",
+    "day": 36,
+    "ts": "2026-10-06T22:24:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "cable kit",
+    "sid": "s7",
+    "shop": "ByteBox",
+    "price": null,
+    "id": "036.4",
+    "day": 36,
+    "ts": "2026-10-06T23:07:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "fan",
+    "sid": "s2",
+    "shop": "Orbit Electronics",
+    "price": null,
+    "id": "037.1",
+    "day": 37,
+    "ts": "2026-10-07T08:44:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": null,
+    "id": "037.2",
+    "day": 37,
+    "ts": "2026-10-07T13:11:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "thermal paste",
+    "sid": "s6",
+    "shop": "Mainframe Mart",
+    "price": null,
+    "id": "037.3",
+    "day": 37,
+    "ts": "2026-10-07T22:19:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "cooler",
+    "sid": "s5r",
+    "shop": "Bitwise Depot",
+    "price": null,
+    "id": "038.1",
+    "day": 38,
+    "ts": "2026-10-08T08:56:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "038.2",
+    "day": 38,
+    "ts": "2026-10-08T12:54:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "power supply",
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "038.3",
+    "day": 38,
+    "ts": "2026-10-08T17:44:00+08:00",
+    "log_kind": "tell",
+    "fact": "unpriced"
+  },
+  {
+    "cat": "UPS",
+    "sid": "s4",
+    "shop": "Nimbus Hardware",
+    "price": 314,
+    "id": "038.4",
+    "day": 38,
+    "ts": "2026-10-08T20:55:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "039.1",
+    "day": 39,
+    "ts": "2026-10-09T07:34:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "cooler",
+    "sid": "s5",
+    "shop": "Voltline Trading",
+    "price": 133,
+    "id": "039.2",
+    "day": 39,
+    "ts": "2026-10-09T18:30:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "039.3",
+    "day": 39,
+    "ts": "2026-10-09T22:33:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "040.1",
+    "day": 40,
+    "ts": "2026-10-10T22:37:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "cable kit",
+    "sid": "s7",
+    "shop": "ByteBox",
+    "price": null,
+    "id": "042.1",
+    "day": 42,
+    "ts": "2026-10-12T12:05:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1r",
+    "shop": "TechHaven Singapore",
+    "price": 186,
+    "id": "043.1",
+    "day": 43,
+    "ts": "2026-10-13T12:23:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "043.2",
+    "day": 43,
+    "ts": "2026-10-13T13:52:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": 280,
+    "id": "043.3",
+    "day": 43,
+    "ts": "2026-10-13T18:20:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "044.1",
+    "day": 44,
+    "ts": "2026-10-14T08:43:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "044.2",
+    "day": 44,
+    "ts": "2026-10-14T11:54:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "044.3",
+    "day": 44,
+    "ts": "2026-10-14T21:21:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": 766,
+    "id": "045.1",
+    "day": 45,
+    "ts": "2026-10-15T20:02:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "thermal paste",
+    "sid": "s6",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s6"
+    },
+    "id": "046.1",
+    "day": 46,
+    "ts": "2026-10-16T13:24:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s3"
+    },
+    "id": "046.2",
+    "day": 46,
+    "ts": "2026-10-16T22:20:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "047.1",
+    "day": 47,
+    "ts": "2026-10-17T07:50:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "047.2",
+    "day": 47,
+    "ts": "2026-10-17T18:31:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "shop",
+      "sid": "s0"
+    },
+    "id": "048.1",
+    "day": 48,
+    "ts": "2026-10-18T12:17:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "048.2",
+    "day": 48,
+    "ts": "2026-10-18T16:17:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": null,
+    "id": "048.3",
+    "day": 48,
+    "ts": "2026-10-18T18:51:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "thermal paste",
+    "sid": "s6",
+    "shop": "Mainframe Mart",
+    "price": 14,
+    "id": "049.1",
+    "day": 49,
+    "ts": "2026-10-19T13:27:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "049.2",
+    "day": 49,
+    "ts": "2026-10-19T14:59:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "RAM",
+    "sid": "s8",
+    "shop": "Kopi PC Corner",
+    "price": null,
+    "id": "050.1",
+    "day": 50,
+    "ts": "2026-10-20T08:08:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "050.2",
+    "day": 50,
+    "ts": "2026-10-20T20:38:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": null,
+    "id": "050.3",
+    "day": 50,
+    "ts": "2026-10-20T21:03:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "051.1",
+    "day": 51,
+    "ts": "2026-10-21T19:51:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "cable kit",
+    "sid": "s7",
+    "shop": "ByteBox",
+    "price": null,
+    "id": "051.2",
+    "day": 51,
+    "ts": "2026-10-21T21:48:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "053.1",
+    "day": 53,
+    "ts": "2026-10-23T09:47:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "053.2",
+    "day": 53,
+    "ts": "2026-10-23T15:27:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "RAM",
+    "sid": "s8",
+    "shop": "Kopi PC Corner",
+    "price": 314,
+    "id": "053.3",
+    "day": 53,
+    "ts": "2026-10-23T17:35:00+08:00",
+    "log_kind": "tell",
+    "fact": "purchase"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1r",
+    "shop": "TechHaven Singapore",
+    "price": null,
+    "id": "054.1",
+    "day": 54,
+    "ts": "2026-10-24T12:31:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "054.2",
+    "day": 54,
+    "ts": "2026-10-24T17:35:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "054.3",
+    "day": 54,
+    "ts": "2026-10-24T21:14:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "055.1",
+    "day": 55,
+    "ts": "2026-10-25T11:48:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "055.2",
+    "day": 55,
+    "ts": "2026-10-25T20:01:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "056.1",
+    "day": 56,
+    "ts": "2026-10-26T08:13:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "cooler",
+    "sid": "s5",
+    "shop": "Voltline Trading",
+    "price": 97,
+    "id": "056.2",
+    "day": 56,
+    "ts": "2026-10-26T13:43:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "057.1",
+    "day": 57,
+    "ts": "2026-10-27T19:04:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "fan",
+    "sid": "s2",
+    "shop": "Orbit Electronics",
+    "price": null,
+    "id": "057.2",
+    "day": 57,
+    "ts": "2026-10-27T20:33:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3",
+    "shop": "Gadget Barn",
+    "price": null,
+    "id": "058.1",
+    "day": 58,
+    "ts": "2026-10-28T08:21:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": 280,
+    "id": "058.2",
+    "day": 58,
+    "ts": "2026-10-28T12:18:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "058.3",
+    "day": 58,
+    "ts": "2026-10-28T13:08:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "059.1",
+    "day": 59,
+    "ts": "2026-10-29T12:54:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": 766,
+    "id": "059.2",
+    "day": 59,
+    "ts": "2026-10-29T17:49:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "059.3",
+    "day": 59,
+    "ts": "2026-10-29T21:38:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "power supply",
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "060.1",
+    "day": 60,
+    "ts": "2026-10-30T08:06:00+08:00",
+    "log_kind": "tell",
+    "fact": "unpriced"
+  },
+  {
+    "cat": "cooler",
+    "sid": "s5",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s5"
+    },
+    "id": "060.2",
+    "day": 60,
+    "ts": "2026-10-30T08:14:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "060.3",
+    "day": 60,
+    "ts": "2026-10-30T08:55:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "060.4",
+    "day": 60,
+    "ts": "2026-10-30T13:27:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "UPS",
+    "sid": "s4",
+    "shop": "Nimbus Hardware",
+    "price": 314,
+    "id": "061.1",
+    "day": 61,
+    "ts": "2026-10-31T22:41:00+08:00",
+    "log_kind": "tell",
+    "fact": "purchase"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3r",
+    "shop": "Pixel Parts SG",
+    "price": null,
+    "id": "062.1",
+    "day": 62,
+    "ts": "2026-11-01T12:32:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "062.2",
+    "day": 62,
+    "ts": "2026-11-01T19:20:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "062.3",
+    "day": 62,
+    "ts": "2026-11-01T20:01:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "RAM",
+    "sid": "s8",
+    "shop": "Kopi PC Corner",
+    "price": 314,
+    "id": "062.4",
+    "day": 62,
+    "ts": "2026-11-01T20:53:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "UPS",
+    "sid": "s4",
+    "shop": "Nimbus Hardware",
+    "price": null,
+    "id": "063.1",
+    "day": 63,
+    "ts": "2026-11-02T08:44:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "cable kit",
+    "sid": "s7",
+    "shop": "ByteBox",
+    "price": null,
+    "id": "063.2",
+    "day": 63,
+    "ts": "2026-11-02T12:20:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": null,
+    "id": "063.3",
+    "day": 63,
+    "ts": "2026-11-02T23:08:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "thermal paste",
+    "sid": "s6",
+    "shop": "Mainframe Mart",
+    "price": 14,
+    "id": "064.1",
+    "day": 64,
+    "ts": "2026-11-03T18:03:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "064.2",
+    "day": 64,
+    "ts": "2026-11-03T20:19:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "power supply",
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "psu"
+    },
+    "id": "064.3",
+    "day": 64,
+    "ts": "2026-11-03T20:23:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "fan",
+    "sid": "s2",
+    "shop": "Orbit Electronics",
+    "price": 23,
+    "id": "064.4",
+    "day": 64,
+    "ts": "2026-11-03T22:47:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "065.1",
+    "day": 65,
+    "ts": "2026-11-04T13:10:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3r",
+    "shop": "Pixel Parts SG",
+    "price": 703,
+    "id": "065.2",
+    "day": 65,
+    "ts": "2026-11-04T18:34:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "066.1",
+    "day": 66,
+    "ts": "2026-11-05T20:39:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "cable kit",
+    "sid": "s7",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s7"
+    },
+    "id": "066.2",
+    "day": 66,
+    "ts": "2026-11-05T21:22:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3",
+    "shop": "Gadget Barn",
+    "price": 379,
+    "id": "066.3",
+    "day": 66,
+    "ts": "2026-11-05T22:25:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": "cable kit",
+    "sid": "s7",
+    "shop": "ByteBox",
+    "price": 128,
+    "id": "067.1",
+    "day": 67,
+    "ts": "2026-11-06T12:50:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "067.2",
+    "day": 67,
+    "ts": "2026-11-06T18:04:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "067.3",
+    "day": 67,
+    "ts": "2026-11-06T19:19:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "UPS",
+    "sid": "s4",
+    "shop": "Nimbus Hardware",
+    "price": 314,
+    "id": "068.1",
+    "day": 68,
+    "ts": "2026-11-07T12:12:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "068.2",
+    "day": 68,
+    "ts": "2026-11-07T15:42:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "070.1",
+    "day": 70,
+    "ts": "2026-11-09T07:40:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "070.2",
+    "day": 70,
+    "ts": "2026-11-09T08:14:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "070.3",
+    "day": 70,
+    "ts": "2026-11-09T19:31:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "RAM",
+    "sid": "s8",
+    "shop": "Kopi PC Corner",
+    "price": 220,
+    "id": "071.1",
+    "day": 71,
+    "ts": "2026-11-10T17:43:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "071.2",
+    "day": 71,
+    "ts": "2026-11-10T22:08:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "thermal paste",
+    "sid": "s6",
+    "shop": "Mainframe Mart",
+    "price": null,
+    "id": "072.1",
+    "day": 72,
+    "ts": "2026-11-11T08:19:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "UPS",
+    "sid": "s4",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s4"
+    },
+    "id": "072.2",
+    "day": 72,
+    "ts": "2026-11-11T13:29:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "072.3",
+    "day": 72,
+    "ts": "2026-11-11T16:21:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": null,
+    "id": "072.4",
+    "day": 72,
+    "ts": "2026-11-11T18:02:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": 310,
+    "id": "072.5",
+    "day": 72,
+    "ts": "2026-11-11T23:15:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "073.1",
+    "day": 73,
+    "ts": "2026-11-12T09:36:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "074.1",
+    "day": 74,
+    "ts": "2026-11-13T11:12:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "074.2",
+    "day": 74,
+    "ts": "2026-11-13T12:21:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": 766,
+    "id": "074.3",
+    "day": 74,
+    "ts": "2026-11-13T12:44:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "RAM",
+    "sid": "s8",
+    "shop": "Kopi PC Corner",
+    "price": null,
+    "id": "075.1",
+    "day": 75,
+    "ts": "2026-11-14T12:38:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "shop",
+      "sid": "s0"
+    },
+    "id": "075.2",
+    "day": 75,
+    "ts": "2026-11-14T21:30:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "075.3",
+    "day": 75,
+    "ts": "2026-11-14T21:44:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "076.1",
+    "day": 76,
+    "ts": "2026-11-15T13:55:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "076.2",
+    "day": 76,
+    "ts": "2026-11-15T18:28:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "077.1",
+    "day": 77,
+    "ts": "2026-11-16T07:49:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "thermal paste",
+    "sid": "s6",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s6"
+    },
+    "id": "077.2",
+    "day": 77,
+    "ts": "2026-11-16T12:27:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "077.3",
+    "day": 77,
+    "ts": "2026-11-16T17:43:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "077.4",
+    "day": 77,
+    "ts": "2026-11-16T18:24:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "078.1",
+    "day": 78,
+    "ts": "2026-11-17T08:10:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "thermal paste",
+    "sid": "s6",
+    "shop": "Mainframe Mart",
+    "price": 17,
+    "id": "078.2",
+    "day": 78,
+    "ts": "2026-11-17T13:40:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1r",
+    "shop": "TechHaven Singapore",
+    "price": null,
+    "id": "079.1",
+    "day": 79,
+    "ts": "2026-11-18T18:05:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "080.1",
+    "day": 80,
+    "ts": "2026-11-19T13:22:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "080.2",
+    "day": 80,
+    "ts": "2026-11-19T18:10:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": null,
+    "id": "080.3",
+    "day": 80,
+    "ts": "2026-11-19T18:20:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": null,
+    "id": "080.4",
+    "day": 80,
+    "ts": "2026-11-19T18:41:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "cooler",
+    "sid": "s5r",
+    "shop": "Bitwise Depot",
+    "price": 80,
+    "id": "081.1",
+    "day": 81,
+    "ts": "2026-11-20T12:31:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": "RAM",
+    "sid": "s8",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s8"
+    },
+    "id": "081.2",
+    "day": 81,
+    "ts": "2026-11-20T13:27:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "081.3",
+    "day": 81,
+    "ts": "2026-11-20T22:05:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "082.1",
+    "day": 82,
+    "ts": "2026-11-21T20:27:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "cable kit",
+    "sid": "s7",
+    "shop": "ByteBox",
+    "price": 128,
+    "id": "082.2",
+    "day": 82,
+    "ts": "2026-11-21T21:21:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "shop",
+      "sid": "s0"
+    },
+    "id": "082.3",
+    "day": 82,
+    "ts": "2026-11-21T23:26:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "083.1",
+    "day": 83,
+    "ts": "2026-11-22T16:11:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "power supply",
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "084.1",
+    "day": 84,
+    "ts": "2026-11-23T12:30:00+08:00",
+    "log_kind": "tell",
+    "fact": "unpriced"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "084.2",
+    "day": 84,
+    "ts": "2026-11-23T16:00:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3r",
+    "shop": "Pixel Parts SG",
+    "price": null,
+    "id": "084.3",
+    "day": 84,
+    "ts": "2026-11-23T18:11:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "086.1",
+    "day": 86,
+    "ts": "2026-11-25T12:48:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "shop",
+      "sid": "s0"
+    },
+    "id": "086.2",
+    "day": 86,
+    "ts": "2026-11-25T20:12:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": 766,
+    "id": "087.1",
+    "day": 87,
+    "ts": "2026-11-26T08:45:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": 310,
+    "id": "087.2",
+    "day": 87,
+    "ts": "2026-11-26T17:42:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1r",
+    "shop": "TechHaven Singapore",
+    "price": 155,
+    "id": "087.3",
+    "day": 87,
+    "ts": "2026-11-26T18:10:00+08:00",
+    "log_kind": "tell",
+    "fact": "change"
+  },
+  {
+    "cat": "UPS",
+    "sid": "s4",
+    "shop": "Nimbus Hardware",
+    "price": null,
+    "id": "087.4",
+    "day": 87,
+    "ts": "2026-11-26T21:12:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "088.1",
+    "day": 88,
+    "ts": "2026-11-27T07:31:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "088.2",
+    "day": 88,
+    "ts": "2026-11-27T13:12:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "089.1",
+    "day": 89,
+    "ts": "2026-11-28T08:34:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "089.2",
+    "day": 89,
+    "ts": "2026-11-28T14:54:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "089.3",
+    "day": 89,
+    "ts": "2026-11-28T22:48:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "091.1",
+    "day": 91,
+    "ts": "2026-11-30T18:59:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "092.1",
+    "day": 92,
+    "ts": "2026-12-01T10:27:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "motherboard",
+    "sid": "s3",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s3"
+    },
+    "id": "092.2",
+    "day": 92,
+    "ts": "2026-12-01T18:15:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "092.3",
+    "day": 92,
+    "ts": "2026-12-01T20:02:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": null,
+    "id": "093.1",
+    "day": 93,
+    "ts": "2026-12-02T12:27:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": null,
+    "id": "093.2",
+    "day": 93,
+    "ts": "2026-12-02T20:45:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "RAM",
+    "sid": "s8",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s8"
+    },
+    "id": "096.1",
+    "day": 96,
+    "ts": "2026-12-05T08:02:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "096.2",
+    "day": 96,
+    "ts": "2026-12-05T08:40:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "096.3",
+    "day": 96,
+    "ts": "2026-12-05T13:15:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "cable kit",
+    "sid": "s7",
+    "shop": "ByteBox",
+    "price": 128,
+    "id": "096.4",
+    "day": 96,
+    "ts": "2026-12-05T18:41:00+08:00",
+    "log_kind": "tell",
+    "fact": "purchase"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "096.5",
+    "day": 96,
+    "ts": "2026-12-05T19:02:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": "Circuit Alley",
+    "price": 766,
+    "id": "097.1",
+    "day": 97,
+    "ts": "2026-12-06T07:37:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "097.2",
+    "day": 97,
+    "ts": "2026-12-06T07:44:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "RAM",
+    "sid": "s8",
+    "shop": "Kopi PC Corner",
+    "price": null,
+    "id": "097.3",
+    "day": 97,
+    "ts": "2026-12-06T09:21:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "cooler",
+    "sid": "s5",
+    "shop": "Voltline Trading",
+    "price": null,
+    "id": "097.4",
+    "day": 97,
+    "ts": "2026-12-06T18:22:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "fan",
+    "sid": "s2",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s2"
+    },
+    "id": "097.5",
+    "day": 97,
+    "ts": "2026-12-06T22:48:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": 310,
+    "id": "098.1",
+    "day": 98,
+    "ts": "2026-12-07T13:21:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "098.2",
+    "day": 98,
+    "ts": "2026-12-07T16:00:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "099.1",
+    "day": 99,
+    "ts": "2026-12-08T08:44:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s1"
+    },
+    "id": "099.2",
+    "day": 99,
+    "ts": "2026-12-08T12:44:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  },
+  {
+    "cat": null,
+    "sid": null,
+    "shop": null,
+    "price": null,
+    "id": "099.3",
+    "day": 99,
+    "ts": "2026-12-08T18:20:00+08:00",
+    "log_kind": "chatter",
+    "fact": "chatter"
+  },
+  {
+    "cat": "RAM",
+    "sid": "s8",
+    "shop": "Kopi PC Corner",
+    "price": 220,
+    "id": "100.1",
+    "day": 100,
+    "ts": "2026-12-09T12:47:00+08:00",
+    "log_kind": "tell",
+    "fact": "restate"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1",
+    "shop": "Merlion Micro",
+    "price": null,
+    "id": "100.2",
+    "day": 100,
+    "ts": "2026-12-09T13:25:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "SSD",
+    "sid": "s1r",
+    "shop": "TechHaven Singapore",
+    "price": null,
+    "id": "100.3",
+    "day": 100,
+    "ts": "2026-12-09T17:48:00+08:00",
+    "log_kind": "tell",
+    "fact": "nochange"
+  },
+  {
+    "cat": "GPU",
+    "sid": "s0",
+    "shop": null,
+    "price": null,
+    "target": {
+      "type": "price",
+      "sid": "s0"
+    },
+    "id": "100.4",
+    "day": 100,
+    "ts": "2026-12-09T20:13:00+08:00",
+    "log_kind": "ask",
+    "fact": "ask"
+  }
+]
