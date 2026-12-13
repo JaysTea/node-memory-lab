@@ -180,8 +180,17 @@ def export_graph(node_memory, texts, path="view/graph.json", label=""):
             seen.add(id(link))
             a, b = link.node_pair
             if id(a) in index and id(b) in index:
-                links.append({"a": index[id(a)], "b": index[id(b)], "w": round(link.weight, 4),
-                              "shared words": sorted(a.words & b.words)})
+                shared = sorted(a.words & b.words)
+                row = {"a": index[id(a)], "b": index[id(b)], "w": round(link.weight, 4),
+                       "shared words": shared,
+                       # the correlation of the two notes, worked out NOW with today's word counts
+                       # (it can differ from the score at the moment the link was made: counts grow)
+                       "score now": round(sum(node_memory.weight(word) for word in shared), 4)}
+                # any other plain field he puts on a Link (a score, a reason, a date...) is shown too
+                for key, value in vars(link).items():
+                    if key not in ("node_pair", "weight") and isinstance(value, (int, float, str, bool)):
+                        row[key] = value
+                links.append(row)
     with open(path, "w") as f:
         json.dump({"label": label, "nodes": nodes, "links": links}, f, indent=1)
     print("Wrote {0}: {1} nodes, {2} links".format(path, len(nodes), len(links)))
