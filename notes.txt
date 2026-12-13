@@ -1,0 +1,7 @@
+The home server is called fedora-server and it runs the cats' chats.
+The laptop is called TheSwarm and it goes to school every day.
+The machine with the two graphics cards is called theclowder.
+The Gigabyte card sits in the top slot and runs hotter than the MSI card below it.
+The speech service listens on the MSI card and turns a spoken clip into text in about a third of a second.
+Ivy is the local assistant and she lives on theclowder.
+The RTX 3090 draws 260 watts.
