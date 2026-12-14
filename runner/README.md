@@ -42,6 +42,9 @@ A class that can be built with no arguments, with a `name` and four methods. `no
   The reply is the question plus the fetched notes, quoted: `common.reply_text(question, notes)` writes it.
   The runner counts a fetched reply as having fetched the notes that ask returned.
 - `probe` changes nothing in the lane: no note stored, nothing strengthened.
+- `examined` is optional: an integer, the work count of that `ask` or `probe`: how many stored notes the lane
+  examined (compared against the question or visited) to produce the answer. Missing means unknown. The runner
+  copies it into each question's result and summarises it per checkpoint (see the results file).
 - `steps` is optional: what the lane did, in order, for the racing screen; `common.Steps` makes the list
   (`what`, `detail`, `ids`, `t_ms` each).
 
@@ -62,11 +65,13 @@ Measured per question: notes fetched, tokens handed over (characters / 4), steps
 ## The two lanes
 
 - `plain-rag` (`lanes/plain_rag.py`): every message is a note with an embedding; a question fetches the best 5
-  by cosine that score at least 0.55; none above that = "I don't know".
+  by cosine that score at least 0.55; none above that = "I don't know". `examined` = every stored note (the
+  memory size at that moment).
 - `graph-rag` (`lanes/graph_rag.py`): the same store plus a graph. Notes are linked to the entities they mention
   (names, models, abbreviations; simple rules, no model). Question: 3 vector hits are the seeds; notes sharing
   entities with a seed are neighbours and score the seed's score times the share of the seed's entity weight
-  (rare entities weigh more; very common ones are ignored); best 5 at least 0.55.
+  (rare entities weigh more; very common ones are ignored); best 5 at least 0.55. `examined` = every stored
+  note (the seed scan) + for each seed, the neighbour notes scored from it (a note reached from two seeds counts twice).
 - `plain-rag-no-replies`: plain RAG that does not store questions and replies. Not in the default run.
 
 ## The results file (`results/v2-build.json`)
@@ -77,5 +82,9 @@ Measured per question: notes fetched, tokens handed over (characters / 4), steps
             question: id, kind, question, answer, evidence, fetched, correct, found, declined, n_notes, tokens,
                       time_ms, embed_ms, total_ms, n_steps, notes[{id,text,score}], steps[{t_ms,what,detail,ids}]
         log_asks      the 60 in-log asks, same fields plus day, ts and steps (including "store my reply")
+        work          per checkpoint, next to `summary` and `questions`: memory_size (notes the lane holds, from
+                      `lane.notes` if it has that list, else null), questions, mean_examined, median_examined,
+                      and by_kind -> KIND -> the same three numbers (null when the lane did not report `examined`)
+                      each question also has `examined`
         timing_ms     time spent in tell / ask / night over the whole run
         log_asks_correct

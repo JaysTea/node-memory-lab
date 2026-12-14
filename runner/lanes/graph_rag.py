@@ -82,6 +82,7 @@ class GraphRag(PlainRag):
 
     def _fetch(self, text, steps):
         steps.add("embed the question")
+        self.last_examined = len(self.notes)     # the seed scan compares the question with every stored note
         if not self.notes:
             steps.add("nothing stored yet")
             return []
@@ -104,11 +105,12 @@ class GraphRag(PlainRag):
                 for other in self.notes_with[entity]:
                     if other != seed:
                         shared[other] = shared.get(other, 0.0) + weight
+            self.last_examined += len(shared)    # each neighbour scored from this seed is one more note visited
             for other, weight in shared.items():
                 score = float(scores[seed]) * NEIGHBOUR_DISCOUNT * (weight / total)
                 if score > candidate.get(other, 0.0):
                     candidate[other] = score
-        steps.add(f"walk the graph from the seeds: {len(candidate) - len(seeds)} neighbours found",
+        steps.add(f"walk the graph from the seeds: {len(candidate) - len(seeds)} neighbours found; examined {self.last_examined} notes ({len(self.notes)} in the seed scan + {self.last_examined - len(self.notes)} visited in the walk)",
                   ids=[self.notes[i]["id"] for i in candidate if i not in seeds][:12])
         best = sorted(candidate, key=lambda i: (-candidate[i], i))[: self.k]
         kept = [i for i in best if candidate[i] >= self.min_score]

@@ -23,6 +23,7 @@ class PlainRag:
         self.notes = []          # {"id", "kind", "ts", "text"}
         self.vectors = []        # one vector per note, same order
         self._matrix = None      # all vectors stacked, rebuilt when a note was added
+        self.last_examined = 0   # work count of the last fetch: stored notes examined (see README)
 
     # ---- the four methods the runner calls -------------------------------------------------------
 
@@ -32,18 +33,20 @@ class PlainRag:
     def ask(self, note_id, ts, text):
         steps = Steps()
         notes = self._fetch(text, steps)
+        examined = self.last_examined
         if self.store_replies:
             self._store(note_id, ts, "ask", text)
             steps.add("store the question as a note")
             reply = reply_text(text, notes)
             self._store(note_id + "r", ts, "reply", reply)
             steps.add("store my reply as a note", reply)
-        return {"notes": notes, "steps": steps.items}
+        return {"notes": notes, "steps": steps.items, "examined": examined}
 
     def probe(self, text):
         """Same search as ask, but nothing is stored."""
         steps = Steps()
-        return {"notes": self._fetch(text, steps), "steps": steps.items}
+        notes = self._fetch(text, steps)
+        return {"notes": notes, "steps": steps.items, "examined": self.last_examined}
 
     def night(self, date):
         pass                     # plain RAG has no night
@@ -63,6 +66,7 @@ class PlainRag:
 
     def _fetch(self, text, steps):
         steps.add("embed the question")
+        self.last_examined = len(self.notes)     # the comparison below looks at every stored note, once
         if not self.notes:
             steps.add("nothing stored yet")
             return []

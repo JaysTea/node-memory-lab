@@ -62,7 +62,7 @@ def one_result(item, answer, evidence, outcome, ms, embed_ms, reply_quotes):
               "evidence": evidence}
     result.update(mark(answer, evidence, notes, reply_quotes))
     result.update({"time_ms": round(ms, 2), "embed_ms": round(embed_ms, 2),
-                   "total_ms": round(ms + embed_ms, 2), "n_steps": len(steps) if steps is not None else None,
+                   "total_ms": round(ms + embed_ms, 2), "examined": outcome.get("examined"), "n_steps": len(steps) if steps is not None else None,
                    "notes": note_summary(notes), "steps": steps})
     return result
 
@@ -83,6 +83,21 @@ def summarise(results):
         "median_total_ms": round(statistics.median(r["total_ms"] for r in results), 2),
         "mean_steps": round(statistics.mean(steps), 2) if steps else None,
     }
+
+
+def work_summary(results, memory_size):
+    """The work count of one checkpoint: memory size, and notes examined per marking question (None = unknown)."""
+    def stats(rs):
+        values = [r["examined"] for r in rs if r.get("examined") is not None]
+        if not values:
+            return {"questions": len(rs), "mean_examined": None, "median_examined": None}
+        return {"questions": len(rs), "mean_examined": round(statistics.mean(values), 2),
+                "median_examined": statistics.median(values)}
+    out = {"memory_size": memory_size}
+    out.update(stats(results))
+    kinds = sorted({r["kind"] for r in results})
+    out["by_kind"] = {k: stats([r for r in results if r["kind"] == k]) for k in kinds}
+    return out
 
 
 def run_lane(lane, log, questions, asks_truth, meta):
@@ -122,7 +137,8 @@ def run_lane(lane, log, questions, asks_truth, meta):
                 truth = q["as_of"][str(day)]
                 outcome, ms, embed_ms = timed(lane.probe, q["question"])
                 results.append(one_result(q, truth["answer"], truth["evidence"], outcome, ms, embed_ms, reply_quotes))
-            out["checkpoints"][str(day)] = {"summary": summarise(results), "questions": results}
+            out["checkpoints"][str(day)] = {"summary": summarise(results), "questions": results,
+                                           "work": work_summary(results, len(lane.notes) if hasattr(lane, "notes") else None)}
 
     out["timing_ms"] = {k: round(v, 1) for k, v in out["timing_ms"].items()}
     out["log_asks_correct"] = {"correct": sum(r["correct"] for r in log_asks), "asks": len(log_asks)}
