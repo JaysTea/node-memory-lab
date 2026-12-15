@@ -10,10 +10,12 @@ def data(filename):
         return data_list
     
 class Node:
-    def __init__(self, line):
+    def __init__(self, line, type="", date_in=0, date_out=0):
+        self.original = line
         self.words = set()
-        self.date_in = 0
-        self.date_out = 0
+        self.type = type
+        self.date_in = date_in
+        self.date_out = date_out
         self.link_list = []
         words = self.createWordSet(line)
 
@@ -55,31 +57,33 @@ class Link:
         self.weight += (1 - self.weight) * 0.2
 
 class NodeMemory:
-    def __init__(self, data_list):
+    def __init__(self, data_list=None):
         self.word_dict = {}
         self.node_list = []
         self.today_node_context = []
-        self.dataToNodes(data_list)
+        if(data_list!= None): self.dataToNodes(data_list)
         return
 
-    def addNode(self, line):
-        new_node = Node(line)
-        for word in new_node.words:
-            if (word in self.word_dict):
-                self.word_dict[word] += 1
-            else:
-                self.word_dict[word] = 1
+    def addNode(self, line, type="", date_in=0, date_out=0):
+        new_node = Node(line, type, date_in, date_out)
+        # Check if it is not a probing node
+        if (type != "probe"):
+            for word in new_node.words:
+                if (word in self.word_dict):
+                    self.word_dict[word] += 1
+                else:
+                    self.word_dict[word] = 1
 
-        # check its correlation and add linkage
-        self.correlationLink (new_node)
-
+            # check its correlation and add linkage
+            self.correlationLink(new_node)
+            self.node_list.append(new_node)
         return new_node
 
     # Use add node to add to node_list
     def dataToNodes(self, data_list):
         for line in data_list:
             # Create and add nodes to the nodelist
-            self.node_list.append(self.addNode(line))
+            self.addNode(line)
 
     # Get weight of word
     def weight(self, word):
@@ -135,31 +139,31 @@ class NodeMemory:
                             break
 
     # Best match of the question
-    def getBestMatch(self, line, bestmatch=3):
+    def getBestMatch(self, line, date_in=0, type="ask", bestmatch=3):
         # Split into words || Actually we can this into a node as well,
         # that way we can save this as something to be consolidated as well?
-        new_node = Node(line) # New Node
+
+        new_node = self.addNode(line, type, date_in) # New Node
+
         nodes_with_score = ()
-        print ("Score")
-        print ("--------------------")
+
+        #TODO: Somewhere here prepare for strengthening Links
+
         # Check which nodes match up against this (Default 3)
-        node_count = 0
         for node in self.node_list:
             match_score = 0
             for word in node.words & new_node.words:
                 match_score += self.weight(word)
 
-            #Add node index and score to tuple
-            nodes_with_score += (node_count,match_score),
-            print ("Node {0}: {1}".format(node_count,match_score))
-
-            node_count += 1
-
+            #Add node and score to tuple
+            nodes_with_score += (node, match_score),
+    
 
         # Append the question as a context to be kept in consolidation
-        self.today_node_context.append(new_node)
+        if (type!= "probe"): self.today_node_context.append(new_node)
+
         nodes_with_score = sorted(nodes_with_score, key=lambda node: node[1], reverse=True)
-        return nodes_with_score[:bestmatch]
+        return ((new_node ,nodes_with_score[:bestmatch]))
     
     # write to file
 
@@ -218,4 +222,4 @@ def main():
     for i,x in best_match:
         print("{0}\nScore: [{1}]\n".format(node_memory.node_list[i].words,x))
 
-main()
+#main()
