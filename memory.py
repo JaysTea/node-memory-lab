@@ -98,9 +98,9 @@ class NodeMemory:
 
         numerator = 0
         for node in self.node_list:
-            numerator += node.curr_correlation - self.c_mean
+            numerator += (node.curr_correlation - self.c_mean)**2
 
-        self.pop_sd = math.sqrt(numerator**2/len(self.node_list))
+        self.pop_sd = math.sqrt(numerator/len(self.node_list))
 
     # This shit is O(n^2) ...Man
     def calculateMatch(self,questionNode, node_dict):
