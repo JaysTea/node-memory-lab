@@ -61,10 +61,11 @@ class NodeMemory:
         self.word_dict = {}
         self.node_list = []
         self.link_list = []
+        self.link_list_used = []
         self.today_node_context = []
         self.c_mean = 0
         self.pop_sd = 0
-        self.sorted = False #My stopgap and overhead to see if one nightly has happened already
+
         if(data_list!= None): self.dataToNodes(data_list)
         return
 
@@ -79,10 +80,10 @@ class NodeMemory:
                     self.word_dict[word] = 1
 
             # check its correlation and add linkage
-            new_node.curr_correlation = self.correlationLink(new_node)
+            self.correlationLink(new_node)
 
-            if (new_node.curr_correlation == None): new_node.curr_correlation =0
             self.node_list.append(new_node)
+
         return new_node
 
     # Run when Memory is made and every night to get constant Mean
@@ -142,6 +143,9 @@ class NodeMemory:
                 #Save its actual correlation with the rest
                 actual_correlation = match_score
 
+                # Save it into the new_node
+                new_node.curr_correlation = actual_correlation
+
                 # Now we will be checking if the calculated correlation is similar or more.
                 # We always take more, if the same we will add to the list
                 if (match_score > best_correlation):
@@ -187,14 +191,10 @@ class NodeMemory:
         
         # TODO: Fast Lane
         # Check if it was sorted before, if no we will check every 0.5 weight there is
+        # This is to all go to the long search if there is no sort yet
         link_to_check = []
         nodes_to_check = {}
-        if (not sorted):
-            for link in self.link_list:
-                if (link.weight == 0.5):
-                    nodes_to_check[link.node_pair[0]] = 0
-                    nodes_to_check[link.node_pair[1]] = 0
-        else:
+        if (self.c_mean and self.pop_sd):
             min_to_check = bestmatch
             strongest_link = self.link_list[0]
             for link in self.link_list:
@@ -220,15 +220,14 @@ class NodeMemory:
                         nodes_to_check[link.node_pair[1]] = 0
                         min_to_check -= 1
 
-        #Calculate match using chosen nodes
-        self.calculateMatch(question_node, nodes_to_check)    
+            #Calculate match using chosen nodes
+            self.calculateMatch(question_node, nodes_to_check)    
 
-        # TODO: Now we check the mean and sample sd of the gathered links
+            # TODO: Now we check the mean and sample sd of the gathered links
 
-        # TEMP: JUST TO GET THIS SHIT TO RUN GET THE ACCEPTABLE ANSWERS ONLY ACCEPT ABOVE 0.5
-        for node, match_value in nodes_to_check.items():
-            if (match_value > 0.5):
-                nodes_with_score += (node,match_value),
+            for node, match_value in nodes_to_check.items():
+                if (match_value > 0.5):
+                    nodes_with_score += (node,match_value),
 
         # TODO: Careful Lane
         # TEMP CAREFUL
@@ -241,11 +240,6 @@ class NodeMemory:
 
                     if (match_value > 0.4): nodes_with_score += (node,match_value),
 
-
-        # Check which nodes match up against this (Default 3)
-
-
-
         # Append the question as a context to be kept in consolidation
         if (type!= "probe"): self.today_node_context.append(question_node)
 
@@ -256,15 +250,21 @@ class NodeMemory:
     # What this needs to do is sort the links, calculate the Mean and SD.
     # I make a change here, I wont limit to 3 links. I will require at least 3 links to be checked so this will prove to get faster over time.
     def nightlyConsolidation(self):
+        # Calculate the constant mean for the whole memory
         self.caluclateCMean()
+
+        # Calculate the population standard deviation for the memory
         self.calculatePopSD()
 
-        # Strengthen and Weaken links
+        # Strengthen and Decay links
+        for link in self.link_list_used:
+            link.strengthen()
 
-        # Sort the links
+        for link in self.link_list:
+            link.decay()
 
-        self.sorted = True
-
+        # Sort the links by their weight
+        self.link_list = sorted(self.link_list, key=lambda link: link.weight, reverse=True)
     
     # write to file
 
