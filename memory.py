@@ -8,7 +8,38 @@ def data(filename):
             data_list.append(line.strip('\n'))
 
         return data_list
+
+# Abit weird but I feel this might be useful, dont even know if this is right but sounds right, nope doesnt work with the other function
+def cumulativeMean(sum, n):
+    if (n == 1): return sum
+
+    return (sum * (n - 1) / n)
+
+def calculateMeanFromList(node_list_w_score):
+    sum = 0
+    for nscore in node_list_w_score:
+        sum += nscore[1]
+
+    return sum / len(node_list_w_score)
+
+def removeInaccurateNode(list, new_node_w_score, sd):
+    added = False
+    if (not len(list)):
+        list.append(new_node_w_score)
+        return
     
+    for i in range(len(list) - 1,0):
+        if(abs(list[i][1] - new_node_w_score[1]) < sd):
+            if (list[i][1] < new_node_w_score[1]):
+                list.insert(i+1, new_node_w_score)
+                added = True
+        else:
+            list.pop(i)
+
+    
+    if (not added): list.insert(0, new_node_w_score)
+    
+
 class Node:
     def __init__(self, line, type="", date_in=0, date_out=0):
         self.original = line
@@ -65,7 +96,9 @@ class NodeMemory:
         self.today_node_context = []
         self.c_mean = 0
         self.pop_sd = 0
-
+        self.best_totals = 0
+        self.num_best_nodes = 0
+        self.best_nodes = set()
         if(data_list!= None): self.dataToNodes(data_list)
         return
 
@@ -88,17 +121,14 @@ class NodeMemory:
 
     # Run when Memory is made and every night to get constant Mean
     def caluclateCMean(self):
-        self.c_mean = 0
-        for node in self.node_list:
-            self.c_mean += node.curr_correlation
-
-        self.c_mean /= len(self.node_list)
+        if (self.num_best_nodes != 0):
+            self.c_mean = self.best_totals / self.num_best_nodes
 
     # Run when Memory is made and every night to get Population SD
     def calculatePopSD(self):
 
         numerator = 0
-        for node in self.node_list:
+        for node in self.best_nodes:
             numerator += (node.curr_correlation - self.c_mean)**2
 
         self.pop_sd = math.sqrt(numerator/len(self.node_list))
@@ -123,12 +153,12 @@ class NodeMemory:
         return 1 / base;
 
     # Check node and correlation with exisiting nodes
-    def correlationLink(self, new_node, correlation_min = 0.5):
+    def correlationLink(self, new_node):
         actual_correlation = -1
         # If it is the first, don't bother, leave its link empty.
         if (not len(self.node_list) == 0):
             # Now there are links, we loop first to see the highest correlation and store the node at the same time.
-            best_correlation = correlation_min
+            best_correlation = self.c_mean
 
             #reset to 0 once a new higher score is found
             list_of_similar_correlation = []
@@ -152,6 +182,7 @@ class NodeMemory:
                     list_of_similar_correlation.clear()
                     list_of_similar_correlation.append(node)
                     best_correlation = match_score
+                    
 
                 elif (math.isclose(match_score,best_correlation)):
                     list_of_similar_correlation.append(node)
@@ -159,6 +190,9 @@ class NodeMemory:
             # Now we have a list of nodes that are correlated with existing nodes.
             if (len(list_of_similar_correlation) != 0):
                 for node in list_of_similar_correlation:
+                    self.best_totals += best_correlation
+                    self.num_best_nodes += 1
+                    self.best_nodes.add(node)
                     self.link_list.append(Link(node,new_node))
 
             # If no correlated, it will find a node with the least links
@@ -184,7 +218,8 @@ class NodeMemory:
 
         question_node = self.addNode(line, type, date_in) # New Node
 
-        nodes_with_score = ()
+        nodes_with_score = []
+        chosen_mean = 0
 
         #TODO: Somewhere here prepare for strengthening Links
         #Note: I am getting abit of a chicken or the egg moment... I need SD and Mean to know which link to use...
@@ -226,25 +261,40 @@ class NodeMemory:
             # TODO: Now we check the mean and sample sd of the gathered links
 
             for node, match_value in nodes_to_check.items():
-                if (match_value > 0.5):
-                    nodes_with_score += (node,match_value),
+                if (match_value > self.c_mean):
+                    # A little dumb but lets try this, if the node to be added is too diff, we check it against the chosen already
+                    # If its more than expected sd then we toss out the lowest
+                    # TODO: This dumb idea
+                    nodes_with_score.append((node,match_value))
+
+
+        # Calculate mean for the current chosen
+        
 
         # TODO: Careful Lane
-        # TEMP CAREFUL
-        if (len(nodes_with_score) < 3):
+        # This check is not supposed to stay, in the future if the highest is low, I will then look here. 
+        # Real question is, what is low
+        # An idea, this will be slightly different from usual O(n) will need to check how slow this is
+        # Man it happened again... I need the mean and sd, cold start issue... how should I do this. What if...
+        # we started from a software constant from testing? Abit like cheating... I'll try it...
+        # Lets go with mean 5, sd 1
+        if (chosen_mean < self.c_mean): 
             for node in self.node_list:
                 match_value = 0
                 if node not in nodes_to_check and len(nodes_with_score) < 3:
                     for word in node.words & question_node.words:
                         match_value += self.weight(word)
 
-                    if (match_value > 0.4): nodes_with_score += (node,match_value),
+                    if (match_value > self.c_mean and match_value > chosen_mean):
+                        # I want to check if the deviation within the chosen list is too big, if so then remove the
+                        # the ones that dont match the sd of the highest
+                        removeInaccurateNode(nodes_with_score, (node, match_value), self.pop_sd)
+                        chosen_mean = calculateMeanFromList(nodes_with_score)
 
         # Append the question as a context to be kept in consolidation
-        if (type!= "probe"): self.today_node_context.append(question_node)
+        if (type != "probe"): self.today_node_context.append(question_node)
 
-        nodes_with_score = sorted(nodes_with_score, key=lambda node: node[1], reverse=True)
-        return ((question_node ,nodes_with_score[:bestmatch]))
+        return ((question_node ,nodes_with_score))
 
     # Nightly Consolidation for handling the Link strengthening and reduction.
     # What this needs to do is sort the links, calculate the Mean and SD.
