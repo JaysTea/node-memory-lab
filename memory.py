@@ -16,6 +16,7 @@ class Node:
         self.type = type
         self.date_in = date_in
         self.date_out = date_out
+        self.curr_correlation = 0
         self.link_list = []
         words = self.createWordSet(line)
 
@@ -44,7 +45,6 @@ class Link:
         node2.link_list.append(self)
 
         self.weight = link_weight
-        
 
     def get_connected_node(self, node):
         find_index = abs(1 - self.node_pair.index(node))
@@ -60,7 +60,11 @@ class NodeMemory:
     def __init__(self, data_list=None):
         self.word_dict = {}
         self.node_list = []
+        self.link_list = []
         self.today_node_context = []
+        self.c_mean = 0
+        self.pop_sd = 0
+        self.sorted = False #My stopgap and overhead to see if one nightly has happened already
         if(data_list!= None): self.dataToNodes(data_list)
         return
 
@@ -75,10 +79,35 @@ class NodeMemory:
                     self.word_dict[word] = 1
 
             # check its correlation and add linkage
-            self.correlationLink(new_node)
+            new_node.curr_correlation = self.correlationLink(new_node)
+
+            if (new_node.curr_correlation == None): new_node.curr_correlation =0
             self.node_list.append(new_node)
         return new_node
 
+    # Run when Memory is made and every night to get constant Mean
+    def caluclateCMean(self):
+        self.c_mean = 0
+        for node in self.node_list:
+            self.c_mean += node.curr_correlation
+
+        self.c_mean /= len(self.node_list)
+
+    # Run when Memory is made and every night to get Population SD
+    def calculatePopSD(self):
+
+        numerator = 0
+        for node in self.node_list:
+            numerator += node.curr_correlation - self.c_mean
+
+        self.pop_sd = math.sqrt(numerator**2/len(self.node_list))
+
+    # This shit is O(n^2) ...Man
+    def calculateMatch(self,questionNode, node_dict):
+        for node in node_dict:
+            for word in node.words & questionNode.words:
+                node_dict[node] += self.weight(word)
+    
     # Use add node to add to node_list
     def dataToNodes(self, data_list):
         for line in data_list:
@@ -94,6 +123,7 @@ class NodeMemory:
 
     # Check node and correlation with exisiting nodes
     def correlationLink(self, new_node, correlation_min = 0.5):
+        actual_correlation = -1
         # If it is the first, don't bother, leave its link empty.
         if (not len(self.node_list) == 0):
             # Now there are links, we loop first to see the highest correlation and store the node at the same time.
@@ -109,6 +139,9 @@ class NodeMemory:
                 for word in node.words & new_node.words:
                     match_score += self.weight(word)
 
+                #Save its actual correlation with the rest
+                actual_correlation = match_score
+
                 # Now we will be checking if the calculated correlation is similar or more.
                 # We always take more, if the same we will add to the list
                 if (match_score > best_correlation):
@@ -122,48 +155,116 @@ class NodeMemory:
             # Now we have a list of nodes that are correlated with existing nodes.
             if (len(list_of_similar_correlation) != 0):
                 for node in list_of_similar_correlation:
-                    Link(node,new_node)
+                    self.link_list.append(Link(node,new_node))
 
             # If no correlated, it will find a node with the least links
             else:
                 # If memory only has one node right now then we just link the 2 at 0.5
                 if (len(self.node_list) == 1):
                     current_node = self.node_list[0]
-                    Link(current_node,new_node)
+                    self.link_list.append(Link(current_node,new_node))
 
                 #just find the first node with 1 link
                 else:
                     for node in self.node_list:
                         if (len(node.link_list) == 1):
-                            Link(node,new_node,0.1)
+                            self.link_list.append(Link(node,new_node,0.1))
                             break
+
+            return actual_correlation
 
     # Best match of the question
     def getBestMatch(self, line, date_in=0, type="ask", bestmatch=3):
         # Split into words || Actually we can this into a node as well,
         # that way we can save this as something to be consolidated as well?
 
-        new_node = self.addNode(line, type, date_in) # New Node
+        question_node = self.addNode(line, type, date_in) # New Node
 
         nodes_with_score = ()
 
         #TODO: Somewhere here prepare for strengthening Links
+        #Note: I am getting abit of a chicken or the egg moment... I need SD and Mean to know which link to use...
+        
+        # TODO: Fast Lane
+        # Check if it was sorted before, if no we will check every 0.5 weight there is
+        link_to_check = []
+        nodes_to_check = {}
+        if (not sorted):
+            for link in self.link_list:
+                if (link.weight == 0.5):
+                    nodes_to_check[link.node_pair[0]] = 0
+                    nodes_to_check[link.node_pair[1]] = 0
+        else:
+            min_to_check = bestmatch
+            strongest_link = self.link_list[0]
+            for link in self.link_list:
+
+                # Just add the first as its already sorted
+                if (len(nodes_to_check) == 0):
+                    link_to_check.append(link)
+                    nodes_to_check[link.node_pair[0]] = 0
+                    nodes_to_check[link.node_pair[1]] = 0
+                    min_to_check -= 1
+
+                # Now check, if its the same just keep going until 3 and if 3 is still too little, keep going and stop when it is different
+                else:
+                    # Since it is sorted, the first link is the strongest link
+                    if(link.weight <= strongest_link.weight):
+
+                        # We check if the min to check is done already
+                        if (link.weight < strongest_link.weight) & (min_to_check == 0):
+                            break
+
+                        # Else we keep adding if the link is the same weight.
+                        nodes_to_check[link.node_pair[0]] = 0
+                        nodes_to_check[link.node_pair[1]] = 0
+                        min_to_check -= 1
+
+        #Calculate match using chosen nodes
+        self.calculateMatch(question_node, nodes_to_check)    
+
+        # TODO: Now we check the mean and sample sd of the gathered links
+
+        # TEMP: JUST TO GET THIS SHIT TO RUN GET THE ACCEPTABLE ANSWERS ONLY ACCEPT ABOVE 0.5
+        for node, match_value in nodes_to_check.items():
+            if (match_value > 0.5):
+                nodes_with_score += (node,match_value),
+
+        # TODO: Careful Lane
+        # TEMP CAREFUL
+        if (len(nodes_with_score) < 3):
+            for node in self.node_list:
+                match_value = 0
+                if node not in nodes_to_check and len(nodes_with_score) < 3:
+                    for word in node.words & question_node.words:
+                        match_value += self.weight(word)
+
+                    if (match_value > 0.4): nodes_with_score += (node,match_value),
+
 
         # Check which nodes match up against this (Default 3)
-        for node in self.node_list:
-            match_score = 0
-            for word in node.words & new_node.words:
-                match_score += self.weight(word)
 
-            #Add node and score to tuple
-            nodes_with_score += (node, match_score),
-    
+
 
         # Append the question as a context to be kept in consolidation
-        if (type!= "probe"): self.today_node_context.append(new_node)
+        if (type!= "probe"): self.today_node_context.append(question_node)
 
         nodes_with_score = sorted(nodes_with_score, key=lambda node: node[1], reverse=True)
-        return ((new_node ,nodes_with_score[:bestmatch]))
+        return ((question_node ,nodes_with_score[:bestmatch]))
+
+    # Nightly Consolidation for handling the Link strengthening and reduction.
+    # What this needs to do is sort the links, calculate the Mean and SD.
+    # I make a change here, I wont limit to 3 links. I will require at least 3 links to be checked so this will prove to get faster over time.
+    def nightlyConsolidation(self):
+        self.caluclateCMean()
+        self.calculatePopSD()
+
+        # Strengthen and Weaken links
+
+        # Sort the links
+
+        self.sorted = True
+
     
     # write to file
 

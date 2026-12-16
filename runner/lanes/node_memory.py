@@ -75,4 +75,5 @@ class NodeMemoryLane:
         return reply_dict
 
     def night(self, date):
+        self.memory.nightlyConsolidation()
         pass 
