@@ -25,5 +25,7 @@ Several pictures, to step through time with the slider (one per entry added, or 
                    {"label": "after night 1", "nodes": [...], "links": [...]}]}
 
 A node keeps its place from one snapshot to the next, so you can watch links appear, thicken and fade.
+Step with the ◀ ▶ buttons or the left and right arrow keys (Home, End; space plays). A node or a link with
+`"new": true` is marked in that snapshot: a white ring on the node, a green line for the link.
 
 `sample.json` is three hand-made entries with one hand-made link, only to show the page works.

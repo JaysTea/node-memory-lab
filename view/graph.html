@@ -20,6 +20,10 @@
 <div id="bar">
   <label class="pick">Open graph.json<input id="file" type="file" accept=".json" hidden></label>
   <button id="reload" title="Load ./graph.json again (only when this page is served by a local web server)">Reload</button>
+  <button id="first" title="First snapshot (Home)">⏮</button>
+  <button id="prev" title="One step back (left arrow)">◀</button>
+  <button id="next" title="One step forward (right arrow)">▶</button>
+  <button id="play" title="Play through the snapshots (space)">play</button>
   <input id="step" type="range" min="0" max="0" value="0">
   <span id="snap"></span>
   <label><input id="labels" type="checkbox" checked> text on nodes</label>
@@ -41,7 +45,8 @@ addEventListener("resize", size); size();
 
 function load(obj) {
   snaps = obj.snapshots ? obj.snapshots : [{ label: obj.label || "", nodes: obj.nodes || [], links: obj.links || [] }];
-  step.max = Math.max(0, snaps.length - 1); step.value = step.max;
+  const keep = +step.max === snaps.length - 1 && snaps.length > 1 ? +step.value : null;   // a Reload of the same run stays on the same step
+  step.max = Math.max(0, snaps.length - 1); step.value = keep === null ? step.max : keep;
   document.getElementById("drop").style.display = "none";
   show(+step.value);
 }
@@ -54,6 +59,20 @@ function show(i) {
   }
 }
 step.oninput = () => show(+step.value);
+// stepper: buttons, arrow keys, Home/End, space = play
+let playing = null;
+function go(i) { i = Math.max(0, Math.min(+step.max, i)); step.value = i; show(i); }
+function play(on) { clearInterval(playing); playing = on ? setInterval(() => { if (+step.value >= +step.max) play(false); else go(+step.value + 1); }, 900) : null; document.getElementById("play").textContent = playing ? "pause" : "play"; }
+document.getElementById("first").onclick = () => go(0);
+document.getElementById("prev").onclick = () => go(+step.value - 1);
+document.getElementById("next").onclick = () => go(+step.value + 1);
+document.getElementById("play").onclick = () => play(!playing);
+addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" && e.target.type !== "range" && e.target.type !== "checkbox") return;
+  if (e.key === "ArrowRight") go(+step.value + 1); else if (e.key === "ArrowLeft") go(+step.value - 1);
+  else if (e.key === "Home") go(0); else if (e.key === "End") go(+step.max); else if (e.key === " ") play(!playing); else return;
+  e.preventDefault();
+});
 
 function tick() {
   if (cur) {
@@ -81,13 +100,14 @@ function draw() {
   for (const l of cur.links) {
     const a = pos.get(l.a), b = pos.get(l.b); if (!a || !b) continue;
     const w = Math.max(0, Math.min(1, +l.w || 0)); if (!showWeak && w < 0.15) continue;
-    cx.strokeStyle = hover && hover.link === l ? "#ffd27a" : `rgba(170,150,255,${0.15 + 0.85 * w})`;
-    cx.lineWidth = 0.6 + 6 * w; cx.beginPath(); cx.moveTo(sx(a.x), sy(a.y)); cx.lineTo(sx(b.x), sy(b.y)); cx.stroke();
+    cx.strokeStyle = hover && hover.link === l ? "#ffd27a" : l.new ? "#7dffb0" : `rgba(170,150,255,${0.15 + 0.85 * w})`;   // "new": true = made in this snapshot
+    cx.lineWidth = (l.new ? 2.2 : 0.6) + 6 * w; cx.beginPath(); cx.moveTo(sx(a.x), sy(a.y)); cx.lineTo(sx(b.x), sy(b.y)); cx.stroke();
   }
   for (const n of cur.nodes) {
     const p = pos.get(n.id), on = hover && hover.node === n;
     cx.fillStyle = n.kind === "ask" ? "#ffb86b" : n.kind === "chatter" ? "#6f6a86" : "#8fe3c8";
     cx.beginPath(); cx.arc(sx(p.x), sy(p.y), on ? 11 : 8, 0, 6.283); cx.fill();
+    if (n.new) { cx.strokeStyle = "#fff"; cx.lineWidth = 2.5; cx.beginPath(); cx.arc(sx(p.x), sy(p.y), 13, 0, 6.283); cx.stroke(); }   // "new": true = arrived in this snapshot
     if (showText || on) {
       const t = String(n.text ?? n.id); cx.fillStyle = on ? "#fff" : "#cfc8e6"; cx.font = (on ? "600 " : "") + "14px system-ui";
       cx.fillText(on || t.length <= 34 ? t : t.slice(0, 32) + "…", sx(p.x) + 12, sy(p.y) + 5);
