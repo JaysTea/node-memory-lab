@@ -48,6 +48,7 @@ class Node:
         self.type = type
         self.date_in = date_in
         self.date_out = date_out
+        self.embed_vector = None
         self.curr_correlation = 0
         self.link_list = []
         words = self.createWordSet(line)
@@ -112,6 +113,8 @@ class NodeMemory:
                     self.word_dict[word] += 1
                 else:
                     self.word_dict[word] = 1
+
+            new_node.embed_vector = embed_document(line)
 
             # check its correlation and add linkage
             self.correlationLink(new_node)
@@ -186,7 +189,7 @@ class NodeMemory:
                 new_node.curr_correlation = actual_correlation
 
                 # We try embedding here
-                embed_score = float(embed_document(node.original) @ embed_document(new_node.original))
+                embed_score = float(node.embed_vector @ new_node.embed_vector)
                 if (embed_score + actual_correlation * (1 - embed_score) >= 0.71):
                     list_of_similar_correlation.append(node)
                     best_correlation = actual_correlation
@@ -203,7 +206,7 @@ class NodeMemory:
         # that way we can save this as something to be consolidated as well?
 
         question_node = self.addNode(line, type, date_in) # New Node
-
+        question_embed = None
         question_weight = 0
         for word in question_node.words:
             question_weight += self.weight(word)
@@ -304,9 +307,9 @@ class NodeMemory:
                         link_node_weight += self.weight(word)
 
                     link_node_weight /= question_weight
-
+                    if (question_embed is None): question_embed = embed_query(line)
                     # Now we check if it is worth to take it
-                    correlation_qna = float(embed_query(question_node.original) @ embed_document(linked_node.original))
+                    correlation_qna = float(question_embed @ linked_node.embed_vector)
                     fuzzy_relation = correlation_qna + (1 - correlation_qna) * link_node_weight
 
                     if (fuzzy_relation * link.weight > self.c_mean):
