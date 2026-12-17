@@ -4,3 +4,6 @@ graph.json
 runner/cache/
 # leftover readable copy of the v1 build diary (the v2 view is tom/view/build-log.md)
 tom/view/OLD-*
+
+# local settings and keys
+.env
