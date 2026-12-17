@@ -289,42 +289,80 @@ class NodeMemory:
         # Now we hop?
         hopped_node = []
         hopped_score = []
+
+        # Ensure there is no neverending loop
+        checked_node = []
+        question_link = {}
+
         for node_score in nodes_with_score:
 
+            # Don't check again
+            if (node_score[0] in checked_node):
+                continue
+
+            # If there is no nodes no check thanks
             if (len(node_score[0].link_list) == 0 ):
                 continue
 
             # This loop finds the thickest line we will check for this node
             for link in node_score[0].link_list:
+
                 # First we check against c_mean to see if it is worth
                 if (link.weight >= self.c_mean):
+
                     # From this link we find the node it contains
                     linked_node = link.get_connected_node(node_score[0])
 
+                    # So we don't check again later
+                    checked_node.append(node_score[0])
+                    
+                    if (linked_node.type == "ask"):
+                        # Add to check later | I'll leave as 0 for now
+                        nodes_with_score.append((linked_node,0))
+
+                        # Save the link's weight it come from, I will use that to check if the linked nodes it came from is worth checking
+                        question_link[linked_node] = link.weight
+
+                        # Move on for now
+                        continue
+
+                    # Doesn't affect if it wasnt from the ask
+                    multiplier = 1
+
+                    # Now we check if it came from a checked ask
+                    if (question_link.get(node_score[0]) is not None):
+                        multiplier = question_link.get(node_score[0])
+                    
                     # Check node word weight ratio
                     link_node_weight = 0
                     for word in linked_node.words & question_node.words:
                         link_node_weight += self.weight(word)
 
                     link_node_weight /= question_weight
-                    if (question_embed is None): question_embed = embed_query(line)
-                    # Now we check if it is worth to take it
-                    correlation_qna = float(question_embed @ linked_node.embed_vector)
-                    fuzzy_relation = correlation_qna + (1 - correlation_qna) * link_node_weight
 
+                    if (question_embed is None): question_embed = embed_query(line)
+
+                    # Now we check if it is worth to take it | Have a multiplier for ask
+                    correlation_qna = float(question_embed @ linked_node.embed_vector)
+                    fuzzy_relation = (correlation_qna + (1 - correlation_qna) * link_node_weight) * multiplier
+                    
                     if (fuzzy_relation * link.weight > self.c_mean):
                         # Add the node to hopped and link to used.
                         hopped_node.append(linked_node)
                         hopped_score.append(fuzzy_relation)
                         if (type != "probe"): self.link_list_used.append(link)
 
-                    # Only use the ones hopped?
-
         for i in range(0,len(hopped_node)):
             if hopped_node[i] not in nodes_without_score:
                 nodes_with_score.append((hopped_node[i],hopped_score[i]))
 
-        return ((question_node ,nodes_with_score))
+        # Clean and remove the asks
+        filtered_list = []
+        for node_score in nodes_with_score:
+            if (node_score[1] != 0 ):
+                filtered_list.append(node_score)
+
+        return ((question_node ,filtered_list))
     
     # Nightly Consolidation for handling the Link strengthening and reduction.
     # What this needs to do is sort the links, calculate the Mean and SD.
