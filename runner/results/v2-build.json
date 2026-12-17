@@ -44238,9 +44238,9 @@
         "questions": 2
        }
       },
-      "mean_notes": 0.58,
-      "mean_tokens": 11.2,
-      "median_total_ms": 0.06,
+      "mean_notes": 0.62,
+      "mean_tokens": 11.5,
+      "median_total_ms": 0.03,
       "mean_steps": 0
      },
      "questions": [
@@ -44262,16 +44262,16 @@
        "credited": [],
        "n_notes": 1,
        "tokens": 19,
-       "time_ms": 0.09,
-       "embed_ms": 0.0,
-       "total_ms": 0.09,
+       "time_ms": 0.04,
+       "embed_ms": 264.21,
+       "total_ms": 264.25,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 4.2625
+         "score": 0.46018893387314447
         }
        ],
        "steps": []
@@ -44297,21 +44297,21 @@
        ],
        "n_notes": 2,
        "tokens": 32,
-       "time_ms": 0.1,
-       "embed_ms": 0.0,
-       "total_ms": 0.1,
+       "time_ms": 0.05,
+       "embed_ms": 222.94,
+       "total_ms": 222.99,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "002.1",
          "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
-         "score": 5.038690476190476
+         "score": 0.6115887580377141
         },
         {
          "id": "006.1",
          "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
-         "score": 3.095833333333333
+         "score": 0.9146201257269538
         }
        ],
        "steps": []
@@ -44336,16 +44336,16 @@
        ],
        "n_notes": 1,
        "tokens": 19,
-       "time_ms": 0.06,
-       "embed_ms": 0.0,
-       "total_ms": 0.06,
+       "time_ms": 0.09,
+       "embed_ms": 248.76,
+       "total_ms": 248.85,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 4.4053571428571425
+         "score": 0.4683880767040062
         }
        ],
        "steps": []
@@ -44370,16 +44370,16 @@
        ],
        "n_notes": 1,
        "tokens": 12,
-       "time_ms": 0.06,
-       "embed_ms": 0.0,
-       "total_ms": 0.06,
+       "time_ms": 0.04,
+       "embed_ms": 245.72,
+       "total_ms": 245.76,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "009.2",
          "text": "Arctic MX-6 thermal paste: Mainframe Mart says $21",
-         "score": 5.0
+         "score": 0.5948587210537497
         }
        ],
        "steps": []
@@ -44398,9 +44398,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.05,
+       "time_ms": 0.03,
        "embed_ms": 0.0,
-       "total_ms": 0.05,
+       "total_ms": 0.03,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44419,23 +44419,29 @@
        "found_any": true,
        "declined": false,
        "fetched": [
-        "003.1"
+        "003.1",
+        "010.3"
        ],
        "credited": [
         "003.1"
        ],
-       "n_notes": 1,
-       "tokens": 16,
-       "time_ms": 0.06,
-       "embed_ms": 0.0,
-       "total_ms": 0.06,
+       "n_notes": 2,
+       "tokens": 26,
+       "time_ms": 0.05,
+       "embed_ms": 495.87,
+       "total_ms": 495.92,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "003.1",
          "text": "New one to track: Noctua NF-A14 PWM fan, Orbit Electronics, 34 sgd",
-         "score": 2.8333333333333335
+         "score": 0.454155137868524
+        },
+        {
+         "id": "010.3",
+         "text": "quick one, what's the NF-A14 fan cost now?",
+         "score": 0.442801259421811
         }
        ],
        "steps": []
@@ -44453,29 +44459,29 @@
        "found_any": true,
        "declined": false,
        "fetched": [
-        "003.2",
-        "008.2"
+        "008.2",
+        "003.2"
        ],
        "credited": [
         "008.2"
        ],
        "n_notes": 2,
        "tokens": 74,
-       "time_ms": 0.07,
-       "embed_ms": 0.0,
-       "total_ms": 0.07,
+       "time_ms": 0.06,
+       "embed_ms": 501.31,
+       "total_ms": 501.37,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
-         "id": "003.2",
-         "text": "Voltline Trading ran dry on the Noctua NH-D15 CPU cooler. spent ten minutes eyeing a cheap clip-on cooler from the clearance bin, then thought: i could borrow the spare tower cooler from the retired lab workstation.",
-         "score": 3.3958333333333335
-        },
-        {
          "id": "008.2",
          "text": "been looking around. Voltline Trading sells the Noctua NH-D15 CPU cooler at S$133",
-         "score": 3.5386904761904763
+         "score": 0.5251302888437417
+        },
+        {
+         "id": "003.2",
+         "text": "Voltline Trading ran dry on the Noctua NH-D15 CPU cooler. spent ten minutes eyeing a cheap clip-on cooler from the clearance bin, then thought: i could borrow the spare tower cooler from the retired lab workstation.",
+         "score": 0.503930748167123
         }
        ],
        "steps": []
@@ -44493,23 +44499,29 @@
        "found_any": true,
        "declined": false,
        "fetched": [
-        "006.4"
+        "006.4",
+        "010.1"
        ],
        "credited": [
         "006.4"
        ],
-       "n_notes": 1,
-       "tokens": 21,
-       "time_ms": 0.07,
-       "embed_ms": 0.0,
-       "total_ms": 0.07,
+       "n_notes": 2,
+       "tokens": 35,
+       "time_ms": 0.06,
+       "embed_ms": 468.5,
+       "total_ms": 468.56,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "006.4",
          "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
-         "score": 6.705357142857143
+         "score": 0.6769424914368127
+        },
+        {
+         "id": "010.1",
+         "text": "What was Gadget Barn asking for the ProArt board again?",
+         "score": 0.27888948981431405
         }
        ],
        "steps": []
@@ -44528,9 +44540,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.07,
+       "time_ms": 0.03,
        "embed_ms": 0.0,
-       "total_ms": 0.07,
+       "total_ms": 0.03,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44552,9 +44564,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.06,
+       "time_ms": 0.03,
        "embed_ms": 0.0,
-       "total_ms": 0.06,
+       "total_ms": 0.03,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44576,9 +44588,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.05,
+       "time_ms": 0.02,
        "embed_ms": 0.0,
-       "total_ms": 0.05,
+       "total_ms": 0.02,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44600,9 +44612,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.05,
+       "time_ms": 0.03,
        "embed_ms": 0.0,
-       "total_ms": 0.05,
+       "total_ms": 0.03,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44624,9 +44636,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.05,
+       "time_ms": 0.02,
        "embed_ms": 0.0,
-       "total_ms": 0.05,
+       "total_ms": 0.02,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44646,9 +44658,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.04,
+       "time_ms": 0.02,
        "embed_ms": 0.0,
-       "total_ms": 0.04,
+       "total_ms": 0.02,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44668,9 +44680,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.05,
+       "time_ms": 0.02,
        "embed_ms": 0.0,
-       "total_ms": 0.05,
+       "total_ms": 0.02,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44690,9 +44702,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.04,
+       "time_ms": 0.02,
        "embed_ms": 0.0,
-       "total_ms": 0.04,
+       "total_ms": 0.02,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44712,9 +44724,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.04,
+       "time_ms": 0.02,
        "embed_ms": 0.0,
-       "total_ms": 0.04,
+       "total_ms": 0.02,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44734,9 +44746,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.05,
+       "time_ms": 0.02,
        "embed_ms": 0.0,
-       "total_ms": 0.05,
+       "total_ms": 0.02,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44763,16 +44775,16 @@
        ],
        "n_notes": 1,
        "tokens": 19,
-       "time_ms": 0.06,
-       "embed_ms": 0.0,
-       "total_ms": 0.06,
+       "time_ms": 0.05,
+       "embed_ms": 386.34,
+       "total_ms": 386.39,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 6.4053571428571425
+         "score": 0.42973523421588594
         }
        ],
        "steps": []
@@ -44793,16 +44805,16 @@
        "credited": [],
        "n_notes": 1,
        "tokens": 16,
-       "time_ms": 0.07,
-       "embed_ms": 0.0,
-       "total_ms": 0.07,
+       "time_ms": 0.05,
+       "embed_ms": 338.55,
+       "total_ms": 338.6,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "003.1",
          "text": "New one to track: Noctua NF-A14 PWM fan, Orbit Electronics, 34 sgd",
-         "score": 4.833333333333333
+         "score": 0.35700153879973623
         }
        ],
        "steps": []
@@ -44818,27 +44830,21 @@
        "found_any": false,
        "declined": false,
        "fetched": [
-        "002.1",
-        "006.1"
+        "002.1"
        ],
        "credited": [],
-       "n_notes": 2,
-       "tokens": 32,
-       "time_ms": 0.06,
-       "embed_ms": 0.0,
-       "total_ms": 0.06,
+       "n_notes": 1,
+       "tokens": 18,
+       "time_ms": 0.04,
+       "embed_ms": 364.93,
+       "total_ms": 364.97,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "002.1",
          "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
-         "score": 4.895833333333334
-        },
-        {
-         "id": "006.1",
-         "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
-         "score": 2.395833333333333
+         "score": 0.39495798319327735
         }
        ],
        "steps": []
@@ -44859,16 +44865,16 @@
        "credited": [],
        "n_notes": 1,
        "tokens": 21,
-       "time_ms": 0.06,
-       "embed_ms": 0.0,
-       "total_ms": 0.06,
+       "time_ms": 0.04,
+       "embed_ms": 434.58,
+       "total_ms": 434.62,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "006.4",
          "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
-         "score": 5.5625
+         "score": 0.4427860696517413
         }
        ],
        "steps": []
@@ -44887,9 +44893,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.05,
+       "time_ms": 0.03,
        "embed_ms": 0.0,
-       "total_ms": 0.05,
+       "total_ms": 0.03,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44909,9 +44915,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.05,
+       "time_ms": 0.03,
        "embed_ms": 0.0,
-       "total_ms": 0.05,
+       "total_ms": 0.03,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -44933,16 +44939,16 @@
        "credited": [],
        "n_notes": 1,
        "tokens": 9,
-       "time_ms": 0.04,
-       "embed_ms": 0.0,
-       "total_ms": 0.04,
+       "time_ms": 0.07,
+       "embed_ms": 409.38,
+       "total_ms": 409.45,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "003.4",
          "text": "how much was the GPU, can't remember",
-         "score": 2.5125
+         "score": 0.7153024911032029
         }
        ],
        "steps": []
@@ -44961,9 +44967,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.05,
+       "time_ms": 0.02,
        "embed_ms": 0.0,
-       "total_ms": 0.05,
+       "total_ms": 0.02,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45021,7 +45027,7 @@
     },
     "30": {
      "summary": {
-      "correct": 11,
+      "correct": 12,
       "questions": 26,
       "by_kind": {
        "thick": {
@@ -45029,7 +45035,7 @@
         "questions": 3
        },
        "changed": {
-        "correct": 2,
+        "correct": 4,
         "questions": 6
        },
        "thin": {
@@ -45053,13 +45059,13 @@
         "questions": 2
        },
        "empty-absent": {
-        "correct": 2,
+        "correct": 1,
         "questions": 2
        }
       },
-      "mean_notes": 0.42,
-      "mean_tokens": 8.2,
-      "median_total_ms": 0.11,
+      "mean_notes": 0.77,
+      "mean_tokens": 14.3,
+      "median_total_ms": 0.06,
       "mean_steps": 0
      },
      "questions": [
@@ -45081,16 +45087,16 @@
        "credited": [],
        "n_notes": 1,
        "tokens": 19,
-       "time_ms": 0.15,
-       "embed_ms": 0.0,
-       "total_ms": 0.15,
+       "time_ms": 0.11,
+       "embed_ms": 245.07,
+       "total_ms": 245.18,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 3.4334415584415585
+         "score": 0.5356690586745461
         }
        ],
        "steps": []
@@ -45106,17 +45112,31 @@
        "correct": false,
        "found": false,
        "found_any": false,
-       "declined": true,
-       "fetched": [],
+       "declined": false,
+       "fetched": [
+        "002.1",
+        "028.5"
+       ],
        "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.15,
-       "embed_ms": 0.0,
-       "total_ms": 0.15,
+       "n_notes": 2,
+       "tokens": 31,
+       "time_ms": 0.08,
+       "embed_ms": 215.78,
+       "total_ms": 215.86,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "002.1",
+         "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+         "score": 0.5781546378199711
+        },
+        {
+         "id": "028.5",
+         "text": "What was Merlion Micro asking for the 990 Pro again?",
+         "score": 0.8735023360231157
+        }
+       ],
        "steps": []
       },
       {
@@ -45139,16 +45159,16 @@
        ],
        "n_notes": 1,
        "tokens": 19,
-       "time_ms": 0.11,
-       "embed_ms": 0.0,
-       "total_ms": 0.11,
+       "time_ms": 0.07,
+       "embed_ms": 229.62,
+       "total_ms": 229.69,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 3.500108225108225
+         "score": 0.4117721954138603
         }
        ],
        "steps": []
@@ -45161,26 +45181,34 @@
        "evidence": [
         "026.2"
        ],
-       "correct": false,
-       "found": false,
-       "found_any": false,
+       "correct": true,
+       "found": true,
+       "found_any": true,
        "declined": false,
        "fetched": [
-        "009.2"
+        "009.2",
+        "026.2"
        ],
-       "credited": [],
-       "n_notes": 1,
-       "tokens": 12,
-       "time_ms": 0.12,
-       "embed_ms": 0.0,
-       "total_ms": 0.12,
+       "credited": [
+        "026.2"
+       ],
+       "n_notes": 2,
+       "tokens": 26,
+       "time_ms": 0.07,
+       "embed_ms": 250.47,
+       "total_ms": 250.54,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "009.2",
          "text": "Arctic MX-6 thermal paste: Mainframe Mart says $21",
-         "score": 2.6666666666666665
+         "score": 0.45450632693466475
+        },
+        {
+         "id": "026.2",
+         "text": "the MX-6 thermal paste reads S$21 when i looked just now",
+         "score": 0.9083268089323987
         }
        ],
        "steps": []
@@ -45205,16 +45233,16 @@
        ],
        "n_notes": 1,
        "tokens": 16,
-       "time_ms": 0.11,
+       "time_ms": 0.06,
        "embed_ms": 0.0,
-       "total_ms": 0.11,
+       "total_ms": 0.06,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "026.3",
          "text": "Corsair Premium individually sleeved cable kit: ByteBox says $106",
-         "score": 6.0
+         "score": 0.6521381127518252
         }
        ],
        "steps": []
@@ -45230,17 +45258,25 @@
        "correct": false,
        "found": false,
        "found_any": false,
-       "declined": true,
-       "fetched": [],
+       "declined": false,
+       "fetched": [
+        "003.1"
+       ],
        "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.11,
-       "embed_ms": 0.0,
-       "total_ms": 0.11,
+       "n_notes": 1,
+       "tokens": 16,
+       "time_ms": 0.07,
+       "embed_ms": 242.71,
+       "total_ms": 242.78,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "003.1",
+         "text": "New one to track: Noctua NF-A14 PWM fan, Orbit Electronics, 34 sgd",
+         "score": 0.4128057820607858
+        }
+       ],
        "steps": []
       },
       {
@@ -45251,20 +45287,48 @@
        "evidence": [
         "008.2"
        ],
-       "correct": false,
-       "found": false,
-       "found_any": false,
-       "declined": true,
-       "fetched": [],
-       "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.13,
-       "embed_ms": 0.0,
-       "total_ms": 0.13,
+       "correct": true,
+       "found": true,
+       "found_any": true,
+       "declined": false,
+       "fetched": [
+        "008.2",
+        "003.2",
+        "028.4",
+        "028.4"
+       ],
+       "credited": [
+        "008.2"
+       ],
+       "n_notes": 4,
+       "tokens": 96,
+       "time_ms": 0.09,
+       "embed_ms": 461.9,
+       "total_ms": 461.99,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "008.2",
+         "text": "been looking around. Voltline Trading sells the Noctua NH-D15 CPU cooler at S$133",
+         "score": 0.5612033600312558
+        },
+        {
+         "id": "003.2",
+         "text": "Voltline Trading ran dry on the Noctua NH-D15 CPU cooler. spent ten minutes eyeing a cheap clip-on cooler from the clearance bin, then thought: i could borrow the spare tower cooler from the retired lab workstation.",
+         "score": 0.5431529595624144
+        },
+        {
+         "id": "028.4",
+         "text": "Voltline Trading still the same on the NH-D15",
+         "score": 0.8577356176186316
+        },
+        {
+         "id": "028.4",
+         "text": "Voltline Trading still the same on the NH-D15",
+         "score": 0.8577356176186316
+        }
+       ],
        "steps": []
       },
       {
@@ -45286,21 +45350,21 @@
        "credited": [],
        "n_notes": 2,
        "tokens": 45,
-       "time_ms": 0.13,
-       "embed_ms": 0.0,
-       "total_ms": 0.13,
+       "time_ms": 0.08,
+       "embed_ms": 245.35,
+       "total_ms": 245.43,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "006.4",
          "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
-         "score": 3.122727272727273
+         "score": 0.6583362487261002
         },
         {
          "id": "028.2",
          "text": "Found another seller of the ASUS ProArt Z790-Creator WiFi motherboard. Pixel Parts SG wants S$629",
-         "score": 2.556060606060606
+         "score": 0.893557545124896
         }
        ],
        "steps": []
@@ -45319,9 +45383,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.11,
+       "time_ms": 0.06,
        "embed_ms": 0.0,
-       "total_ms": 0.11,
+       "total_ms": 0.06,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45343,9 +45407,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.12,
+       "time_ms": 0.06,
        "embed_ms": 0.0,
-       "total_ms": 0.12,
+       "total_ms": 0.06,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45367,9 +45431,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.08,
+       "time_ms": 0.04,
        "embed_ms": 0.0,
-       "total_ms": 0.08,
+       "total_ms": 0.04,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45391,9 +45455,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.1,
+       "time_ms": 0.05,
        "embed_ms": 0.0,
-       "total_ms": 0.1,
+       "total_ms": 0.05,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45415,9 +45479,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.09,
+       "time_ms": 0.08,
        "embed_ms": 0.0,
-       "total_ms": 0.09,
+       "total_ms": 0.08,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45437,9 +45501,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.08,
+       "time_ms": 0.06,
        "embed_ms": 0.0,
-       "total_ms": 0.08,
+       "total_ms": 0.06,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45462,9 +45526,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.1,
+       "time_ms": 0.05,
        "embed_ms": 0.0,
-       "total_ms": 0.1,
+       "total_ms": 0.05,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45484,9 +45548,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.1,
+       "time_ms": 0.05,
        "embed_ms": 0.0,
-       "total_ms": 0.1,
+       "total_ms": 0.05,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45508,9 +45572,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.08,
+       "time_ms": 0.04,
        "embed_ms": 0.0,
-       "total_ms": 0.08,
+       "total_ms": 0.04,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45530,9 +45594,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.11,
+       "time_ms": 0.05,
        "embed_ms": 0.0,
-       "total_ms": 0.11,
+       "total_ms": 0.05,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45559,16 +45623,16 @@
        ],
        "n_notes": 1,
        "tokens": 19,
-       "time_ms": 0.13,
-       "embed_ms": 0.0,
-       "total_ms": 0.13,
+       "time_ms": 0.08,
+       "embed_ms": 367.2,
+       "total_ms": 367.28,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 4.0001082251082245
+         "score": 0.36090849615763926
         }
        ],
        "steps": []
@@ -45584,28 +45648,18 @@
        ],
        "correct": false,
        "found": false,
-       "found_any": true,
-       "declined": false,
-       "fetched": [
-        "003.1"
-       ],
-       "credited": [
-        "003.1"
-       ],
-       "n_notes": 1,
-       "tokens": 16,
-       "time_ms": 0.13,
+       "found_any": false,
+       "declined": true,
+       "fetched": [],
+       "credited": [],
+       "n_notes": 0,
+       "tokens": 0,
+       "time_ms": 0.06,
        "embed_ms": 0.0,
-       "total_ms": 0.13,
+       "total_ms": 0.06,
        "examined": null,
        "n_steps": 0,
-       "notes": [
-        {
-         "id": "003.1",
-         "text": "New one to track: Noctua NF-A14 PWM fan, Orbit Electronics, 34 sgd",
-         "score": 2.9166666666666665
-        }
-       ],
+       "notes": [],
        "steps": []
       },
       {
@@ -45629,16 +45683,16 @@
        ],
        "n_notes": 1,
        "tokens": 22,
-       "time_ms": 0.13,
-       "embed_ms": 0.0,
-       "total_ms": 0.13,
+       "time_ms": 0.08,
+       "embed_ms": 364.34,
+       "total_ms": 364.42,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "017.1",
          "text": "second place for the SSD: TechHaven Singapore, $297 for the Samsung 990 Pro 2TB NVMe SSD",
-         "score": 4.098917748917749
+         "score": 0.4842768367842743
         }
        ],
        "steps": []
@@ -45656,29 +45710,29 @@
        "found_any": true,
        "declined": false,
        "fetched": [
-        "006.4",
-        "028.2"
+        "028.2",
+        "006.4"
        ],
        "credited": [
         "028.2"
        ],
        "n_notes": 2,
        "tokens": 45,
-       "time_ms": 0.12,
-       "embed_ms": 0.0,
-       "total_ms": 0.12,
+       "time_ms": 0.08,
+       "embed_ms": 911.82,
+       "total_ms": 911.9,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
-         "id": "006.4",
-         "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
-         "score": 2.556060606060606
-        },
-        {
          "id": "028.2",
          "text": "Found another seller of the ASUS ProArt Z790-Creator WiFi motherboard. Pixel Parts SG wants S$629",
-         "score": 5.556060606060606
+         "score": 0.8053524927054247
+        },
+        {
+         "id": "006.4",
+         "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
+         "score": 0.3705016785366925
         }
        ],
        "steps": []
@@ -45699,9 +45753,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.09,
+       "time_ms": 0.05,
        "embed_ms": 0.0,
-       "total_ms": 0.09,
+       "total_ms": 0.05,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45723,9 +45777,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.1,
+       "time_ms": 0.05,
        "embed_ms": 0.0,
-       "total_ms": 0.1,
+       "total_ms": 0.05,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45737,20 +45791,34 @@
        "question": "How much was the AMD GPU?",
        "answer": "unknown",
        "evidence": [],
-       "correct": true,
+       "correct": false,
        "found": false,
        "found_any": false,
-       "declined": true,
-       "fetched": [],
+       "declined": false,
+       "fetched": [
+        "003.4",
+        "017.2"
+       ],
        "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.11,
-       "embed_ms": 0.0,
-       "total_ms": 0.11,
+       "n_notes": 2,
+       "tokens": 19,
+       "time_ms": 0.06,
+       "embed_ms": 802.33,
+       "total_ms": 802.39,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "003.4",
+         "text": "how much was the GPU, can't remember",
+         "score": 0.5173674588665448
+        },
+        {
+         "id": "017.2",
+         "text": "remind me, how much is the 4070 Super?",
+         "score": 0.41316270566727603
+        }
+       ],
        "steps": []
       },
       {
@@ -45767,9 +45835,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.09,
+       "time_ms": 0.05,
        "embed_ms": 0.0,
-       "total_ms": 0.09,
+       "total_ms": 0.05,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -45827,11 +45895,11 @@
     },
     "60": {
      "summary": {
-      "correct": 4,
+      "correct": 6,
       "questions": 26,
       "by_kind": {
        "thick": {
-        "correct": 1,
+        "correct": 2,
         "questions": 3
        },
        "changed": {
@@ -45851,7 +45919,7 @@
         "questions": 2
        },
        "rival": {
-        "correct": 0,
+        "correct": 1,
         "questions": 2
        },
        "empty-priced": {
@@ -45863,9 +45931,9 @@
         "questions": 2
        }
       },
-      "mean_notes": 0.42,
-      "mean_tokens": 8.6,
-      "median_total_ms": 0.2,
+      "mean_notes": 0.85,
+      "mean_tokens": 16.2,
+      "median_total_ms": 0.13,
       "mean_steps": 0
      },
      "questions": [
@@ -45882,21 +45950,27 @@
        "found_any": false,
        "declined": false,
        "fetched": [
-        "001.2"
+        "001.2",
+        "060.4"
        ],
        "credited": [],
-       "n_notes": 1,
-       "tokens": 19,
-       "time_ms": 0.21,
-       "embed_ms": 0.0,
-       "total_ms": 0.21,
+       "n_notes": 2,
+       "tokens": 25,
+       "time_ms": 0.12,
+       "embed_ms": 266.92,
+       "total_ms": 267.04,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 3.2277097902097904
+         "score": 0.5739989053051557
+        },
+        {
+         "id": "060.4",
+         "text": "4070 Super price? i forgot",
+         "score": 0.7587140938924775
         }
        ],
        "steps": []
@@ -45909,20 +45983,36 @@
        "evidence": [
         "058.2"
        ],
-       "correct": false,
-       "found": false,
-       "found_any": false,
-       "declined": true,
-       "fetched": [],
-       "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.25,
-       "embed_ms": 0.0,
-       "total_ms": 0.25,
+       "correct": true,
+       "found": true,
+       "found_any": true,
+       "declined": false,
+       "fetched": [
+        "002.1",
+        "058.2"
+       ],
+       "credited": [
+        "058.2"
+       ],
+       "n_notes": 2,
+       "tokens": 29,
+       "time_ms": 0.14,
+       "embed_ms": 228.44,
+       "total_ms": 228.58,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "002.1",
+         "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+         "score": 0.5878337681125764
+        },
+        {
+         "id": "058.2",
+         "text": "looked at Merlion Micro, 990 Pro is 280 sgd",
+         "score": 0.7965188871577155
+        }
+       ],
        "steps": []
       },
       {
@@ -45945,16 +46035,16 @@
        ],
        "n_notes": 1,
        "tokens": 19,
-       "time_ms": 0.2,
-       "embed_ms": 0.0,
-       "total_ms": 0.2,
+       "time_ms": 0.11,
+       "embed_ms": 251.47,
+       "total_ms": 251.58,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 3.2547368172368176
+         "score": 0.3942871698151007
         }
        ],
        "steps": []
@@ -45970,17 +46060,25 @@
        "correct": false,
        "found": false,
        "found_any": false,
-       "declined": true,
-       "fetched": [],
+       "declined": false,
+       "fetched": [
+        "009.2"
+       ],
        "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.2,
-       "embed_ms": 0.0,
-       "total_ms": 0.2,
+       "n_notes": 1,
+       "tokens": 12,
+       "time_ms": 0.11,
+       "embed_ms": 253.25,
+       "total_ms": 253.36,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "009.2",
+         "text": "Arctic MX-6 thermal paste: Mainframe Mart says $21",
+         "score": 0.4904341956694818
+        }
+       ],
        "steps": []
       },
       {
@@ -46001,16 +46099,16 @@
        "credited": [],
        "n_notes": 1,
        "tokens": 16,
-       "time_ms": 0.23,
-       "embed_ms": 0.0,
-       "total_ms": 0.23,
+       "time_ms": 0.14,
+       "embed_ms": 238.27,
+       "total_ms": 238.41,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "026.3",
          "text": "Corsair Premium individually sleeved cable kit: ByteBox says $106",
-         "score": 4.533333333333333
+         "score": 0.6515573479386604
         }
        ],
        "steps": []
@@ -46026,17 +46124,25 @@
        "correct": false,
        "found": false,
        "found_any": false,
-       "declined": true,
-       "fetched": [],
+       "declined": false,
+       "fetched": [
+        "003.1"
+       ],
        "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.2,
-       "embed_ms": 0.0,
-       "total_ms": 0.2,
+       "n_notes": 1,
+       "tokens": 16,
+       "time_ms": 0.11,
+       "embed_ms": 220.52,
+       "total_ms": 220.63,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "003.1",
+         "text": "New one to track: Noctua NF-A14 PWM fan, Orbit Electronics, 34 sgd",
+         "score": 0.4813497740117553
+        }
+       ],
        "steps": []
       },
       {
@@ -46050,17 +46156,43 @@
        "correct": false,
        "found": false,
        "found_any": false,
-       "declined": true,
-       "fetched": [],
+       "declined": false,
+       "fetched": [
+        "008.2",
+        "003.2",
+        "060.2",
+        "060.2"
+       ],
        "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.23,
-       "embed_ms": 0.0,
-       "total_ms": 0.23,
+       "n_notes": 4,
+       "tokens": 98,
+       "time_ms": 0.14,
+       "embed_ms": 447.64,
+       "total_ms": 447.78,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "008.2",
+         "text": "been looking around. Voltline Trading sells the Noctua NH-D15 CPU cooler at S$133",
+         "score": 0.5096384971322748
+        },
+        {
+         "id": "003.2",
+         "text": "Voltline Trading ran dry on the Noctua NH-D15 CPU cooler. spent ten minutes eyeing a cheap clip-on cooler from the clearance bin, then thought: i could borrow the spare tower cooler from the retired lab workstation.",
+         "score": 0.4994197379210727
+        },
+        {
+         "id": "060.2",
+         "text": "How much is the NH-D15 at Voltline Trading? forgot",
+         "score": 0.8376312152189835
+        },
+        {
+         "id": "060.2",
+         "text": "How much is the NH-D15 at Voltline Trading? forgot",
+         "score": 0.8376312152189835
+        }
+       ],
        "steps": []
       },
       {
@@ -46081,16 +46213,16 @@
        "credited": [],
        "n_notes": 1,
        "tokens": 21,
-       "time_ms": 0.29,
-       "embed_ms": 0.0,
-       "total_ms": 0.29,
+       "time_ms": 0.13,
+       "embed_ms": 240.63,
+       "total_ms": 240.76,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "006.4",
          "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
-         "score": 2.699104949104949
+         "score": 0.6754458111555737
         }
        ],
        "steps": []
@@ -46116,21 +46248,21 @@
        ],
        "n_notes": 2,
        "tokens": 46,
-       "time_ms": 0.28,
-       "embed_ms": 0.0,
-       "total_ms": 0.28,
+       "time_ms": 0.12,
+       "embed_ms": 225.41,
+       "total_ms": 225.53,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "035.1",
          "text": "ok so Kopi PC Corner lists the Corsair Vengeance 64GB DDR5-6000 RAM kit at 314 sgd. adding it to the build",
-         "score": 2.9050573300573297
+         "score": 0.549054076320349
         },
         {
          "id": "053.3",
          "text": "ordered the Corsair Vengeance 64GB DDR5-6000 RAM kit from Kopi PC Corner, $314",
-         "score": 2.8780303030303025
+         "score": 0.9419704628625216
         }
        ],
        "steps": []
@@ -46151,9 +46283,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.22,
+       "time_ms": 0.1,
        "embed_ms": 0.0,
-       "total_ms": 0.22,
+       "total_ms": 0.1,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46175,9 +46307,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.15,
+       "time_ms": 0.08,
        "embed_ms": 0.0,
-       "total_ms": 0.15,
+       "total_ms": 0.08,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46199,9 +46331,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.19,
+       "time_ms": 0.09,
        "embed_ms": 0.0,
-       "total_ms": 0.19,
+       "total_ms": 0.09,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46223,9 +46355,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.16,
+       "time_ms": 0.14,
        "embed_ms": 0.0,
-       "total_ms": 0.16,
+       "total_ms": 0.14,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46247,9 +46379,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.15,
+       "time_ms": 0.08,
        "embed_ms": 0.0,
-       "total_ms": 0.15,
+       "total_ms": 0.08,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46272,9 +46404,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.18,
+       "time_ms": 0.09,
        "embed_ms": 0.0,
-       "total_ms": 0.18,
+       "total_ms": 0.09,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46297,9 +46429,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.17,
+       "time_ms": 0.09,
        "embed_ms": 0.0,
-       "total_ms": 0.17,
+       "total_ms": 0.09,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46322,9 +46454,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.15,
+       "time_ms": 0.07,
        "embed_ms": 0.0,
-       "total_ms": 0.15,
+       "total_ms": 0.07,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46347,9 +46479,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.19,
+       "time_ms": 0.1,
        "embed_ms": 0.0,
-       "total_ms": 0.19,
+       "total_ms": 0.1,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46376,16 +46508,16 @@
        ],
        "n_notes": 1,
        "tokens": 19,
-       "time_ms": 0.23,
-       "embed_ms": 0.0,
-       "total_ms": 0.23,
+       "time_ms": 0.16,
+       "embed_ms": 389.05,
+       "total_ms": 389.21,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 3.5047368172368176
+         "score": 0.3796080451504856
         }
        ],
        "steps": []
@@ -46401,28 +46533,18 @@
        ],
        "correct": false,
        "found": false,
-       "found_any": true,
-       "declined": false,
-       "fetched": [
-        "003.1"
-       ],
-       "credited": [
-        "003.1"
-       ],
-       "n_notes": 1,
-       "tokens": 16,
-       "time_ms": 0.23,
+       "found_any": false,
+       "declined": true,
+       "fetched": [],
+       "credited": [],
+       "n_notes": 0,
+       "tokens": 0,
+       "time_ms": 0.12,
        "embed_ms": 0.0,
-       "total_ms": 0.23,
+       "total_ms": 0.12,
        "examined": null,
        "n_steps": 0,
-       "notes": [
-        {
-         "id": "003.1",
-         "text": "New one to track: Noctua NF-A14 PWM fan, Orbit Electronics, 34 sgd",
-         "score": 2.65
-        }
-       ],
+       "notes": [],
        "steps": []
       },
       {
@@ -46437,17 +46559,25 @@
        "correct": false,
        "found": false,
        "found_any": false,
-       "declined": true,
-       "fetched": [],
+       "declined": false,
+       "fetched": [
+        "017.1"
+       ],
        "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.23,
-       "embed_ms": 0.0,
-       "total_ms": 0.23,
+       "n_notes": 1,
+       "tokens": 22,
+       "time_ms": 0.16,
+       "embed_ms": 370.43,
+       "total_ms": 370.59,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "017.1",
+         "text": "second place for the SSD: TechHaven Singapore, $297 for the Samsung 990 Pro 2TB NVMe SSD",
+         "score": 0.3689643831182555
+        }
+       ],
        "steps": []
       },
       {
@@ -46458,26 +46588,40 @@
        "evidence": [
         "033.3"
        ],
-       "correct": false,
-       "found": false,
-       "found_any": false,
+       "correct": true,
+       "found": true,
+       "found_any": true,
        "declined": false,
        "fetched": [
-        "028.2"
+        "028.2",
+        "006.4",
+        "033.3"
        ],
-       "credited": [],
-       "n_notes": 1,
-       "tokens": 24,
-       "time_ms": 0.23,
-       "embed_ms": 0.0,
-       "total_ms": 0.23,
+       "credited": [
+        "033.3"
+       ],
+       "n_notes": 3,
+       "tokens": 55,
+       "time_ms": 0.14,
+       "embed_ms": 916.81,
+       "total_ms": 916.95,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "028.2",
          "text": "Found another seller of the ASUS ProArt Z790-Creator WiFi motherboard. Pixel Parts SG wants S$629",
-         "score": 3.8863636363636362
+         "score": 0.8687486550942165
+        },
+        {
+         "id": "006.4",
+         "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
+         "score": 0.5334421566367996
+        },
+        {
+         "id": "033.3",
+         "text": "ProArt at Pixel Parts SG reads $629 again",
+         "score": 0.879747039003006
         }
        ],
        "steps": []
@@ -46504,16 +46648,16 @@
        ],
        "n_notes": 1,
        "tokens": 22,
-       "time_ms": 0.19,
+       "time_ms": 0.09,
        "embed_ms": 0.0,
-       "total_ms": 0.19,
+       "total_ms": 0.09,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "038.3",
          "text": "Thinking about the Seasonic Focus GX-850 power supply for the PSU, haven't checked it yet",
-         "score": 5.511363636363637
+         "score": 0.7667926460180988
         }
        ],
        "steps": []
@@ -46540,16 +46684,16 @@
        ],
        "n_notes": 1,
        "tokens": 22,
-       "time_ms": 0.19,
+       "time_ms": 0.09,
        "embed_ms": 0.0,
-       "total_ms": 0.19,
+       "total_ms": 0.09,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "038.3",
          "text": "Thinking about the Seasonic Focus GX-850 power supply for the PSU, haven't checked it yet",
-         "score": 5.578030303030303
+         "score": 0.5622511426981859
         }
        ],
        "steps": []
@@ -46568,9 +46712,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.15,
+       "time_ms": 0.08,
        "embed_ms": 0.0,
-       "total_ms": 0.15,
+       "total_ms": 0.08,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46590,9 +46734,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.17,
+       "time_ms": 0.08,
        "embed_ms": 0.0,
-       "total_ms": 0.17,
+       "total_ms": 0.08,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46650,7 +46794,7 @@
     },
     "100": {
      "summary": {
-      "correct": 3,
+      "correct": 6,
       "questions": 26,
       "by_kind": {
        "thick": {
@@ -46658,7 +46802,7 @@
         "questions": 3
        },
        "changed": {
-        "correct": 0,
+        "correct": 3,
         "questions": 6
        },
        "thin": {
@@ -46686,9 +46830,9 @@
         "questions": 2
        }
       },
-      "mean_notes": 0.23,
-      "mean_tokens": 4.8,
-      "median_total_ms": 0.45,
+      "mean_notes": 0.81,
+      "mean_tokens": 15.4,
+      "median_total_ms": 113.82,
       "mean_steps": 0
      },
      "questions": [
@@ -46705,21 +46849,27 @@
        "found_any": false,
        "declined": false,
        "fetched": [
-        "001.2"
+        "001.2",
+        "100.4"
        ],
        "credited": [],
-       "n_notes": 1,
-       "tokens": 19,
-       "time_ms": 0.47,
-       "embed_ms": 0.0,
-       "total_ms": 0.47,
+       "n_notes": 2,
+       "tokens": 31,
+       "time_ms": 0.21,
+       "embed_ms": 242.73,
+       "total_ms": 242.94,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 3.14032634032634
+         "score": 0.590592258121082
+        },
+        {
+         "id": "100.4",
+         "text": "quick one, what's the 4070 Super GPU cost now?",
+         "score": 0.794918882235918
         }
        ],
        "steps": []
@@ -46735,17 +46885,25 @@
        "correct": false,
        "found": false,
        "found_any": false,
-       "declined": true,
-       "fetched": [],
+       "declined": false,
+       "fetched": [
+        "002.1"
+       ],
        "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.55,
-       "embed_ms": 0.0,
-       "total_ms": 0.55,
+       "n_notes": 1,
+       "tokens": 18,
+       "time_ms": 0.21,
+       "embed_ms": 242.72,
+       "total_ms": 242.93,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "002.1",
+         "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+         "score": 0.5873614283592475
+        }
+       ],
        "steps": []
       },
       {
@@ -46768,16 +46926,16 @@
        ],
        "n_notes": 1,
        "tokens": 19,
-       "time_ms": 0.45,
-       "embed_ms": 0.0,
-       "total_ms": 0.45,
+       "time_ms": 0.17,
+       "embed_ms": 227.28,
+       "total_ms": 227.45,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 3.1567197829492906
+         "score": 0.4122809600501476
         }
        ],
        "steps": []
@@ -46790,20 +46948,36 @@
        "evidence": [
         "078.2"
        ],
-       "correct": false,
-       "found": false,
-       "found_any": false,
-       "declined": true,
-       "fetched": [],
-       "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.45,
-       "embed_ms": 0.0,
-       "total_ms": 0.45,
+       "correct": true,
+       "found": true,
+       "found_any": true,
+       "declined": false,
+       "fetched": [
+        "009.2",
+        "078.2"
+       ],
+       "credited": [
+        "078.2"
+       ],
+       "n_notes": 2,
+       "tokens": 19,
+       "time_ms": 0.17,
+       "embed_ms": 258.31,
+       "total_ms": 258.48,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "009.2",
+         "text": "Arctic MX-6 thermal paste: Mainframe Mart says $21",
+         "score": 0.41785193852781616
+        },
+        {
+         "id": "078.2",
+         "text": "thermal paste crept up to $17",
+         "score": 0.8002112656315193
+        }
+       ],
        "steps": []
       },
       {
@@ -46814,20 +46988,36 @@
        "evidence": [
         "096.4"
        ],
-       "correct": false,
-       "found": false,
-       "found_any": false,
-       "declined": true,
-       "fetched": [],
-       "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.43,
-       "embed_ms": 0.0,
-       "total_ms": 0.43,
+       "correct": true,
+       "found": true,
+       "found_any": true,
+       "declined": false,
+       "fetched": [
+        "096.4",
+        "026.3"
+       ],
+       "credited": [
+        "096.4"
+       ],
+       "n_notes": 2,
+       "tokens": 36,
+       "time_ms": 0.23,
+       "embed_ms": 511.84,
+       "total_ms": 512.07,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "096.4",
+         "text": "ordered the Corsair Premium individually sleeved cable kit from ByteBox, 128 sgd",
+         "score": 0.46982756865075204
+        },
+        {
+         "id": "026.3",
+         "text": "Corsair Premium individually sleeved cable kit: ByteBox says $106",
+         "score": 0.46817880293131786
+        }
+       ],
        "steps": []
       },
       {
@@ -46841,17 +47031,25 @@
        "correct": false,
        "found": false,
        "found_any": false,
-       "declined": true,
-       "fetched": [],
+       "declined": false,
+       "fetched": [
+        "003.1"
+       ],
        "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.46,
-       "embed_ms": 0.0,
-       "total_ms": 0.46,
+       "n_notes": 1,
+       "tokens": 16,
+       "time_ms": 0.16,
+       "embed_ms": 472.23,
+       "total_ms": 472.39,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "003.1",
+         "text": "New one to track: Noctua NF-A14 PWM fan, Orbit Electronics, 34 sgd",
+         "score": 0.46788008918688084
+        }
+       ],
        "steps": []
       },
       {
@@ -46865,17 +47063,31 @@
        "correct": false,
        "found": false,
        "found_any": false,
-       "declined": true,
-       "fetched": [],
+       "declined": false,
+       "fetched": [
+        "008.2",
+        "003.2"
+       ],
        "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.49,
-       "embed_ms": 0.0,
-       "total_ms": 0.49,
+       "n_notes": 2,
+       "tokens": 74,
+       "time_ms": 0.19,
+       "embed_ms": 879.64,
+       "total_ms": 879.83,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "008.2",
+         "text": "been looking around. Voltline Trading sells the Noctua NH-D15 CPU cooler at S$133",
+         "score": 0.5095802961169492
+        },
+        {
+         "id": "003.2",
+         "text": "Voltline Trading ran dry on the Noctua NH-D15 CPU cooler. spent ten minutes eyeing a cheap clip-on cooler from the clearance bin, then thought: i could borrow the spare tower cooler from the retired lab workstation.",
+         "score": 0.5029034944922888
+        }
+       ],
        "steps": []
       },
       {
@@ -46889,17 +47101,31 @@
        "correct": false,
        "found": false,
        "found_any": false,
-       "declined": true,
-       "fetched": [],
+       "declined": false,
+       "fetched": [
+        "006.4",
+        "092.2"
+       ],
        "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.51,
-       "embed_ms": 0.0,
-       "total_ms": 0.51,
+       "n_notes": 2,
+       "tokens": 33,
+       "time_ms": 0.19,
+       "embed_ms": 234.8,
+       "total_ms": 234.99,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "006.4",
+         "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
+         "score": 0.6578401643729022
+        },
+        {
+         "id": "092.2",
+         "text": "what was Gadget Barn asking for the ProArt again?",
+         "score": 0.7857481539340241
+        }
+       ],
        "steps": []
       },
       {
@@ -46910,20 +47136,36 @@
        "evidence": [
         "100.1"
        ],
-       "correct": false,
-       "found": false,
-       "found_any": false,
-       "declined": true,
-       "fetched": [],
-       "credited": [],
-       "n_notes": 0,
-       "tokens": 0,
-       "time_ms": 0.46,
-       "embed_ms": 0.0,
-       "total_ms": 0.46,
+       "correct": true,
+       "found": true,
+       "found_any": true,
+       "declined": false,
+       "fetched": [
+        "035.1",
+        "100.1"
+       ],
+       "credited": [
+        "100.1"
+       ],
+       "n_notes": 2,
+       "tokens": 35,
+       "time_ms": 0.17,
+       "embed_ms": 251.8,
+       "total_ms": 251.97,
        "examined": null,
        "n_steps": 0,
-       "notes": [],
+       "notes": [
+        {
+         "id": "035.1",
+         "text": "ok so Kopi PC Corner lists the Corsair Vengeance 64GB DDR5-6000 RAM kit at 314 sgd. adding it to the build",
+         "score": 0.488759818685842
+        },
+        {
+         "id": "100.1",
+         "text": "Vengeance RAM: $220, same as before",
+         "score": 0.7978895935797976
+        }
+       ],
        "steps": []
       },
       {
@@ -46942,9 +47184,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.45,
+       "time_ms": 0.2,
        "embed_ms": 0.0,
-       "total_ms": 0.45,
+       "total_ms": 0.2,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46966,9 +47208,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.34,
+       "time_ms": 0.13,
        "embed_ms": 0.0,
-       "total_ms": 0.34,
+       "total_ms": 0.13,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -46990,9 +47232,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.41,
+       "time_ms": 0.14,
        "embed_ms": 0.0,
-       "total_ms": 0.41,
+       "total_ms": 0.14,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -47014,9 +47256,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.37,
+       "time_ms": 0.12,
        "embed_ms": 0.0,
-       "total_ms": 0.37,
+       "total_ms": 0.12,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -47038,9 +47280,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.32,
+       "time_ms": 0.11,
        "embed_ms": 0.0,
-       "total_ms": 0.32,
+       "total_ms": 0.11,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -47063,9 +47305,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.41,
+       "time_ms": 0.14,
        "embed_ms": 0.0,
-       "total_ms": 0.41,
+       "total_ms": 0.14,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -47088,9 +47330,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.39,
+       "time_ms": 0.14,
        "embed_ms": 0.0,
-       "total_ms": 0.39,
+       "total_ms": 0.14,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -47113,9 +47355,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.32,
+       "time_ms": 0.16,
        "embed_ms": 0.0,
-       "total_ms": 0.32,
+       "total_ms": 0.16,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -47138,9 +47380,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.44,
+       "time_ms": 0.15,
        "embed_ms": 0.0,
-       "total_ms": 0.44,
+       "total_ms": 0.15,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -47167,16 +47409,16 @@
        ],
        "n_notes": 1,
        "tokens": 19,
-       "time_ms": 0.49,
-       "embed_ms": 0.0,
-       "total_ms": 0.49,
+       "time_ms": 0.19,
+       "embed_ms": 364.86,
+       "total_ms": 365.05,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "001.2",
          "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
-         "score": 3.299576925806434
+         "score": 0.37373119869734034
         }
        ],
        "steps": []
@@ -47198,9 +47440,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.48,
+       "time_ms": 0.17,
        "embed_ms": 0.0,
-       "total_ms": 0.48,
+       "total_ms": 0.17,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -47223,9 +47465,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.51,
+       "time_ms": 0.18,
        "embed_ms": 0.0,
-       "total_ms": 0.51,
+       "total_ms": 0.18,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -47244,21 +47486,33 @@
        "found_any": false,
        "declined": false,
        "fetched": [
-        "028.2"
+        "028.2",
+        "006.4",
+        "084.3"
        ],
        "credited": [],
-       "n_notes": 1,
-       "tokens": 24,
-       "time_ms": 0.48,
-       "embed_ms": 0.0,
-       "total_ms": 0.48,
+       "n_notes": 3,
+       "tokens": 57,
+       "time_ms": 0.22,
+       "embed_ms": 901.35,
+       "total_ms": 901.57,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "028.2",
          "text": "Found another seller of the ASUS ProArt Z790-Creator WiFi motherboard. Pixel Parts SG wants S$629",
-         "score": 2.676437451437452
+         "score": 0.894564520751616
+        },
+        {
+         "id": "006.4",
+         "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
+         "score": 0.6940222991642218
+        },
+        {
+         "id": "084.3",
+         "text": "No change on the ProArt board at Pixel Parts SG",
+         "score": 0.7800304909301397
         }
        ],
        "steps": []
@@ -47286,16 +47540,16 @@
        ],
        "n_notes": 1,
        "tokens": 22,
-       "time_ms": 0.45,
-       "embed_ms": 0.0,
-       "total_ms": 0.45,
+       "time_ms": 0.21,
+       "embed_ms": 395.59,
+       "total_ms": 395.8,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "038.3",
          "text": "Thinking about the Seasonic Focus GX-850 power supply for the PSU, haven't checked it yet",
-         "score": 4.840326340326341
+         "score": 0.7827283350295902
         }
        ],
        "steps": []
@@ -47323,16 +47577,16 @@
        ],
        "n_notes": 1,
        "tokens": 22,
-       "time_ms": 0.44,
-       "embed_ms": 0.0,
-       "total_ms": 0.44,
+       "time_ms": 0.16,
+       "embed_ms": 485.99,
+       "total_ms": 486.15,
        "examined": null,
        "n_steps": 0,
        "notes": [
         {
          "id": "038.3",
          "text": "Thinking about the Seasonic Focus GX-850 power supply for the PSU, haven't checked it yet",
-         "score": 4.887945387945388
+         "score": 0.5412087000446139
         }
        ],
        "steps": []
@@ -47351,9 +47605,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.38,
+       "time_ms": 0.13,
        "embed_ms": 0.0,
-       "total_ms": 0.38,
+       "total_ms": 0.13,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -47373,9 +47627,9 @@
        "credited": [],
        "n_notes": 0,
        "tokens": 0,
-       "time_ms": 0.4,
+       "time_ms": 0.13,
        "embed_ms": 0.0,
-       "total_ms": 0.4,
+       "total_ms": 0.13,
        "examined": null,
        "n_steps": 0,
        "notes": [],
@@ -47452,15 +47706,15 @@
      "n_notes": 1,
      "tokens": 9,
      "time_ms": 0.08,
-     "embed_ms": 0.0,
-     "total_ms": 0.08,
+     "embed_ms": 1720.87,
+     "total_ms": 1720.95,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "003.4",
        "text": "how much was the GPU, can't remember",
-       "score": 6.666666666666667
+       "score": 1.0
       }
      ],
      "steps": [],
@@ -47488,21 +47742,21 @@
      ],
      "n_notes": 2,
      "tokens": 32,
-     "time_ms": 0.1,
-     "embed_ms": 0.0,
-     "total_ms": 0.1,
+     "time_ms": 0.12,
+     "embed_ms": 2637.7,
+     "total_ms": 2637.82,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "006.1",
        "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
-       "score": 7.111111111111111
+       "score": 1.0
       },
       {
        "id": "002.1",
        "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
-       "score": 2.611111111111111
+       "score": 0.3671875
       }
      ],
      "steps": [],
@@ -47522,21 +47776,33 @@
      "found_any": false,
      "declined": false,
      "fetched": [
-      "006.3"
+      "006.3",
+      "003.2",
+      "003.4"
      ],
      "credited": [],
-     "n_notes": 1,
-     "tokens": 5,
-     "time_ms": 0.04,
-     "embed_ms": 0.0,
-     "total_ms": 0.04,
+     "n_notes": 3,
+     "tokens": 68,
+     "time_ms": 0.12,
+     "embed_ms": 3063.92,
+     "total_ms": 3064.04,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "006.3",
        "text": "GPU price? i forgot",
-       "score": 2.75
+       "score": 1.0
+      },
+      {
+       "id": "003.2",
+       "text": "Voltline Trading ran dry on the Noctua NH-D15 CPU cooler. spent ten minutes eyeing a cheap clip-on cooler from the clearance bin, then thought: i could borrow the spare tower cooler from the retired lab workstation.",
+       "score": 0.18181818181818182
+      },
+      {
+       "id": "003.4",
+       "text": "how much was the GPU, can't remember",
+       "score": 0.7650915926153009
       }
      ],
      "steps": [],
@@ -47551,26 +47817,40 @@
      "evidence": [
       "002.1"
      ],
-     "correct": false,
-     "found": false,
-     "found_any": false,
+     "correct": true,
+     "found": true,
+     "found_any": true,
      "declined": false,
      "fetched": [
-      "008.4"
+      "008.4",
+      "002.1",
+      "006.1"
      ],
-     "credited": [],
-     "n_notes": 1,
-     "tokens": 11,
-     "time_ms": 0.08,
-     "embed_ms": 0.0,
-     "total_ms": 0.08,
+     "credited": [
+      "002.1"
+     ],
+     "n_notes": 3,
+     "tokens": 43,
+     "time_ms": 0.14,
+     "embed_ms": 4851.47,
+     "total_ms": 4851.61,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "008.4",
        "text": "Merlion Micro price on the SSD, what was it",
-       "score": 3.743589743589744
+       "score": 1.0
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.28767123287671226
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.5102739726027397
       }
      ],
      "steps": [],
@@ -47585,26 +47865,40 @@
      "evidence": [
       "006.4"
      ],
-     "correct": false,
-     "found": false,
-     "found_any": false,
+     "correct": true,
+     "found": true,
+     "found_any": true,
      "declined": false,
      "fetched": [
-      "010.1"
+      "010.1",
+      "006.4",
+      "006.1"
      ],
-     "credited": [],
-     "n_notes": 1,
-     "tokens": 14,
-     "time_ms": 0.09,
-     "embed_ms": 0.0,
-     "total_ms": 0.09,
+     "credited": [
+      "006.4"
+     ],
+     "n_notes": 3,
+     "tokens": 49,
+     "time_ms": 0.16,
+     "embed_ms": 5332.65,
+     "total_ms": 5332.81,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "010.1",
        "text": "What was Gadget Barn asking for the ProArt board again?",
-       "score": 4.404761904761905
+       "score": 1.0
+      },
+      {
+       "id": "006.4",
+       "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
+       "score": 0.3567567567567568
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.43243243243243246
       }
      ],
      "steps": [],
@@ -47622,17 +47916,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "010.2",
+      "001.2",
+      "006.1"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.09,
-     "embed_ms": 0.0,
-     "total_ms": 0.09,
+     "n_notes": 3,
+     "tokens": 40,
+     "time_ms": 0.17,
+     "embed_ms": 6180.9,
+     "total_ms": 6181.07,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "010.2",
+       "text": "hey what's the GPU at again",
+       "score": 1.0
+      },
+      {
+       "id": "001.2",
+       "text": "Found the Nvidia GeForce RTX 4070 Super GPU at Circuit Alley, they want S$910",
+       "score": 0.3126410835214447
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.24492099322799094
+      }
+     ],
      "steps": [],
      "day": 10,
      "ts": "2026-09-10T13:25:00+08:00"
@@ -47645,26 +47959,34 @@
      "evidence": [
       "003.1"
      ],
-     "correct": false,
-     "found": false,
-     "found_any": false,
+     "correct": true,
+     "found": true,
+     "found_any": true,
      "declined": false,
      "fetched": [
-      "010.3"
+      "010.3",
+      "003.1"
      ],
-     "credited": [],
-     "n_notes": 1,
-     "tokens": 10,
-     "time_ms": 0.1,
-     "embed_ms": 0.0,
-     "total_ms": 0.1,
+     "credited": [
+      "003.1"
+     ],
+     "n_notes": 2,
+     "tokens": 26,
+     "time_ms": 0.17,
+     "embed_ms": 6382.34,
+     "total_ms": 6382.51,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "010.3",
        "text": "quick one, what's the NF-A14 fan cost now?",
-       "score": 5.4625
+       "score": 1.0
+      },
+      {
+       "id": "003.1",
+       "text": "New one to track: Noctua NF-A14 PWM fan, Orbit Electronics, 34 sgd",
+       "score": 0.36613272311212813
       }
      ],
      "steps": [],
@@ -47679,20 +48001,60 @@
      "evidence": [
       "012.1"
      ],
-     "correct": false,
-     "found": false,
-     "found_any": false,
-     "declined": true,
-     "fetched": [],
-     "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.12,
-     "embed_ms": 0.0,
-     "total_ms": 0.12,
+     "correct": true,
+     "found": true,
+     "found_any": true,
+     "declined": false,
+     "fetched": [
+      "002.1",
+      "012.1",
+      "006.1",
+      "008.4",
+      "014.3",
+      "014.3"
+     ],
+     "credited": [
+      "012.1"
+     ],
+     "n_notes": 6,
+     "tokens": 81,
+     "time_ms": 0.21,
+     "embed_ms": 8929.99,
+     "total_ms": 8930.2,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.3550913838120105
+      },
+      {
+       "id": "012.1",
+       "text": "Merlion Micro still has the 990 Pro SSD at 318 dollars",
+       "score": 0.3550913838120105
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 1.0
+      },
+      {
+       "id": "008.4",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 0.556135770234987
+      },
+      {
+       "id": "014.3",
+       "text": "What was Merlion Micro asking for the SSD again?",
+       "score": 1.0
+      },
+      {
+       "id": "014.3",
+       "text": "What was Merlion Micro asking for the SSD again?",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 14,
      "ts": "2026-09-14T22:48:00+08:00"
@@ -47715,16 +48077,16 @@
      "credited": [],
      "n_notes": 1,
      "tokens": 10,
-     "time_ms": 0.11,
-     "embed_ms": 0.0,
-     "total_ms": 0.11,
+     "time_ms": 0.21,
+     "embed_ms": 9117.97,
+     "total_ms": 9118.18,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "017.2",
        "text": "remind me, how much is the 4070 Super?",
-       "score": 3.8750000000000004
+       "score": 1.0
       }
      ],
      "steps": [],
@@ -47742,17 +48104,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "008.4",
+      "006.1",
+      "002.1",
+      "020.2",
+      "020.2",
+      "020.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.15,
-     "embed_ms": 0.0,
-     "total_ms": 0.15,
+     "n_notes": 6,
+     "tokens": 76,
+     "time_ms": 0.27,
+     "embed_ms": 11933.89,
+     "total_ms": 11934.16,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "008.4",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.4511252163877668
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.27709174841315637
+      },
+      {
+       "id": "020.2",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "020.2",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "020.2",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 20,
      "ts": "2026-09-20T19:55:00+08:00"
@@ -47775,16 +48175,16 @@
      "credited": [],
      "n_notes": 1,
      "tokens": 10,
-     "time_ms": 0.15,
-     "embed_ms": 0.0,
-     "total_ms": 0.15,
+     "time_ms": 0.3,
+     "embed_ms": 11156.74,
+     "total_ms": 11157.04,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "020.3",
        "text": "Where was i going to get the GPU from?",
-       "score": 4.319047619047619
+       "score": 1.0
       }
      ],
      "steps": [],
@@ -47810,21 +48210,21 @@
      "credited": [],
      "n_notes": 2,
      "tokens": 22,
-     "time_ms": 0.18,
-     "embed_ms": 0.0,
-     "total_ms": 0.18,
+     "time_ms": 0.31,
+     "embed_ms": 12364.33,
+     "total_ms": 12364.64,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "023.1",
        "text": "Where was i going to get the 4070 Super GPU from?",
-       "score": 2.8250466853408027
+       "score": 1.0
       },
       {
        "id": "020.3",
        "text": "Where was i going to get the GPU from?",
-       "score": 2.4917133520074697
+       "score": 0.8820078496178476
       }
      ],
      "steps": [],
@@ -47842,17 +48242,49 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "012.1",
+      "008.4",
+      "020.2",
+      "025.2",
+      "025.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.19,
-     "embed_ms": 0.0,
-     "total_ms": 0.19,
+     "n_notes": 5,
+     "tokens": 60,
+     "time_ms": 0.38,
+     "embed_ms": 13997.22,
+     "total_ms": 13997.6,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "012.1",
+       "text": "Merlion Micro still has the 990 Pro SSD at 318 dollars",
+       "score": 0.3380829015544042
+      },
+      {
+       "id": "008.4",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 0.5307642487046632
+      },
+      {
+       "id": "020.2",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 0.5307642487046632
+      },
+      {
+       "id": "025.2",
+       "text": "what was Merlion Micro asking for the SSD again?",
+       "score": 1.0
+      },
+      {
+       "id": "025.2",
+       "text": "what was Merlion Micro asking for the SSD again?",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 25,
      "ts": "2026-09-25T19:08:00+08:00"
@@ -47868,17 +48300,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "028.3",
+      "006.3",
+      "017.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.13,
-     "embed_ms": 0.0,
-     "total_ms": 0.13,
+     "n_notes": 3,
+     "tokens": 21,
+     "time_ms": 0.42,
+     "embed_ms": 16964.91,
+     "total_ms": 16965.33,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "028.3",
+       "text": "4070 Super price? i forgot",
+       "score": 1.0
+      },
+      {
+       "id": "006.3",
+       "text": "GPU price? i forgot",
+       "score": 0.7623762376237624
+      },
+      {
+       "id": "017.2",
+       "text": "remind me, how much is the 4070 Super?",
+       "score": 0.8646756204048006
+      }
+     ],
      "steps": [],
      "day": 28,
      "ts": "2026-09-28T19:25:00+08:00"
@@ -47894,17 +48346,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "014.3",
+      "025.2",
+      "006.1",
+      "028.5",
+      "028.5",
+      "028.5"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.22,
-     "embed_ms": 0.0,
-     "total_ms": 0.22,
+     "n_notes": 6,
+     "tokens": 77,
+     "time_ms": 0.42,
+     "embed_ms": 16002.0,
+     "total_ms": 16002.42,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "014.3",
+       "text": "What was Merlion Micro asking for the SSD again?",
+       "score": 0.7511647921179926
+      },
+      {
+       "id": "025.2",
+       "text": "what was Merlion Micro asking for the SSD again?",
+       "score": 0.7511647921179926
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 1.0
+      },
+      {
+       "id": "028.5",
+       "text": "What was Merlion Micro asking for the 990 Pro again?",
+       "score": 1.0
+      },
+      {
+       "id": "028.5",
+       "text": "What was Merlion Micro asking for the 990 Pro again?",
+       "score": 1.0
+      },
+      {
+       "id": "028.5",
+       "text": "What was Merlion Micro asking for the 990 Pro again?",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 28,
      "ts": "2026-09-28T21:27:00+08:00"
@@ -47920,17 +48410,31 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "031.2",
+      "010.3"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.24,
-     "embed_ms": 0.0,
-     "total_ms": 0.24,
+     "n_notes": 2,
+     "tokens": 19,
+     "time_ms": 0.4,
+     "embed_ms": 16102.04,
+     "total_ms": 16102.44,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "031.2",
+       "text": "quick one, what's the GPU cost now?",
+       "score": 1.0
+      },
+      {
+       "id": "010.3",
+       "text": "quick one, what's the NF-A14 fan cost now?",
+       "score": 0.9427611522428918
+      }
+     ],
      "steps": [],
      "day": 31,
      "ts": "2026-10-01T18:34:00+08:00"
@@ -47946,17 +48450,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "034.1",
+      "010.3",
+      "028.3"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.24,
-     "embed_ms": 0.0,
-     "total_ms": 0.24,
+     "n_notes": 3,
+     "tokens": 26,
+     "time_ms": 0.5,
+     "embed_ms": 19926.85,
+     "total_ms": 19927.35,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "034.1",
+       "text": "quick one, what's the 4070 Super cost now?",
+       "score": 1.0
+      },
+      {
+       "id": "010.3",
+       "text": "quick one, what's the NF-A14 fan cost now?",
+       "score": 0.8525765596729881
+      },
+      {
+       "id": "028.3",
+       "text": "4070 Super price? i forgot",
+       "score": 0.8485286157843591
+      }
+     ],
      "steps": [],
      "day": 34,
      "ts": "2026-10-04T12:47:00+08:00"
@@ -47969,20 +48493,36 @@
      "evidence": [
       "012.2"
      ],
-     "correct": false,
-     "found": false,
-     "found_any": false,
-     "declined": true,
-     "fetched": [],
-     "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.18,
-     "embed_ms": 0.0,
-     "total_ms": 0.18,
+     "correct": true,
+     "found": true,
+     "found_any": true,
+     "declined": false,
+     "fetched": [
+      "034.3",
+      "012.2"
+     ],
+     "credited": [
+      "012.2"
+     ],
+     "n_notes": 2,
+     "tokens": 19,
+     "time_ms": 0.47,
+     "embed_ms": 20600.18,
+     "total_ms": 20600.65,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "034.3",
+       "text": "What was that Back-UPS going for again?",
+       "score": 1.0
+      },
+      {
+       "id": "012.2",
+       "text": "the Back-UPS dropped to 314 dollars",
+       "score": 0.8594688039717324
+      }
+     ],
      "steps": [],
      "day": 34,
      "ts": "2026-10-04T19:47:00+08:00"
@@ -47998,17 +48538,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "028.5",
+      "006.1",
+      "002.1",
+      "034.4",
+      "034.4",
+      "034.4"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.28,
-     "embed_ms": 0.0,
-     "total_ms": 0.28,
+     "n_notes": 6,
+     "tokens": 87,
+     "time_ms": 0.53,
+     "embed_ms": 20096.02,
+     "total_ms": 20096.55,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "028.5",
+       "text": "What was Merlion Micro asking for the 990 Pro again?",
+       "score": 0.9224277555195638
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 1.0000000000000002
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.5309862756798228
+      },
+      {
+       "id": "034.4",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 1.0
+      },
+      {
+       "id": "034.4",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 1.0
+      },
+      {
+       "id": "034.4",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 34,
      "ts": "2026-10-04T20:26:00+08:00"
@@ -48024,17 +48602,31 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "036.2",
+      "003.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.24,
-     "embed_ms": 0.0,
-     "total_ms": 0.24,
+     "n_notes": 2,
+     "tokens": 66,
+     "time_ms": 0.54,
+     "embed_ms": 21415.23,
+     "total_ms": 21415.77,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "036.2",
+       "text": "Voltline Trading price on the cooler, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "003.2",
+       "text": "Voltline Trading ran dry on the Noctua NH-D15 CPU cooler. spent ten minutes eyeing a cheap clip-on cooler from the clearance bin, then thought: i could borrow the spare tower cooler from the retired lab workstation.",
+       "score": 0.6088818512253933
+      }
+     ],
      "steps": [],
      "day": 36,
      "ts": "2026-10-06T19:21:00+08:00"
@@ -48050,17 +48642,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "038.2",
+      "003.4",
+      "017.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.26,
-     "embed_ms": 0.0,
-     "total_ms": 0.26,
+     "n_notes": 3,
+     "tokens": 31,
+     "time_ms": 0.53,
+     "embed_ms": 31983.66,
+     "total_ms": 31984.19,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "038.2",
+       "text": "how much was the 4070 Super GPU, can't remember",
+       "score": 1.0
+      },
+      {
+       "id": "003.4",
+       "text": "how much was the GPU, can't remember",
+       "score": 0.9127091762965287
+      },
+      {
+       "id": "017.2",
+       "text": "remind me, how much is the 4070 Super?",
+       "score": 0.8802280748196049
+      }
+     ],
      "steps": [],
      "day": 38,
      "ts": "2026-10-08T12:54:00+08:00"
@@ -48076,17 +48688,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "008.4",
+      "006.1",
+      "002.1",
+      "040.1",
+      "040.1",
+      "040.1"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.55,
-     "embed_ms": 0.0,
-     "total_ms": 0.55,
+     "n_notes": 6,
+     "tokens": 79,
+     "time_ms": 0.57,
+     "embed_ms": 27615.45,
+     "total_ms": 27616.02,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "008.4",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 0.7475419259952368
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.6022194212109824
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.4641100042554356
+      },
+      {
+       "id": "040.1",
+       "text": "Merlion Micro price on the 990 Pro, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "040.1",
+       "text": "Merlion Micro price on the 990 Pro, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "040.1",
+       "text": "Merlion Micro price on the 990 Pro, what was it",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 40,
      "ts": "2026-10-10T22:37:00+08:00"
@@ -48102,17 +48752,31 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "006.3",
+      "044.1"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.18,
-     "embed_ms": 0.0,
-     "total_ms": 0.18,
+     "n_notes": 2,
+     "tokens": 10,
+     "time_ms": 0.5,
+     "embed_ms": 27101.06,
+     "total_ms": 27101.56,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "006.3",
+       "text": "GPU price? i forgot",
+       "score": 1.0
+      },
+      {
+       "id": "044.1",
+       "text": "GPU price? i forgot",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 44,
      "ts": "2026-10-14T08:43:00+08:00"
@@ -48125,20 +48789,54 @@
      "evidence": [
       "043.3"
      ],
-     "correct": false,
-     "found": false,
-     "found_any": false,
-     "declined": true,
-     "fetched": [],
-     "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.32,
-     "embed_ms": 0.0,
-     "total_ms": 0.32,
+     "correct": true,
+     "found": true,
+     "found_any": true,
+     "declined": false,
+     "fetched": [
+      "002.1",
+      "012.1",
+      "040.1",
+      "043.3",
+      "043.3"
+     ],
+     "credited": [
+      "043.3"
+     ],
+     "n_notes": 5,
+     "tokens": 66,
+     "time_ms": 0.56,
+     "embed_ms": 27204.67,
+     "total_ms": 27205.23,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.36603706817302145
+      },
+      {
+       "id": "012.1",
+       "text": "Merlion Micro still has the 990 Pro SSD at 318 dollars",
+       "score": 0.36603706817302145
+      },
+      {
+       "id": "040.1",
+       "text": "Merlion Micro price on the 990 Pro, what was it",
+       "score": 0.45101239645274216
+      },
+      {
+       "id": "043.3",
+       "text": "Merlion Micro still has the 990 Pro at S$280",
+       "score": 0.7736915394785338
+      },
+      {
+       "id": "043.3",
+       "text": "Merlion Micro still has the 990 Pro at S$280",
+       "score": 0.7736915394785338
+      }
+     ],
      "steps": [],
      "day": 44,
      "ts": "2026-10-14T21:21:00+08:00"
@@ -48154,17 +48852,43 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "009.2",
+      "006.3",
+      "044.1",
+      "046.1"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.2,
-     "embed_ms": 0.0,
-     "total_ms": 0.2,
+     "n_notes": 4,
+     "tokens": 27,
+     "time_ms": 0.6,
+     "embed_ms": 27890.6,
+     "total_ms": 27891.2,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "009.2",
+       "text": "Arctic MX-6 thermal paste: Mainframe Mart says $21",
+       "score": 0.45141065830721006
+      },
+      {
+       "id": "006.3",
+       "text": "GPU price? i forgot",
+       "score": 0.54858934169279
+      },
+      {
+       "id": "044.1",
+       "text": "GPU price? i forgot",
+       "score": 0.54858934169279
+      },
+      {
+       "id": "046.1",
+       "text": "MX-6 price? i forgot",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 46,
      "ts": "2026-10-16T13:24:00+08:00"
@@ -48177,20 +48901,60 @@
      "evidence": [
       "031.1"
      ],
-     "correct": false,
-     "found": false,
-     "found_any": false,
-     "declined": true,
-     "fetched": [],
-     "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.32,
-     "embed_ms": 0.0,
-     "total_ms": 0.32,
+     "correct": true,
+     "found": true,
+     "found_any": true,
+     "declined": false,
+     "fetched": [
+      "031.1",
+      "021.4",
+      "006.4",
+      "046.2",
+      "046.2",
+      "046.2"
+     ],
+     "credited": [
+      "031.1"
+     ],
+     "n_notes": 6,
+     "tokens": 82,
+     "time_ms": 0.69,
+     "embed_ms": 27906.41,
+     "total_ms": 27907.1,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "031.1",
+       "text": "pulled the trigger on the motherboard, Gadget Barn, $452",
+       "score": 0.6013011152416357
+      },
+      {
+       "id": "021.4",
+       "text": "Gadget Barn still the same on the motherboard",
+       "score": 0.6013011152416357
+      },
+      {
+       "id": "006.4",
+       "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
+       "score": 0.5381040892193308
+      },
+      {
+       "id": "046.2",
+       "text": "Gadget Barn price on the motherboard, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "046.2",
+       "text": "Gadget Barn price on the motherboard, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "046.2",
+       "text": "Gadget Barn price on the motherboard, what was it",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 46,
      "ts": "2026-10-16T22:20:00+08:00"
@@ -48208,21 +48972,33 @@
      "found_any": false,
      "declined": false,
      "fetched": [
-      "048.1"
+      "048.1",
+      "017.2",
+      "023.1"
      ],
      "credited": [],
-     "n_notes": 1,
-     "tokens": 11,
-     "time_ms": 0.32,
-     "embed_ms": 0.0,
-     "total_ms": 0.32,
+     "n_notes": 3,
+     "tokens": 33,
+     "time_ms": 0.67,
+     "embed_ms": 27783.79,
+     "total_ms": 27784.46,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "048.1",
        "text": "remind me where the 4070 Super GPU was listed",
-       "score": 2.4716791979949875
+       "score": 1.0
+      },
+      {
+       "id": "017.2",
+       "text": "remind me, how much is the 4070 Super?",
+       "score": 0.41036300953153515
+      },
+      {
+       "id": "023.1",
+       "text": "Where was i going to get the 4070 Super GPU from?",
+       "score": 0.8160758576765913
       }
      ],
      "steps": [],
@@ -48240,17 +49016,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "014.3",
+      "006.1",
+      "002.1",
+      "050.2",
+      "050.2",
+      "050.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.36,
-     "embed_ms": 0.0,
-     "total_ms": 0.36,
+     "n_notes": 6,
+     "tokens": 80,
+     "time_ms": 0.73,
+     "embed_ms": 30159.51,
+     "total_ms": 30160.24,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "014.3",
+       "text": "What was Merlion Micro asking for the SSD again?",
+       "score": 0.9999999999999998
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.9999999999999998
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.37143108444079503
+      },
+      {
+       "id": "050.2",
+       "text": "what was Merlion Micro asking for the SSD again?",
+       "score": 1.0
+      },
+      {
+       "id": "050.2",
+       "text": "what was Merlion Micro asking for the SSD again?",
+       "score": 1.0
+      },
+      {
+       "id": "050.2",
+       "text": "what was Merlion Micro asking for the SSD again?",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 50,
      "ts": "2026-10-20T20:38:00+08:00"
@@ -48266,17 +49080,31 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "006.3",
+      "054.3"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.19,
-     "embed_ms": 0.0,
-     "total_ms": 0.19,
+     "n_notes": 2,
+     "tokens": 10,
+     "time_ms": 0.67,
+     "embed_ms": 32872.24,
+     "total_ms": 32872.91,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "006.3",
+       "text": "GPU price? i forgot",
+       "score": 1.0
+      },
+      {
+       "id": "054.3",
+       "text": "GPU price? i forgot",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 54,
      "ts": "2026-10-24T21:14:00+08:00"
@@ -48292,17 +49120,49 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "017.2",
+      "003.4",
+      "002.1",
+      "055.2",
+      "055.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.4,
-     "embed_ms": 0.0,
-     "total_ms": 0.4,
+     "n_notes": 5,
+     "tokens": 63,
+     "time_ms": 0.91,
+     "embed_ms": 34475.29,
+     "total_ms": 34476.2,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "017.2",
+       "text": "remind me, how much is the 4070 Super?",
+       "score": 0.47536159288710794
+      },
+      {
+       "id": "003.4",
+       "text": "how much was the GPU, can't remember",
+       "score": 0.4114275305809963
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.3766428925154115
+      },
+      {
+       "id": "055.2",
+       "text": "How much is the 990 Pro SSD at Merlion Micro? forgot",
+       "score": 1.0
+      },
+      {
+       "id": "055.2",
+       "text": "How much is the 990 Pro SSD at Merlion Micro? forgot",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 55,
      "ts": "2026-10-25T20:01:00+08:00"
@@ -48315,20 +49175,72 @@
      "evidence": [
       "058.2"
      ],
-     "correct": false,
-     "found": false,
-     "found_any": false,
-     "declined": true,
-     "fetched": [],
-     "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.43,
-     "embed_ms": 0.0,
-     "total_ms": 0.43,
+     "correct": true,
+     "found": true,
+     "found_any": true,
+     "declined": false,
+     "fetched": [
+      "043.3",
+      "058.2",
+      "012.1",
+      "055.2",
+      "059.1",
+      "059.1",
+      "059.1",
+      "059.1"
+     ],
+     "credited": [
+      "058.2"
+     ],
+     "n_notes": 8,
+     "tokens": 97,
+     "time_ms": 1.13,
+     "embed_ms": 37975.79,
+     "total_ms": 37976.92,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "043.3",
+       "text": "Merlion Micro still has the 990 Pro at S$280",
+       "score": 0.4332820781852061
+      },
+      {
+       "id": "058.2",
+       "text": "looked at Merlion Micro, 990 Pro is 280 sgd",
+       "score": 0.41422674071528065
+      },
+      {
+       "id": "012.1",
+       "text": "Merlion Micro still has the 990 Pro SSD at 318 dollars",
+       "score": 0.4332820781852061
+      },
+      {
+       "id": "055.2",
+       "text": "How much is the 990 Pro SSD at Merlion Micro? forgot",
+       "score": 0.4332820781852061
+      },
+      {
+       "id": "059.1",
+       "text": "Merlion Micro price on the 990 Pro, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "059.1",
+       "text": "Merlion Micro price on the 990 Pro, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "059.1",
+       "text": "Merlion Micro price on the 990 Pro, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "059.1",
+       "text": "Merlion Micro price on the 990 Pro, what was it",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 59,
      "ts": "2026-10-29T12:54:00+08:00"
@@ -48344,17 +49256,49 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "008.2",
+      "003.2",
+      "055.2",
+      "060.2",
+      "060.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.39,
-     "embed_ms": 0.0,
-     "total_ms": 0.39,
+     "n_notes": 5,
+     "tokens": 111,
+     "time_ms": 0.85,
+     "embed_ms": 33638.62,
+     "total_ms": 33639.47,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "008.2",
+       "text": "been looking around. Voltline Trading sells the Noctua NH-D15 CPU cooler at S$133",
+       "score": 0.5359366857280264
+      },
+      {
+       "id": "003.2",
+       "text": "Voltline Trading ran dry on the Noctua NH-D15 CPU cooler. spent ten minutes eyeing a cheap clip-on cooler from the clearance bin, then thought: i could borrow the spare tower cooler from the retired lab workstation.",
+       "score": 0.5126389276130586
+      },
+      {
+       "id": "055.2",
+       "text": "How much is the 990 Pro SSD at Merlion Micro? forgot",
+       "score": 0.49715672068528005
+      },
+      {
+       "id": "060.2",
+       "text": "How much is the NH-D15 at Voltline Trading? forgot",
+       "score": 1.0
+      },
+      {
+       "id": "060.2",
+       "text": "How much is the NH-D15 at Voltline Trading? forgot",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 60,
      "ts": "2026-10-30T08:14:00+08:00"
@@ -48370,17 +49314,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "060.4",
+      "028.3",
+      "006.3"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.23,
-     "embed_ms": 0.0,
-     "total_ms": 0.23,
+     "n_notes": 3,
+     "tokens": 17,
+     "time_ms": 0.76,
+     "embed_ms": 38403.13,
+     "total_ms": 38403.89,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "060.4",
+       "text": "4070 Super price? i forgot",
+       "score": 1.0
+      },
+      {
+       "id": "028.3",
+       "text": "4070 Super price? i forgot",
+       "score": 1.0
+      },
+      {
+       "id": "006.3",
+       "text": "GPU price? i forgot",
+       "score": 0.6604501607717042
+      }
+     ],
      "steps": [],
      "day": 60,
      "ts": "2026-10-30T13:27:00+08:00"
@@ -48396,17 +49360,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "014.3",
+      "006.1",
+      "002.1",
+      "064.2",
+      "064.2",
+      "064.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.45,
-     "embed_ms": 0.0,
-     "total_ms": 0.45,
+     "n_notes": 6,
+     "tokens": 80,
+     "time_ms": 1.63,
+     "embed_ms": 38741.3,
+     "total_ms": 38742.93,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "014.3",
+       "text": "What was Merlion Micro asking for the SSD again?",
+       "score": 0.9999999999999999
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.9999999999999999
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.35682989515601216
+      },
+      {
+       "id": "064.2",
+       "text": "what was Merlion Micro asking for the SSD again?",
+       "score": 1.0
+      },
+      {
+       "id": "064.2",
+       "text": "what was Merlion Micro asking for the SSD again?",
+       "score": 1.0
+      },
+      {
+       "id": "064.2",
+       "text": "what was Merlion Micro asking for the SSD again?",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 64,
      "ts": "2026-11-03T20:19:00+08:00"
@@ -48431,16 +49433,16 @@
      "credited": [],
      "n_notes": 1,
      "tokens": 7,
-     "time_ms": 0.32,
-     "embed_ms": 0.0,
-     "total_ms": 0.32,
+     "time_ms": 1.29,
+     "embed_ms": 40475.01,
+     "total_ms": 40476.3,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "064.3",
        "text": "Did i ever sort out the PSU?",
-       "score": 3.3375613747954174
+       "score": 1.0
       }
      ],
      "steps": [],
@@ -48458,17 +49460,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "065.1",
+      "031.2",
+      "010.3"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.4,
-     "embed_ms": 0.0,
-     "total_ms": 0.4,
+     "n_notes": 3,
+     "tokens": 28,
+     "time_ms": 0.85,
+     "embed_ms": 36470.33,
+     "total_ms": 36471.18,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "065.1",
+       "text": "quick one, what's the GPU cost now?",
+       "score": 1.0
+      },
+      {
+       "id": "031.2",
+       "text": "quick one, what's the GPU cost now?",
+       "score": 1.0
+      },
+      {
+       "id": "010.3",
+       "text": "quick one, what's the NF-A14 fan cost now?",
+       "score": 0.9375777955301243
+      }
+     ],
      "steps": [],
      "day": 65,
      "ts": "2026-11-04T13:10:00+08:00"
@@ -48481,20 +49503,42 @@
      "evidence": [
       "033.1"
      ],
-     "correct": false,
-     "found": false,
-     "found_any": false,
-     "declined": true,
-     "fetched": [],
-     "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.39,
-     "embed_ms": 0.0,
-     "total_ms": 0.39,
+     "correct": true,
+     "found": true,
+     "found_any": true,
+     "declined": false,
+     "fetched": [
+      "066.2",
+      "017.2",
+      "033.1"
+     ],
+     "credited": [
+      "033.1"
+     ],
+     "n_notes": 3,
+     "tokens": 32,
+     "time_ms": 1.02,
+     "embed_ms": 40982.17,
+     "total_ms": 40983.19,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "066.2",
+       "text": "remind me, how much is the Corsair cables cable kit?",
+       "score": 1.0
+      },
+      {
+       "id": "017.2",
+       "text": "remind me, how much is the 4070 Super?",
+       "score": 0.42797104833060934
+      },
+      {
+       "id": "033.1",
+       "text": "Corsair cables: S$106, same as before",
+       "score": 0.87120827366586
+      }
+     ],
      "steps": [],
      "day": 66,
      "ts": "2026-11-05T21:22:00+08:00"
@@ -48510,17 +49554,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "014.3",
+      "064.2",
+      "025.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.5,
-     "embed_ms": 0.0,
-     "total_ms": 0.5,
+     "n_notes": 3,
+     "tokens": 36,
+     "time_ms": 0.88,
+     "embed_ms": 43468.8,
+     "total_ms": 43469.68,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "014.3",
+       "text": "What was Merlion Micro asking for the SSD again?",
+       "score": 0.5322751287614125
+      },
+      {
+       "id": "064.2",
+       "text": "what was Merlion Micro asking for the SSD again?",
+       "score": 0.5322751287614125
+      },
+      {
+       "id": "025.2",
+       "text": "what was Merlion Micro asking for the SSD again?",
+       "score": 0.5322751287614125
+      }
+     ],
      "steps": [],
      "day": 67,
      "ts": "2026-11-06T19:19:00+08:00"
@@ -48536,17 +49600,49 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "017.2",
+      "003.4",
+      "002.1",
+      "070.2",
+      "070.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.49,
-     "embed_ms": 0.0,
-     "total_ms": 0.49,
+     "n_notes": 5,
+     "tokens": 61,
+     "time_ms": 0.93,
+     "embed_ms": 47810.15,
+     "total_ms": 47811.08,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "017.2",
+       "text": "remind me, how much is the 4070 Super?",
+       "score": 0.4638004645585507
+      },
+      {
+       "id": "003.4",
+       "text": "how much was the GPU, can't remember",
+       "score": 0.3956676723485318
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.3846419243253851
+      },
+      {
+       "id": "070.2",
+       "text": "How much is the 990 Pro at Merlion Micro? forgot",
+       "score": 1.0
+      },
+      {
+       "id": "070.2",
+       "text": "How much is the 990 Pro at Merlion Micro? forgot",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 70,
      "ts": "2026-11-09T08:14:00+08:00"
@@ -48562,17 +49658,31 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "006.3",
+      "070.3"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.24,
-     "embed_ms": 0.0,
-     "total_ms": 0.24,
+     "n_notes": 2,
+     "tokens": 10,
+     "time_ms": 1.01,
+     "embed_ms": 43682.08,
+     "total_ms": 43683.09,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "006.3",
+       "text": "GPU price? i forgot",
+       "score": 1.0
+      },
+      {
+       "id": "070.3",
+       "text": "GPU price? i forgot",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 70,
      "ts": "2026-11-09T19:31:00+08:00"
@@ -48588,17 +49698,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "072.2",
+      "003.4",
+      "012.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.44,
-     "embed_ms": 0.0,
-     "total_ms": 0.44,
+     "n_notes": 3,
+     "tokens": 29,
+     "time_ms": 1.04,
+     "embed_ms": 56446.5,
+     "total_ms": 56447.54,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "072.2",
+       "text": "how much was the Back-UPS Pro, can't remember",
+       "score": 1.0
+      },
+      {
+       "id": "003.4",
+       "text": "how much was the GPU, can't remember",
+       "score": 0.7660349410071673
+      },
+      {
+       "id": "012.2",
+       "text": "the Back-UPS dropped to 314 dollars",
+       "score": 0.8633072093504183
+      }
+     ],
      "steps": [],
      "day": 72,
      "ts": "2026-11-11T13:29:00+08:00"
@@ -48621,16 +49751,16 @@
      "credited": [],
      "n_notes": 1,
      "tokens": 9,
-     "time_ms": 0.4,
-     "embed_ms": 0.0,
-     "total_ms": 0.4,
+     "time_ms": 0.99,
+     "embed_ms": 48876.04,
+     "total_ms": 48877.03,
      "examined": null,
      "n_steps": 0,
      "notes": [
       {
        "id": "075.2",
        "text": "which shop was selling the GPU again?",
-       "score": 3.129737656627881
+       "score": 1.0
       }
      ],
      "steps": [],
@@ -48648,17 +49778,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "008.4",
+      "006.1",
+      "002.1",
+      "075.3",
+      "075.3",
+      "075.3"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.58,
-     "embed_ms": 0.0,
-     "total_ms": 0.58,
+     "n_notes": 6,
+     "tokens": 82,
+     "time_ms": 1.01,
+     "embed_ms": 45119.92,
+     "total_ms": 45120.93,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "008.4",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 0.7867527722746804
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.6427653279131398
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.49716657661598107
+      },
+      {
+       "id": "075.3",
+       "text": "Merlion Micro price on the 990 Pro SSD, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "075.3",
+       "text": "Merlion Micro price on the 990 Pro SSD, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "075.3",
+       "text": "Merlion Micro price on the 990 Pro SSD, what was it",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 75,
      "ts": "2026-11-14T21:44:00+08:00"
@@ -48674,17 +49842,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "077.2",
+      "003.4",
+      "072.1"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.45,
-     "embed_ms": 0.0,
-     "total_ms": 0.45,
+     "n_notes": 3,
+     "tokens": 27,
+     "time_ms": 1.46,
+     "embed_ms": 48473.91,
+     "total_ms": 48475.37,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "077.2",
+       "text": "How much was the thermal paste, can't remember",
+       "score": 1.0
+      },
+      {
+       "id": "003.4",
+       "text": "how much was the GPU, can't remember",
+       "score": 0.673858403432322
+      },
+      {
+       "id": "072.1",
+       "text": "thermal paste unchanged",
+       "score": 0.7825292890923955
+      }
+     ],
      "steps": [],
      "day": 77,
      "ts": "2026-11-16T12:27:00+08:00"
@@ -48700,17 +49888,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "077.4",
+      "017.2",
+      "038.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.49,
-     "embed_ms": 0.0,
-     "total_ms": 0.49,
+     "n_notes": 3,
+     "tokens": 32,
+     "time_ms": 1.36,
+     "embed_ms": 50038.98,
+     "total_ms": 50040.34,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "077.4",
+       "text": "remind me, how much is the 4070 Super GPU?",
+       "score": 1.0
+      },
+      {
+       "id": "017.2",
+       "text": "remind me, how much is the 4070 Super?",
+       "score": 0.9473027319373181
+      },
+      {
+       "id": "038.2",
+       "text": "how much was the 4070 Super GPU, can't remember",
+       "score": 0.915660137379764
+      }
+     ],
      "steps": [],
      "day": 77,
      "ts": "2026-11-16T18:24:00+08:00"
@@ -48726,17 +49934,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "081.2",
+      "062.4",
+      "006.3"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.27,
-     "embed_ms": 0.0,
-     "total_ms": 0.27,
+     "n_notes": 3,
+     "tokens": 20,
+     "time_ms": 1.01,
+     "embed_ms": 47104.46,
+     "total_ms": 47105.47,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "081.2",
+       "text": "RAM price? i forgot",
+       "score": 1.0
+      },
+      {
+       "id": "062.4",
+       "text": "the RAM reads S$314 when i looked just now",
+       "score": 0.6033300685602351
+      },
+      {
+       "id": "006.3",
+       "text": "GPU price? i forgot",
+       "score": 0.5690499510284036
+      }
+     ],
      "steps": [],
      "day": 81,
      "ts": "2026-11-20T13:27:00+08:00"
@@ -48752,17 +49980,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "008.4",
+      "006.1",
+      "002.1",
+      "081.3",
+      "081.3",
+      "081.3"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.58,
-     "embed_ms": 0.0,
-     "total_ms": 0.58,
+     "n_notes": 6,
+     "tokens": 76,
+     "time_ms": 1.08,
+     "embed_ms": 53601.04,
+     "total_ms": 53602.12,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "008.4",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 0.9999999999999997
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.5539060425369413
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.3615255362380588
+      },
+      {
+       "id": "081.3",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "081.3",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "081.3",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 81,
      "ts": "2026-11-20T22:05:00+08:00"
@@ -48778,17 +50044,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "070.2",
+      "055.2",
+      "002.1",
+      "082.1",
+      "082.1",
+      "082.1"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.59,
-     "embed_ms": 0.0,
-     "total_ms": 0.59,
+     "n_notes": 6,
+     "tokens": 79,
+     "time_ms": 1.19,
+     "embed_ms": 57728.91,
+     "total_ms": 57730.1,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "070.2",
+       "text": "How much is the 990 Pro at Merlion Micro? forgot",
+       "score": 1.0
+      },
+      {
+       "id": "055.2",
+       "text": "How much is the 990 Pro SSD at Merlion Micro? forgot",
+       "score": 1.0
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.4297037770600026
+      },
+      {
+       "id": "082.1",
+       "text": "how much is the 990 Pro at Merlion Micro? forgot",
+       "score": 1.0
+      },
+      {
+       "id": "082.1",
+       "text": "how much is the 990 Pro at Merlion Micro? forgot",
+       "score": 1.0
+      },
+      {
+       "id": "082.1",
+       "text": "how much is the 990 Pro at Merlion Micro? forgot",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 82,
      "ts": "2026-11-21T20:27:00+08:00"
@@ -48804,17 +50108,31 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "048.1",
+      "082.3"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.43,
-     "embed_ms": 0.0,
-     "total_ms": 0.43,
+     "n_notes": 2,
+     "tokens": 19,
+     "time_ms": 1.6,
+     "embed_ms": 49886.64,
+     "total_ms": 49888.24,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "048.1",
+       "text": "remind me where the 4070 Super GPU was listed",
+       "score": 1.0
+      },
+      {
+       "id": "082.3",
+       "text": "Remind me where the GPU was listed",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 82,
      "ts": "2026-11-21T23:26:00+08:00"
@@ -48830,17 +50148,43 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "070.2",
+      "082.1",
+      "055.2",
+      "086.1"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.56,
-     "embed_ms": 0.0,
-     "total_ms": 0.56,
+     "n_notes": 4,
+     "tokens": 48,
+     "time_ms": 1.39,
+     "embed_ms": 49514.0,
+     "total_ms": 49515.39,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "070.2",
+       "text": "How much is the 990 Pro at Merlion Micro? forgot",
+       "score": 0.9043109211981628
+      },
+      {
+       "id": "082.1",
+       "text": "how much is the 990 Pro at Merlion Micro? forgot",
+       "score": 0.9043109211981628
+      },
+      {
+       "id": "055.2",
+       "text": "How much is the 990 Pro SSD at Merlion Micro? forgot",
+       "score": 1.0
+      },
+      {
+       "id": "086.1",
+       "text": "how much is the SSD at Merlion Micro? forgot",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 86,
      "ts": "2026-11-25T12:48:00+08:00"
@@ -48856,17 +50200,31 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "020.3",
+      "086.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.53,
-     "embed_ms": 0.0,
-     "total_ms": 0.53,
+     "n_notes": 2,
+     "tokens": 20,
+     "time_ms": 1.24,
+     "embed_ms": 52810.7,
+     "total_ms": 52811.94,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "020.3",
+       "text": "Where was i going to get the GPU from?",
+       "score": 1.0
+      },
+      {
+       "id": "086.2",
+       "text": "Where was i going to get the GPU from?",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 86,
      "ts": "2026-11-25T20:12:00+08:00"
@@ -48882,17 +50240,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "008.4",
+      "006.1",
+      "002.1",
+      "089.3",
+      "089.3",
+      "089.3"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.72,
-     "embed_ms": 0.0,
-     "total_ms": 0.72,
+     "n_notes": 6,
+     "tokens": 82,
+     "time_ms": 1.38,
+     "embed_ms": 53280.8,
+     "total_ms": 53282.18,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "008.4",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 0.7702161399173283
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.6530263712751657
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.4970359565447578
+      },
+      {
+       "id": "089.3",
+       "text": "Merlion Micro price on the 990 Pro SSD, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "089.3",
+       "text": "Merlion Micro price on the 990 Pro SSD, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "089.3",
+       "text": "Merlion Micro price on the 990 Pro SSD, what was it",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 89,
      "ts": "2026-11-28T22:48:00+08:00"
@@ -48908,17 +50304,37 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "091.1",
+      "010.2",
+      "048.1"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.6,
-     "embed_ms": 0.0,
-     "total_ms": 0.6,
+     "n_notes": 3,
+     "tokens": 28,
+     "time_ms": 1.5,
+     "embed_ms": 53782.05,
+     "total_ms": 53783.55,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "091.1",
+       "text": "Hey what's the 4070 Super GPU at again",
+       "score": 1.0
+      },
+      {
+       "id": "010.2",
+       "text": "hey what's the GPU at again",
+       "score": 0.8592391788308311
+      },
+      {
+       "id": "048.1",
+       "text": "remind me where the 4070 Super GPU was listed",
+       "score": 0.8408927806325758
+      }
+     ],
      "steps": [],
      "day": 91,
      "ts": "2026-11-30T18:59:00+08:00"
@@ -48934,17 +50350,49 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "010.1",
+      "006.4",
+      "006.1",
+      "092.2",
+      "092.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.88,
-     "embed_ms": 0.0,
-     "total_ms": 0.88,
+     "n_notes": 5,
+     "tokens": 73,
+     "time_ms": 1.21,
+     "embed_ms": 54841.53,
+     "total_ms": 54842.74,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "010.1",
+       "text": "What was Gadget Barn asking for the ProArt board again?",
+       "score": 0.9999999999999998
+      },
+      {
+       "id": "006.4",
+       "text": "Found the ASUS ProArt Z790-Creator WiFi motherboard at Gadget Barn, they want SGD 589",
+       "score": 0.5787367819376963
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.4341240354386966
+      },
+      {
+       "id": "092.2",
+       "text": "what was Gadget Barn asking for the ProArt again?",
+       "score": 1.0
+      },
+      {
+       "id": "092.2",
+       "text": "what was Gadget Barn asking for the ProArt again?",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 92,
      "ts": "2026-12-01T18:15:00+08:00"
@@ -48960,17 +50408,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "081.2",
+      "062.4",
+      "006.3",
+      "096.1",
+      "096.1",
+      "096.1"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.31,
-     "embed_ms": 0.0,
-     "total_ms": 0.31,
+     "n_notes": 6,
+     "tokens": 35,
+     "time_ms": 1.12,
+     "embed_ms": 53033.57,
+     "total_ms": 53034.69,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "081.2",
+       "text": "RAM price? i forgot",
+       "score": 1.0
+      },
+      {
+       "id": "062.4",
+       "text": "the RAM reads S$314 when i looked just now",
+       "score": 0.6210191082802548
+      },
+      {
+       "id": "006.3",
+       "text": "GPU price? i forgot",
+       "score": 0.5461783439490445
+      },
+      {
+       "id": "096.1",
+       "text": "RAM price? i forgot",
+       "score": 1.0
+      },
+      {
+       "id": "096.1",
+       "text": "RAM price? i forgot",
+       "score": 1.0
+      },
+      {
+       "id": "096.1",
+       "text": "RAM price? i forgot",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 96,
      "ts": "2026-12-05T08:02:00+08:00"
@@ -48986,17 +50472,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "048.1",
+      "017.2",
+      "003.4",
+      "096.2",
+      "096.2",
+      "096.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.49,
-     "embed_ms": 0.0,
-     "total_ms": 0.49,
+     "n_notes": 6,
+     "tokens": 54,
+     "time_ms": 1.23,
+     "embed_ms": 57175.78,
+     "total_ms": 57177.01,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "048.1",
+       "text": "remind me where the 4070 Super GPU was listed",
+       "score": 0.6644686997970396
+      },
+      {
+       "id": "017.2",
+       "text": "remind me, how much is the 4070 Super?",
+       "score": 0.9327057205756937
+      },
+      {
+       "id": "003.4",
+       "text": "how much was the GPU, can't remember",
+       "score": 0.351809124625647
+      },
+      {
+       "id": "096.2",
+       "text": "remind me, how much is the GPU?",
+       "score": 1.0
+      },
+      {
+       "id": "096.2",
+       "text": "remind me, how much is the GPU?",
+       "score": 1.0
+      },
+      {
+       "id": "096.2",
+       "text": "remind me, how much is the GPU?",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 96,
      "ts": "2026-12-05T08:40:00+08:00"
@@ -49012,17 +50536,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "014.3",
+      "006.1",
+      "002.1",
+      "096.5",
+      "096.5",
+      "096.5"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.65,
-     "embed_ms": 0.0,
-     "total_ms": 0.65,
+     "n_notes": 6,
+     "tokens": 83,
+     "time_ms": 1.38,
+     "embed_ms": 57912.96,
+     "total_ms": 57914.34,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "014.3",
+       "text": "What was Merlion Micro asking for the SSD again?",
+       "score": 0.7625986600551776
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 1.0
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.4256526761490159
+      },
+      {
+       "id": "096.5",
+       "text": "what was Merlion Micro asking for the 990 Pro again?",
+       "score": 1.0
+      },
+      {
+       "id": "096.5",
+       "text": "what was Merlion Micro asking for the 990 Pro again?",
+       "score": 1.0
+      },
+      {
+       "id": "096.5",
+       "text": "what was Merlion Micro asking for the 990 Pro again?",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 96,
      "ts": "2026-12-05T19:02:00+08:00"
@@ -49038,17 +50600,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "010.3",
+      "010.2",
+      "003.1",
+      "097.5",
+      "097.5",
+      "097.5"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.69,
-     "embed_ms": 0.0,
-     "total_ms": 0.69,
+     "n_notes": 6,
+     "tokens": 54,
+     "time_ms": 1.22,
+     "embed_ms": 116604.5,
+     "total_ms": 116605.72,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "010.3",
+       "text": "quick one, what's the NF-A14 fan cost now?",
+       "score": 0.5225541629942582
+      },
+      {
+       "id": "010.2",
+       "text": "hey what's the GPU at again",
+       "score": 0.5802362586053801
+      },
+      {
+       "id": "003.1",
+       "text": "New one to track: Noctua NF-A14 PWM fan, Orbit Electronics, 34 sgd",
+       "score": 0.41976374139461997
+      },
+      {
+       "id": "097.5",
+       "text": "Hey what's the fan at again",
+       "score": 1.0
+      },
+      {
+       "id": "097.5",
+       "text": "Hey what's the fan at again",
+       "score": 1.0
+      },
+      {
+       "id": "097.5",
+       "text": "Hey what's the fan at again",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 97,
      "ts": "2026-12-06T22:48:00+08:00"
@@ -49064,17 +50664,55 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "008.4",
+      "006.1",
+      "002.1",
+      "099.2",
+      "096.5",
+      "099.2"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.67,
-     "embed_ms": 0.0,
-     "total_ms": 0.67,
+     "n_notes": 6,
+     "tokens": 78,
+     "time_ms": 1.34,
+     "embed_ms": 64484.34,
+     "total_ms": 64485.68,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "008.4",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "006.1",
+       "text": "what was Merlion Micro asking for the 990 Pro SSD again?",
+       "score": 0.5416972539644386
+      },
+      {
+       "id": "002.1",
+       "text": "Found the Samsung 990 Pro 2TB NVMe SSD at Merlion Micro, they want S$318",
+       "score": 0.34791345906066135
+      },
+      {
+       "id": "099.2",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 1.0
+      },
+      {
+       "id": "096.5",
+       "text": "what was Merlion Micro asking for the 990 Pro again?",
+       "score": 0.8076730129483058
+      },
+      {
+       "id": "099.2",
+       "text": "Merlion Micro price on the SSD, what was it",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 99,
      "ts": "2026-12-08T12:44:00+08:00"
@@ -49090,30 +50728,68 @@
      "correct": false,
      "found": false,
      "found_any": false,
-     "declined": true,
-     "fetched": [],
+     "declined": false,
+     "fetched": [
+      "034.1",
+      "031.2",
+      "010.3",
+      "100.4",
+      "100.4",
+      "100.4"
+     ],
      "credited": [],
-     "n_notes": 0,
-     "tokens": 0,
-     "time_ms": 0.66,
-     "embed_ms": 0.0,
-     "total_ms": 0.66,
+     "n_notes": 6,
+     "tokens": 65,
+     "time_ms": 1.79,
+     "embed_ms": 60109.67,
+     "total_ms": 60111.46,
      "examined": null,
      "n_steps": 0,
-     "notes": [],
+     "notes": [
+      {
+       "id": "034.1",
+       "text": "quick one, what's the 4070 Super cost now?",
+       "score": 0.9575166678424112
+      },
+      {
+       "id": "031.2",
+       "text": "quick one, what's the GPU cost now?",
+       "score": 0.8725500035272334
+      },
+      {
+       "id": "010.3",
+       "text": "quick one, what's the NF-A14 fan cost now?",
+       "score": 0.8300666713696446
+      },
+      {
+       "id": "100.4",
+       "text": "quick one, what's the 4070 Super GPU cost now?",
+       "score": 1.0
+      },
+      {
+       "id": "100.4",
+       "text": "quick one, what's the 4070 Super GPU cost now?",
+       "score": 1.0
+      },
+      {
+       "id": "100.4",
+       "text": "quick one, what's the 4070 Super GPU cost now?",
+       "score": 1.0
+      }
+     ],
      "steps": [],
      "day": 100,
      "ts": "2026-12-09T20:13:00+08:00"
     }
    ],
    "timing_ms": {
-    "tell": 24.6,
-    "ask": 20.9,
-    "night": 3.9,
-    "tell_embed": 0.0
+    "tell": 115.9,
+    "ask": 48.2,
+    "night": 9.9,
+    "tell_embed": 5754589.5
    },
    "log_asks_correct": {
-    "correct": 1,
+    "correct": 10,
     "asks": 60
    }
   }

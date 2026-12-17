@@ -1,5 +1,6 @@
 import string
 import math
+from embed import embed_document, embed_query
 
 def data(filename):
     with open(filename) as f:
@@ -134,10 +135,12 @@ class NodeMemory:
         self.pop_sd = math.sqrt(numerator/len(self.node_list))
 
     # This shit is O(n^2) ...Man
-    def calculateMatch(self,questionNode, node_dict):
+    def calculateMatch(self,questionNode, node_dict, question_weight):
+
         for node in node_dict:
             for word in node.words & questionNode.words:
                 node_dict[node] += self.weight(word)
+            node_dict[node] /= question_weight
     
     # Use add node to add to node_list
     def dataToNodes(self, data_list):
@@ -155,6 +158,12 @@ class NodeMemory:
     # Check node and correlation with exisiting nodes
     def correlationLink(self, new_node):
         actual_correlation = -1
+
+        # Get the rarity of these words themselves
+        new_node_weight = 0
+        for word in new_node.words:
+            new_node_weight += self.weight(word)
+
         # If it is the first, don't bother, leave its link empty.
         if (not len(self.node_list) == 0):
             # Now there are links, we loop first to see the highest correlation and store the node at the same time.
@@ -171,43 +180,20 @@ class NodeMemory:
                     match_score += self.weight(word)
 
                 #Save its actual correlation with the rest
-                actual_correlation = match_score
+                actual_correlation = match_score / new_node_weight
 
                 # Save it into the new_node
                 new_node.curr_correlation = actual_correlation
 
-                # Now we will be checking if the calculated correlation is similar or more.
-                # We always take more, if the same we will add to the list
-                if (match_score > best_correlation):
-                    list_of_similar_correlation.clear()
+                # We try embedding here
+                embed_score = float(embed_document(node.original) @ embed_document(new_node.original))
+                if (embed_score + actual_correlation * (1 - embed_score) >= 0.71):
                     list_of_similar_correlation.append(node)
-                    best_correlation = match_score
-                    
-
-                elif (math.isclose(match_score,best_correlation)):
-                    list_of_similar_correlation.append(node)
-
-            # Now we have a list of nodes that are correlated with existing nodes.
-            if (len(list_of_similar_correlation) != 0):
-                for node in list_of_similar_correlation:
+                    best_correlation = actual_correlation
                     self.best_totals += best_correlation
                     self.num_best_nodes += 1
                     self.best_nodes.add(node)
-                    self.link_list.append(Link(node,new_node))
-
-            # If no correlated, it will find a node with the least links
-            else:
-                # If memory only has one node right now then we just link the 2 at 0.5
-                if (len(self.node_list) == 1):
-                    current_node = self.node_list[0]
-                    self.link_list.append(Link(current_node,new_node))
-
-                #just find the first node with 1 link
-                else:
-                    for node in self.node_list:
-                        if (len(node.link_list) == 1):
-                            self.link_list.append(Link(node,new_node,0.1))
-                            break
+                    self.link_list.append(Link(node,new_node, embed_score))
 
             return actual_correlation
 
@@ -218,7 +204,12 @@ class NodeMemory:
 
         question_node = self.addNode(line, type, date_in) # New Node
 
+        question_weight = 0
+        for word in question_node.words:
+            question_weight += self.weight(word)
+
         nodes_with_score = []
+        nodes_without_score = []
         chosen_mean = 0
 
         #TODO: Somewhere here prepare for strengthening Links
@@ -256,9 +247,7 @@ class NodeMemory:
                         min_to_check -= 1
 
             #Calculate match using chosen nodes
-            self.calculateMatch(question_node, nodes_to_check)    
-
-            # TODO: Now we check the mean and sample sd of the gathered links
+            self.calculateMatch(question_node, nodes_to_check, question_weight)    
 
             for node, match_value in nodes_to_check.items():
                 if (match_value > self.c_mean):
@@ -272,12 +261,6 @@ class NodeMemory:
         
 
         # TODO: Careful Lane
-        # This check is not supposed to stay, in the future if the highest is low, I will then look here. 
-        # Real question is, what is low
-        # An idea, this will be slightly different from usual O(n) will need to check how slow this is
-        # Man it happened again... I need the mean and sd, cold start issue... how should I do this. What if...
-        # we started from a software constant from testing? Abit like cheating... I'll try it...
-        # Lets go with mean 5, sd 1
         if (chosen_mean < self.c_mean): 
             for node in self.node_list:
                 match_value = 0
@@ -285,17 +268,65 @@ class NodeMemory:
                     for word in node.words & question_node.words:
                         match_value += self.weight(word)
 
+                    match_value /= question_weight
+
                     if (match_value > self.c_mean and match_value > chosen_mean):
                         # I want to check if the deviation within the chosen list is too big, if so then remove the
                         # the ones that dont match the sd of the highest
                         removeInaccurateNode(nodes_with_score, (node, match_value), self.pop_sd)
                         chosen_mean = calculateMeanFromList(nodes_with_score)
 
+        # This is stupid, I just need the nodes thanks
+        for node_pair in nodes_with_score:
+            nodes_without_score.append(node_pair[0])
+
         # Append the question as a context to be kept in consolidation
         if (type != "probe"): self.today_node_context.append(question_node)
 
-        return ((question_node ,nodes_with_score))
+        # Now we hop?
+        hopped_node = []
+        hopped_score = []
+        for node_score in nodes_with_score:
 
+            if (len(node_score[0].link_list) == 0 ):
+                continue
+
+            # Look through the link_list and find the best link and we walk 1 at most for now
+            thickest_link = node_score[0].link_list[0]
+
+            # This loop finds the thickest line we will check for this node
+            for link in node_score[0].link_list:
+                if (link.weight > thickest_link.weight):
+                    thickest_link = link 
+
+            # From this link we find the node it contains
+            node = thickest_link.get_connected_node(node_score[0])
+
+            # Check node word weight ratio
+            link_node_weight = 0
+            for word in node.words & question_node.words:
+                link_node_weight += self.weight(word)
+
+            link_node_weight /= question_weight
+
+            # Now we check if it is worth to take it
+            correlation_qna = float(embed_query(question_node.original) @ embed_document(node.original))
+            fuzzy_relation = correlation_qna + (1 - correlation_qna) * link_node_weight
+
+            if (fuzzy_relation >= 0.75):
+                # Add the node to hopped and link to used.
+                hopped_node.append(node)
+                hopped_score.append(fuzzy_relation)
+                if (type != "probe"): self.link_list_used.append(thickest_link)
+
+            # Only use the ones hopped?
+
+        for i in range(0,len(hopped_node)):
+            if hopped_node[i] not in nodes_without_score:
+                nodes_with_score.append((hopped_node[i],hopped_score[i]))
+
+        return ((question_node ,nodes_with_score))
+    
     # Nightly Consolidation for handling the Link strengthening and reduction.
     # What this needs to do is sort the links, calculate the Mean and SD.
     # I make a change here, I wont limit to 3 links. I will require at least 3 links to be checked so this will prove to get faster over time.
@@ -310,9 +341,11 @@ class NodeMemory:
         for link in self.link_list_used:
             link.strengthen()
 
+        self.link_list_used.clear()
+
         for link in self.link_list:
             link.decay()
-
+  
         # Sort the links by their weight
         self.link_list = sorted(self.link_list, key=lambda link: link.weight, reverse=True)
     

@@ -17,11 +17,24 @@ Settings come from the environment or a .env file: MODEL_URL, MODEL_NAME, MODEL_
 (see .env.example). Python 3.10+ and numpy; python-dotenv is used when installed.
 """
 
-# The system prompt: written by the author (placeholder until then).
-# It must make the model answer only from the notes it is given, and say "I don't know" when they do not hold the answer.
-SYSTEM_PROMPT = """PLACEHOLDER, to be replaced.
-You answer questions about Tom's PC build using only the notes given to you.
-If the notes do not contain the answer, say that you don't know."""
+# The system prompt. Each line has one job:
+#   1. who the model is answering and about what
+#   2. write from the fetched notes only, and keep their facts exactly as they are
+#   3. never invent a value; the model's own knowledge from training is not allowed in
+#   4. notes carry dates: the question decides whether the newest or an older fact is wanted (newest if it does not say)
+#   5. a note marked "question from Tom" is context, not a fact: answer from the other notes
+#   6. the "Admit" rule: no answer in the notes, or unrelated notes = say so
+SYSTEM_PROMPT = """You answer Tom's questions about his PC build.
+
+Generate your reply using only the notes you are given. Do not change any of the information in them.
+
+Never make up a value. You can only use the information in the notes given to you.
+
+Each note has a date. From the question, work out whether Tom needs the most recent information or older information, and answer from that. If the question does not say, use the most recent.
+
+Some notes are marked as a question from Tom. Take into account that he asked, but do not use them as an answer. Use the notes that are not marked as a question from Tom.
+
+If you do not know the answer, or the notes are unrelated to the question, say that you do not know."""
 
 import argparse
 import json
@@ -108,9 +121,10 @@ def replay(lane_name, upto_day, folder=DEFAULT_DATA):
     log, timeline = read_build(folder)
     upto_day = max(1, min(int(upto_day), timeline["days"]))
     lane = LANES[lane_name]()
-    by_day = {}
+    by_day, kinds = {}, {}
     for entry in log:
         by_day.setdefault(entry["day"], []).append(entry)
+        kinds[f"{entry['day']:03d}.{entry['n']}"] = entry["kind"]      # ask | tell | chatter, to label a fetched note
     for day in range(1, upto_day + 1):
         for entry in by_day.get(day, []):
             note_id = f"{entry['day']:03d}.{entry['n']}"
@@ -120,7 +134,7 @@ def replay(lane_name, upto_day, folder=DEFAULT_DATA):
                 lane.tell(note_id, entry["ts"], entry["kind"], entry["text"])
         lane.night(day_date(timeline, day))
     return {"lane": lane, "name": lane_name, "day": upto_day, "today": day_date(timeline, upto_day),
-            "timeline": timeline}
+            "timeline": timeline, "kinds": kinds}
 
 
 def note_date(memory, note_id):
@@ -131,13 +145,21 @@ def note_date(memory, note_id):
         return ""
 
 
+def note_label(memory, note_id):
+    """Say what a fetched note is, for the model: a question of Tom's, an earlier reply, or something he said."""
+    note_id = str(note_id)
+    if note_id.endswith("r"):
+        return "earlier reply"
+    return "question from Tom" if memory.get("kinds", {}).get(note_id) == "ask" else "Tom said"
+
+
 def fetch(memory, question):
     """Ask the lane for the notes that match the question; nothing in the memory changes."""
     outcome = memory["lane"].probe(question)
     notes = []
     for n in outcome.get("notes") or []:
         notes.append({"id": n.get("id"), "date": note_date(memory, n.get("id")), "text": n.get("text", ""),
-                      "score": n.get("score")})
+                      "score": n.get("score"), "label": note_label(memory, n.get("id"))})
     return notes
 
 
@@ -152,7 +174,7 @@ def model_message(question, notes, today):
     lines = [f"Today is {today}.", "", "Notes from memory (best match first):"]
     for number, note in enumerate(notes, 1):
         when = f"{note['date']}: " if note["date"] else ""
-        lines.append(f"[{number}] {when}{note['text']}")
+        lines.append(f"[{number}] ({note.get('label', 'Tom said')}) {when}{note['text']}")
     lines += ["", f"Question: {question}"]
     return "\n".join(lines)
 
