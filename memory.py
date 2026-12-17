@@ -291,35 +291,31 @@ class NodeMemory:
             if (len(node_score[0].link_list) == 0 ):
                 continue
 
-            # Look through the link_list and find the best link and we walk 1 at most for now
-            thickest_link = node_score[0].link_list[0]
-
             # This loop finds the thickest line we will check for this node
             for link in node_score[0].link_list:
-                if (link.weight > thickest_link.weight):
-                    thickest_link = link 
+                # First we check against c_mean to see if it is worth
+                if (link.weight >= self.c_mean):
+                    # From this link we find the node it contains
+                    linked_node = link.get_connected_node(node_score[0])
 
-            # From this link we find the node it contains
-            node = thickest_link.get_connected_node(node_score[0])
+                    # Check node word weight ratio
+                    link_node_weight = 0
+                    for word in linked_node.words & question_node.words:
+                        link_node_weight += self.weight(word)
 
-            # Check node word weight ratio
-            link_node_weight = 0
-            for word in node.words & question_node.words:
-                link_node_weight += self.weight(word)
+                    link_node_weight /= question_weight
 
-            link_node_weight /= question_weight
+                    # Now we check if it is worth to take it
+                    correlation_qna = float(embed_query(question_node.original) @ embed_document(linked_node.original))
+                    fuzzy_relation = correlation_qna + (1 - correlation_qna) * link_node_weight
 
-            # Now we check if it is worth to take it
-            correlation_qna = float(embed_query(question_node.original) @ embed_document(node.original))
-            fuzzy_relation = correlation_qna + (1 - correlation_qna) * link_node_weight
+                    if (fuzzy_relation * link.weight > self.c_mean):
+                        # Add the node to hopped and link to used.
+                        hopped_node.append(linked_node)
+                        hopped_score.append(fuzzy_relation)
+                        if (type != "probe"): self.link_list_used.append(link)
 
-            if (fuzzy_relation >= 0.75):
-                # Add the node to hopped and link to used.
-                hopped_node.append(node)
-                hopped_score.append(fuzzy_relation)
-                if (type != "probe"): self.link_list_used.append(thickest_link)
-
-            # Only use the ones hopped?
+                    # Only use the ones hopped?
 
         for i in range(0,len(hopped_node)):
             if hopped_node[i] not in nodes_without_score:
