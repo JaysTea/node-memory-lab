@@ -156,8 +156,13 @@ def note_label(memory, note_id):
 def fetch(memory, question):
     """Ask the lane for the notes that match the question; nothing in the memory changes."""
     outcome = memory["lane"].probe(question)
-    notes = []
+    notes, seen = [], set()
     for n in outcome.get("notes") or []:
+        if n.get("id") in seen:          # a lane may reach the same note by two paths: show and send it once
+            continue
+        seen.add(n.get("id"))
+        if note_label(memory, n.get("id")) == "question from Tom":
+            continue                     # a question of Tom's is not an answer: it is neither shown nor sent to the model
         notes.append({"id": n.get("id"), "date": note_date(memory, n.get("id")), "text": n.get("text", ""),
                       "score": n.get("score"), "label": note_label(memory, n.get("id"))})
     return notes
