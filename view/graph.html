@@ -29,6 +29,7 @@
   <label><input id="labels" type="checkbox" checked> text on nodes</label>
   <label><input id="weak" type="checkbox" checked> show weak links</label>
   <label><input id="nums" type="checkbox"> weights on links</label>
+  <label title="Hide links weaker than this: they are not drawn and do not pull">links from <input id="minw" type="range" min="0" max="0.9" step="0.01" value="0" style="width:110px;vertical-align:middle"> <span id="minwv">0.00</span></label>
   <button id="fit" title="Bring everything into view (key 0)">fit</button>
   <button id="shake" title="Let the layout move again">re-settle</button>
 </div>
@@ -42,7 +43,8 @@
 const cv = document.getElementById("c"), cx = cv.getContext("2d");
 const info = document.getElementById("info"), step = document.getElementById("step"), snapLabel = document.getElementById("snap");
 let snaps = [], cur = null, pos = new Map(), hover = null, drag = null, zoom = 1, ox = 0, oy = 0;
-let heat = 1, pan = null;   // heat: how lively the layout still is (1 = fresh, 0 = at rest); pan: the background being dragged
+let heat = 1, pan = null, minW = 0;   // minW: links weaker than this are hidden and do not pull
+const realW = l => +(l["real weight"] ?? l.w) || 0;   // heat: how lively the layout still is (1 = fresh, 0 = at rest); pan: the background being dragged
 
 function size() { cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio; cv.style.width = innerWidth + "px"; cv.style.height = innerHeight + "px"; }
 addEventListener("resize", size); size();
@@ -89,8 +91,9 @@ function tick() {
         P[i].vx += dx * f; P[i].vy += dy * f; P[j].vx -= dx * f; P[j].vy -= dy * f;
       }
       const deg = new Map();                                                    // a node with many links shares its pull among them
-      for (const l of cur.links) { deg.set(l.a, (deg.get(l.a) || 0) + 1); deg.set(l.b, (deg.get(l.b) || 0) + 1); }
+      for (const l of cur.links) { if (realW(l) < minW) continue; deg.set(l.a, (deg.get(l.a) || 0) + 1); deg.set(l.b, (deg.get(l.b) || 0) + 1); }
       for (const l of cur.links) {                                              // links pull, stronger = shorter
+        if (realW(l) < minW) continue;
         const a = pos.get(l.a), b = pos.get(l.b); if (!a || !b) continue;
         const w = Math.max(0.02, Math.min(1, +l.w || 0)), want = 220 - 150 * w;
         let dx = b.x - a.x, dy = b.y - a.y, d = Math.sqrt(dx * dx + dy * dy) + 0.01;
@@ -117,6 +120,7 @@ function draw() {
   for (const l of cur.links) {
     const a = pos.get(l.a), b = pos.get(l.b); if (!a || !b) continue;
     const w = Math.max(0, Math.min(1, +l.w || 0)); if (!showWeak && w < 0.15) continue;
+    if (realW(l) < minW) continue;
     cx.strokeStyle = hover && hover.link === l ? "#ffd27a" : l.new ? "#7dffb0" : `rgba(170,150,255,${0.15 + 0.85 * w})`;   // "new": true = made in this snapshot
     cx.lineWidth = (l.new ? 2.2 : 0.6) + 6 * w; cx.beginPath(); cx.moveTo(sx(a.x), sy(a.y)); cx.lineTo(sx(b.x), sy(b.y)); cx.stroke();
   }
@@ -126,6 +130,7 @@ function draw() {
     cx.font = "12px system-ui"; cx.textAlign = "center";
     for (const l of cur.links) {
       if (!showNums && l.a !== hn && l.b !== hn) continue;
+      if (realW(l) < minW) continue;
       const a = pos.get(l.a), b = pos.get(l.b); if (!a || !b) continue;
       const t = (+(l["real weight"] ?? l.w)).toFixed(2), mx = (sx(a.x) + sx(b.x)) / 2, my = (sy(a.y) + sy(b.y)) / 2;
       cx.fillStyle = "#14121c"; cx.fillRect(mx - 15, my - 9, 30, 15); cx.fillStyle = "#ffd27a"; cx.fillText(t, mx, my + 3);
@@ -189,6 +194,7 @@ addEventListener("drop", e => { e.preventDefault(); const f = e.dataTransfer.fil
 function fetchLocal() { fetch("graph.json", { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject(new Error("no graph.json beside this page"))).then(load).catch(() => {}); }
 document.getElementById("reload").onclick = fetchLocal;
 document.getElementById("fit").onclick = fit;
+document.getElementById("minw").oninput = e => { minW = +e.target.value; document.getElementById("minwv").textContent = minW.toFixed(2); heat = Math.max(heat, 0.7); };
 document.getElementById("shake").onclick = () => { heat = 1; };
 if (location.protocol.startsWith("http")) fetchLocal();
 tick();
