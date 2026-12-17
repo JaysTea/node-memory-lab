@@ -2,6 +2,21 @@ import string
 import math
 from embed import embed_document, embed_query
 
+FILLER_WORDS = {"a", "an", "the", "and", "or", "but", "if", "then", 
+                "so","of", "to", "in", "on", "at", "by", "for", "from", 
+                "with", "about", "as","into", "over", "after", "before", 
+                "under", "again","is", "am", "are", "was", "were", "be", 
+                "been", "being","do", "does", "did", "doing", "have", "has", 
+                "had", "having","can", "could", "will", "would", "should", 
+                "may", "might", "must", "shall","i", "me", "my", "we", "our", 
+                "you", "your", "he", "him", "his", "she", "her","it", "its", 
+                "they", "them", "their","this", "that", "these", "those", 
+                "there", "here","what", "which", "who", "whom", "whose", "when", 
+                "where", "why", "how","much", "many", "any", "some", "no", "not", 
+                "only", "just", "also", "too","very", "more", "most", "than","s", 
+                "t", "d", "ll", "re", "ve", "m", "don", "didn", "isn", "wasn", 
+                "aren", "won",}
+
 def data(filename):
     with open(filename) as f:
         data_list = []
@@ -67,6 +82,8 @@ class Node:
             
             else: 
                 self.words.add(word)
+
+        self.words -= FILLER_WORDS
 
 #Designed to have no direction
 class Link:
