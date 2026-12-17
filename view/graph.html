@@ -29,10 +29,12 @@
   <label><input id="labels" type="checkbox" checked> text on nodes</label>
   <label><input id="weak" type="checkbox" checked> show weak links</label>
   <label><input id="nums" type="checkbox"> weights on links</label>
+  <button id="fit" title="Bring everything into view (key 0)">fit</button>
+  <button id="shake" title="Let the layout move again">re-settle</button>
 </div>
 <canvas id="c"></canvas>
 <div id="drop">Open a graph.json, or drop one here.<br><small>Format: see view/README.md</small></div>
-<div id="info"><small>Hover a node or a link. Drag a node to move it. Scroll to zoom.</small></div>
+<div id="info"><small>Hover a node or a link. Drag a node to move it, drag empty space to move the picture. Scroll to zoom, 0 or "fit" to see everything.</small></div>
 <script>
 "use strict";
 // One file, no libraries, nothing leaves the machine.
@@ -40,6 +42,7 @@
 const cv = document.getElementById("c"), cx = cv.getContext("2d");
 const info = document.getElementById("info"), step = document.getElementById("step"), snapLabel = document.getElementById("snap");
 let snaps = [], cur = null, pos = new Map(), hover = null, drag = null, zoom = 1, ox = 0, oy = 0;
+let heat = 1, pan = null;   // heat: how lively the layout still is (1 = fresh, 0 = at rest); pan: the background being dragged
 
 function size() { cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio; cv.style.width = innerWidth + "px"; cv.style.height = innerHeight + "px"; }
 addEventListener("resize", size); size();
@@ -53,6 +56,7 @@ function load(obj) {
 }
 function show(i) {
   cur = snaps[i]; if (!cur) return;
+  heat = Math.max(heat, 0.6);
   snapLabel.textContent = (snaps.length > 1 ? `${i + 1} / ${snaps.length}  ` : "") + (cur.label || "") + `   ${cur.nodes.length} nodes, ${cur.links.length} links`;
   for (const n of cur.nodes) if (!pos.has(n.id)) {           // a node keeps its place from one snapshot to the next
     const a = Math.random() * 6.283, r = 60 + Math.random() * 220;
@@ -78,18 +82,30 @@ addEventListener("keydown", e => {
 function tick() {
   if (cur) {
     const ns = cur.nodes, P = ns.map(n => pos.get(n.id));
-    for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) {   // nodes push apart
-      let dx = P[i].x - P[j].x, dy = P[i].y - P[j].y, d2 = dx * dx + dy * dy + 0.01, f = 2600 / d2;
-      const d = Math.sqrt(d2); dx /= d; dy /= d;
-      P[i].vx += dx * f; P[i].vy += dy * f; P[j].vx -= dx * f; P[j].vy -= dy * f;
+    if (heat > 0.004) {                                                         // settle, then rest (a drag or a new snapshot warms it up again)
+      for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) {   // nodes push apart (capped, so two overlapping nodes cannot explode)
+        let dx = P[i].x - P[j].x, dy = P[i].y - P[j].y, d2 = dx * dx + dy * dy + 0.01, f = Math.min(6, 2600 / d2) * heat;
+        const d = Math.sqrt(d2); dx /= d; dy /= d;
+        P[i].vx += dx * f; P[i].vy += dy * f; P[j].vx -= dx * f; P[j].vy -= dy * f;
+      }
+      const deg = new Map();                                                    // a node with many links shares its pull among them
+      for (const l of cur.links) { deg.set(l.a, (deg.get(l.a) || 0) + 1); deg.set(l.b, (deg.get(l.b) || 0) + 1); }
+      for (const l of cur.links) {                                              // links pull, stronger = shorter
+        const a = pos.get(l.a), b = pos.get(l.b); if (!a || !b) continue;
+        const w = Math.max(0.02, Math.min(1, +l.w || 0)), want = 220 - 150 * w;
+        let dx = b.x - a.x, dy = b.y - a.y, d = Math.sqrt(dx * dx + dy * dy) + 0.01;
+        let f = (d - want) * 0.02 * (0.3 + w) * heat / Math.sqrt(Math.max(deg.get(l.a), deg.get(l.b)));
+        f = Math.max(-4, Math.min(4, f));
+        dx /= d; dy /= d; a.vx += dx * f; a.vy += dy * f; b.vx -= dx * f; b.vy -= dy * f;
+      }
+      for (const p of P) {
+        if (p === drag) continue;
+        p.vx -= p.x * 0.002 * heat; p.vy -= p.y * 0.002 * heat; p.vx *= 0.78; p.vy *= 0.78;
+        const v = Math.hypot(p.vx, p.vy); if (v > 14) { p.vx *= 14 / v; p.vy *= 14 / v; }   // speed limit
+        p.x += p.vx; p.y += p.vy;
+      }
+      heat *= 0.992;
     }
-    for (const l of cur.links) {                                               // links pull, stronger = shorter
-      const a = pos.get(l.a), b = pos.get(l.b); if (!a || !b) continue;
-      const w = Math.max(0.02, Math.min(1, +l.w || 0)), want = 220 - 150 * w;
-      let dx = b.x - a.x, dy = b.y - a.y, d = Math.sqrt(dx * dx + dy * dy) + 0.01, f = (d - want) * 0.02 * (0.3 + w);
-      dx /= d; dy /= d; a.vx += dx * f; a.vy += dy * f; b.vx -= dx * f; b.vy -= dy * f;
-    }
-    for (const p of P) { if (p === drag) continue; p.vx -= p.x * 0.002; p.vy -= p.y * 0.002; p.vx *= 0.82; p.vy *= 0.82; p.x += p.vx; p.y += p.vy; }
   }
   draw(); requestAnimationFrame(tick);
 }
@@ -139,14 +155,32 @@ function pick(mx, my) {
   return null;
 }
 cv.onmousemove = e => {
+  if (pan) { ox = pan.ox + e.clientX - pan.x; oy = pan.oy + e.clientY - pan.y; return; }
   if (drag) { drag.x = (e.clientX - ox - innerWidth / 2) / zoom; drag.y = (e.clientY - oy - innerHeight / 2 - 20) / zoom; drag.vx = drag.vy = 0; return; }
   hover = pick(e.clientX, e.clientY);
   if (hover && hover.node) { const n = hover.node; info.innerHTML = `<b>${esc(n.text ?? n.id)}</b><br><small>${Object.entries(n).filter(([k]) => k !== "text").map(([k, v]) => `${esc(k)}: ${esc(JSON.stringify(v))}`).join(" &nbsp; ")}</small>`; }
   else if (hover && hover.link) { const l = hover.link; info.innerHTML = `<b>link ${esc(l.a)} — ${esc(l.b)}</b> &nbsp; weight ${(+l.w).toFixed(3)}<br><small>${Object.entries(l).filter(([k]) => !["a", "b", "w"].includes(k)).map(([k, v]) => `${esc(k)}: ${esc(JSON.stringify(v))}`).join(" &nbsp; ")}</small>`; }
 };
-cv.onmousedown = e => { const h = pick(e.clientX, e.clientY); if (h && h.node) drag = pos.get(h.node.id); };
-addEventListener("mouseup", () => drag = null);
-cv.onwheel = e => { e.preventDefault(); zoom = Math.max(0.2, Math.min(4, zoom * (e.deltaY < 0 ? 1.1 : 0.9))); };
+cv.onmousedown = e => {
+  const h = pick(e.clientX, e.clientY);
+  if (h && h.node) { drag = pos.get(h.node.id); heat = Math.max(heat, 0.3); }
+  else pan = { x: e.clientX, y: e.clientY, ox, oy };          // empty space: drag the whole picture
+};
+addEventListener("mouseup", () => { drag = null; pan = null; });
+cv.onwheel = e => {                                            // zoom towards the pointer
+  e.preventDefault();
+  const z = Math.max(0.1, Math.min(6, zoom * (e.deltaY < 0 ? 1.12 : 0.89)));
+  const cxp = e.clientX - innerWidth / 2, cyp = e.clientY - innerHeight / 2 - 20;
+  ox = cxp - (cxp - ox) * z / zoom; oy = cyp - (cyp - oy) * z / zoom; zoom = z;
+};
+function fit() {                                               // bring every node into view
+  if (!cur || !cur.nodes.length) return;
+  let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+  for (const n of cur.nodes) { const p = pos.get(n.id); x0 = Math.min(x0, p.x); x1 = Math.max(x1, p.x); y0 = Math.min(y0, p.y); y1 = Math.max(y1, p.y); }
+  zoom = Math.max(0.1, Math.min(2, 0.9 * Math.min(innerWidth / (x1 - x0 + 200), (innerHeight - 80) / (y1 - y0 + 200))));
+  ox = -(x0 + x1) / 2 * zoom; oy = -(y0 + y1) / 2 * zoom;
+}
+addEventListener("keydown", e => { if (e.key === "0" && e.target.tagName !== "INPUT") fit(); });
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 document.getElementById("file").onchange = e => { const f = e.target.files[0]; if (f) f.text().then(t => load(JSON.parse(t))).catch(err => info.textContent = "Could not read that file: " + err.message); };
@@ -154,6 +188,8 @@ addEventListener("dragover", e => e.preventDefault());
 addEventListener("drop", e => { e.preventDefault(); const f = e.dataTransfer.files[0]; if (f) f.text().then(t => load(JSON.parse(t))).catch(err => info.textContent = "Could not read that file: " + err.message); });
 function fetchLocal() { fetch("graph.json", { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject(new Error("no graph.json beside this page"))).then(load).catch(() => {}); }
 document.getElementById("reload").onclick = fetchLocal;
+document.getElementById("fit").onclick = fit;
+document.getElementById("shake").onclick = () => { heat = 1; };
 if (location.protocol.startsWith("http")) fetchLocal();
 tick();
 </script>

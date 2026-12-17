@@ -27,6 +27,8 @@ Several pictures, to step through time with the slider (one per entry added, or 
 A node keeps its place from one snapshot to the next, so you can watch links appear, thicken and fade.
 Step with the ◀ ▶ buttons or the left and right arrow keys (Home, End; space plays). A node or a link with
 `"new": true` is marked in that snapshot: a white ring on the node, a green line for the link.
+Drag empty space to move the picture, scroll to zoom towards the pointer, press 0 or "fit" to see everything. The
+layout settles and then rests; "re-settle" lets it move again.
 Hover a node to see the weight written on each of its links; tick "weights on links" to write it on all of them
 (a link's `"real weight"` field is shown if it has one, else `w`).
 
