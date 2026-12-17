@@ -531,14 +531,18 @@ function card(r){
   let h = `<h2>${esc(r.lane)} &middot; day ${r.day} (${esc(r.today)})</h2>`;
   if (r.error) h += `<div class="ans err">${esc(r.error)}</div>`;
   if (r.answer) h += `<div class="ans ${r.model_called ? "" : "idk"}">${esc(r.answer)}</div>`;
+  if (r.model_called && !r.error) h += `<div class="muted">written by the model in ${r.seconds} s, from ${r.notes.length} note${r.notes.length === 1 ? "" : "s"}</div>`;
   if (r.notes.length){
-    h += `<div class="muted">Notes the memory fetched (${r.notes.length}):</div>`;
-    for (const n of r.notes){
+    const one = (n, i) => {
       const s = typeof n.score === "number" ? ` &middot; score ${n.score.toFixed(2)}` : "";
-      h += `<div class="note"><span class="muted">${esc(n.date)}${s}</span><br>${esc(n.text)}</div>`;
-    }
+      return `<div class="note"><span class="muted">${i + 1} &middot; ${esc(n.date)}${s}</span><br>${esc(n.text)}</div>`;
+    };
+    const SHOWN = 3;                                             // the first few in view, the rest one click away
+    h += `<div class="muted">Notes the memory fetched (${r.notes.length}):</div>`;
+    h += r.notes.slice(0, SHOWN).map(one).join("");
+    if (r.notes.length > SHOWN) h += `<details><summary class="muted" style="cursor:pointer;margin:8px 0">and ${r.notes.length - SHOWN} more</summary>`
+      + r.notes.slice(SHOWN).map((n, i) => one(n, i + SHOWN)).join("") + `</details>`;
   } else if (!r.error) h += `<div class="muted">No notes matched, so the model was not asked.</div>`;
-  if (r.model_called && !r.error) h += `<div class="muted">written by the model in ${r.seconds} s</div>`;
   return h;
 }
 
@@ -603,8 +607,9 @@ function startWalk(box, r){
     R = Math.max(6, R);
 
     // the clock, in milliseconds: question, starting notes, one beat per link, then the kept notes settle
-    const stepMs = n ? Math.min(1100, Math.max(150, 6000 / n)) : 0;
-    const T1 = 1000, T2 = T1 + (starts.length ? 1500 : 1700), T3 = T2 + n * stepMs, T4 = T3 + 1400;
+    // (17 Dec, after his first look: it felt slow. About half the first timings; a click on the drawing skips to the end.)
+    const stepMs = n ? Math.min(650, Math.max(70, 2800 / n)) : 0;
+    const T1 = 500, T2 = T1 + (starts.length ? 800 : 1100), T3 = T2 + n * stepMs, T4 = T3 + 700;
     const COL = {start: "#4f8dff", kept: "#4fd18b", rejected: "#8a8f9c", through: "#ffd479", already: "#4f8dff"};
     const FADE = {kept: 0.9, through: 0.45, rejected: 0.3, already: 0.3};
     const FONT = "bold 22px system-ui, sans-serif";
@@ -713,6 +718,10 @@ function startWalk(box, r){
       raf = requestAnimationFrame(frame);
     };
     wrap.querySelector("button").onclick = () => { try { play(); } catch (e) { fail(); } };
+    cv.style.cursor = "pointer"; cv.title = "Click to skip to the end";
+    cv.onclick = () => {                                            // skip: show the finished walk and the answer now
+      try { cancelAnimationFrame(raf); clearTimeout(safety); cap0.textContent = render(T4); reveal(); } catch (e) { fail(); }
+    };
     box.style.minHeight = "94vh";                                   // room to bring the card to the top of the screen,
     if (box.scrollIntoView) box.scrollIntoView({block: "start"});   // so the drawing and the answer fit on it
     play();
