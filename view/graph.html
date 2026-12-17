@@ -28,6 +28,7 @@
   <span id="snap"></span>
   <label><input id="labels" type="checkbox" checked> text on nodes</label>
   <label><input id="weak" type="checkbox" checked> show weak links</label>
+  <label><input id="nums" type="checkbox"> weights on links</label>
 </div>
 <canvas id="c"></canvas>
 <div id="drop">Open a graph.json, or drop one here.<br><small>Format: see view/README.md</small></div>
@@ -102,6 +103,18 @@ function draw() {
     const w = Math.max(0, Math.min(1, +l.w || 0)); if (!showWeak && w < 0.15) continue;
     cx.strokeStyle = hover && hover.link === l ? "#ffd27a" : l.new ? "#7dffb0" : `rgba(170,150,255,${0.15 + 0.85 * w})`;   // "new": true = made in this snapshot
     cx.lineWidth = (l.new ? 2.2 : 0.6) + 6 * w; cx.beginPath(); cx.moveTo(sx(a.x), sy(a.y)); cx.lineTo(sx(b.x), sy(b.y)); cx.stroke();
+  }
+  // the weight written on a link: on every link with the box ticked, else only on the links of the node under the mouse
+  const showNums = document.getElementById("nums").checked, hn = hover && hover.node ? hover.node.id : null;
+  if (showNums || hn !== null) {
+    cx.font = "12px system-ui"; cx.textAlign = "center";
+    for (const l of cur.links) {
+      if (!showNums && l.a !== hn && l.b !== hn) continue;
+      const a = pos.get(l.a), b = pos.get(l.b); if (!a || !b) continue;
+      const t = (+(l["real weight"] ?? l.w)).toFixed(2), mx = (sx(a.x) + sx(b.x)) / 2, my = (sy(a.y) + sy(b.y)) / 2;
+      cx.fillStyle = "#14121c"; cx.fillRect(mx - 15, my - 9, 30, 15); cx.fillStyle = "#ffd27a"; cx.fillText(t, mx, my + 3);
+    }
+    cx.textAlign = "start";
   }
   for (const n of cur.nodes) {
     const p = pos.get(n.id), on = hover && hover.node === n;
