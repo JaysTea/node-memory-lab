@@ -8,7 +8,7 @@ thinks matter; a language model answers from those notes only.
 
 | | what it does |
 |---|---|
-| **N**ote | stores what it is told, as nodes |
+| **N**ote | stores what it is told, as nodes, without the filler words |
 | **O**rganise | every night, links that were walked grow stronger and the rest fade a little |
 | **V**isit | to recall, it finds starting notes, then follows their links to related notes |
 | **A**dmit | when nothing is close enough, it says "I don't know" |
@@ -113,6 +113,29 @@ A question is marked right when all the notes that hold its answer were fetched 
 one), or, for a question with no answer, when nothing was fetched. The full rules are in
 [runner/README.md](runner/README.md).
 
+## Results
+
+The final run on the **heldout log** (never opened before the run; the code was committed and pushed first).
+26 evaluation questions asked on day 10, 30, 60 and 100: 104 in all, 76 with an answer and 28 with none.
+A lane is right on a question with an answer when it fetches the notes that hold it, and right on a question
+with no answer when it fetches nothing. No language model is involved in these numbers.
+
+| lane | has an answer (of 76) | no answer (of 28) | right in total (of 104) |
+|---|---|---|---|
+| plain RAG | 32 | 1 | 33 |
+| graph RAG | 27 | 1 | 28 |
+| node memory, before filler words were dropped | 22 | 23 | 45 |
+| **node memory (this version)** | **25** | **22** | **47** |
+
+- On things Tom checks every day the node memory fetches the right note 9 times of 12; both textbook lanes 6.
+- It hands the model about 19 tokens per question on day 100; the textbook lanes about 400 and 340.
+- It is weakest late: on day 100 it finds 1 of 22 answers. Questions asked in other words than the notes
+  (said-once and two-hop questions) it does not find at all.
+
+The files are `runner/results/v2-heldout.json` (this version and the two textbook lanes) and
+`runner/results/v2-heldout-main.json` (the version before filler words). The build log's results are in
+`runner/results/v2-build.json`.
+
 ## Where things are
 
 | path | what |
@@ -135,11 +158,14 @@ one), or, for a question with no answer, when nothing was fetched. The full rule
 - **Cheap to ask, expensive to grow.** A question usually needs no embedding and hands the model a fraction of the
   text the textbook lanes do. But each new note is compared with every stored note, which grows with the square
   of the memory. Fine for a few hundred notes, a wall at a million.
-- **A near neighbour can still get in.** Asked about an AMD GPU when only an Nvidia one exists, the memory
-  sometimes fetches the Nvidia notes. In the app the system prompt makes the model refuse in that case; the
-  memory alone does not always.
+- **It forgets too eagerly.** Every link fades each night whether or not it was ever useful, so by day 100 most
+  of the memory is behind links too faint to walk. Its late answers are its weakest.
+- **A near neighbour is caught by plain word rules, not by understanding.** Asked about an AMD GPU when only an
+  Nvidia one exists, the memory refuses because "amd" matches nothing once filler words are dropped. A trap
+  written in words the notes do use could still get in; in the app the system prompt is the second guard.
 - **Thresholds were chosen on the build log.** The bar for linking two notes and the bar for answering are
-  numbers picked while developing. The heldout log is what shows whether they hold.
+  numbers picked while developing. On the heldout log the results kept their shape (see Results), which is
+  one unseen log, not proof.
 - **Related is not the same as similar.** Two notes written the same way about different parts can be linked.
 - **Nothing is saved.** The memory is rebuilt from the log on every start.
 - **The answer is only as good as the notes.** The model is told to use the fetched notes only; a wrong note
