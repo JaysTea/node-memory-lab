@@ -17,9 +17,9 @@ Settings come from the environment or a .env file: MODEL_URL, MODEL_NAME, MODEL_
 (see .env.example). Python 3.10+ and numpy; python-dotenv is used when installed.
 """
 
-# The system prompt: TOM'S TO WRITE. It is assessed and he must be able to explain every line of it.
+# The system prompt: written by the author (placeholder until then).
 # It must make the model answer only from the notes it is given, and say "I don't know" when they do not hold the answer.
-SYSTEM_PROMPT = """PLACEHOLDER, to be written by Tom.
+SYSTEM_PROMPT = """PLACEHOLDER, to be replaced.
 You answer questions about Tom's PC build using only the notes given to you.
 If the notes do not contain the answer, say that you don't know."""
 

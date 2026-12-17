@@ -1,6 +1,10 @@
 # N.O.V.A. memory lab
 
-**Note, Organise, Visit, Admit.** A memory that consolidates over nights.
+**Note, Organise, Visit, Admit.** A memory for an AI assistant that consolidates over nights.
+
+An assistant that remembers what you told it, keeps what you use close, lets the rest fade, and says
+"I don't know" when it has nothing, instead of guessing. You type a question; the memory fetches the notes it
+thinks matter; a language model answers from those notes only.
 
 | | what it does |
 |---|---|
@@ -9,77 +13,146 @@
 | **V**isit | to recall, it follows the links between nodes |
 | **A**dmit | when nothing is close enough, it says "I don't know" |
 
-So what is used often comes back fast, what was mentioned once is still findable, and a question with no answer
-gets an honest "I don't know".
+This is a capstone pilot for an AI bootcamp (December 2026), written solo in ten days. It is a pilot, not a
+product.
 
-It is a capstone pilot for an AI bootcamp (December 2026), written solo. It is a pilot, not a product: the
-numbers are small and the interesting part is the curve over days, not one score.
+## Problem statement
 
-## The idea in one picture
+Most assistants with a memory use retrieval (RAG): every question searches everything that was ever stored and
+hands the closest few notes to the model. That has three weak points this project looks at:
 
-Three memory systems ("lanes") read the same 100-day conversation log, one day at a time, and are asked the same
-evaluation questions on day 10, 30, 60 and 100:
+1. **It always answers.** The closest notes are returned even when nothing relevant exists, so the model is
+   handed something that looks like evidence. Asked the price of a part that was never mentioned, it finds the
+   nearest part and answers with that.
+2. **Old and new look the same.** When a price changes, the first mention and the newest one are equally "close".
+3. **Nothing is learned from use.** The hundredth time you ask about the same thing costs as much as the first.
 
-| lane | what it is |
-|---|---|
-| `plain-rag` | every message is a note with an embedding; a question fetches the closest few |
-| `graph-rag` | the same store plus a graph of shared entities |
-| `node-memory` | the system under test: nodes and links that change with use and with each night |
+The question of the project: can a memory that links related notes, strengthens the links it uses and lets the
+others fade each night do better on those three, and can it be measured fairly against two textbook retrieval
+systems on the same data?
 
-The two RAG lanes are textbook recipes, kept simple on purpose, so the system under test is compared against
-something its author did not tune.
+## Technology stack
+
+- **Python 3.10+**, standard library and **numpy**
+- **A language model behind an OpenAI-style API** (`/v1/chat/completions`): a local model (Ollama, llama.cpp,
+  vLLM) or a hosted one; set in `.env`
+- **An embedding model** (nomic-embed-text-v1.5 behind `/v1/embeddings`), used to judge how related two notes are
+- **No database**: the memory lives in Python objects and is rebuilt from the log on start
+- A single-page **node viewer** in plain HTML and JavaScript, no libraries (`view/graph.html`)
+
+## Setup
+
+1. Clone the repository and enter it.
+
+       git clone https://github.com/JaysTea/node-memory-lab.git
+       cd node-memory-lab
+
+2. Install the two dependencies.
+
+       pip install -r requirements.txt
+
+3. Copy the example settings and fill them in.
+
+       cp .env.example .env
+
+   | setting | what it is |
+   |---|---|
+   | `MODEL_URL` | the chat endpoint, for example `http://localhost:11434/v1/chat/completions` for Ollama |
+   | `MODEL_NAME` | the model to ask, for example `llama3.2` |
+   | `MODEL_API_KEY` | the key, if the endpoint needs one (a local model does not) |
+   | `EMBED_URL` | the embedding endpoint, for example `http://localhost:11434/v1/embeddings` |
+
+   The `.env` file is ignored by git. Never commit a key.
+
+4. Run the app, in the terminal or as a small local page.
+
+       python3 app.py              # a chat in the terminal
+       python3 app.py --web        # a page at http://127.0.0.1:8000
+
+5. Optional: run the comparison of the three memory systems on the test data.
+
+       python3 runner/run.py tom/data/v2/build --lanes plain-rag,graph-rag,node-memory
+
+## Usage examples
+
+The app first lets the memory live through Tom's 100-day log (see "The test data" below), then takes questions.
+
+**1. A question the memory can answer**
+
+    > How much is the 4070 Super GPU?
+
+The memory fetches the notes about that GPU and the model answers from them, with the notes shown underneath.
+
+**2. A question with no answer (the trap)**
+
+    > How much was the AMD GPU?
+
+Tom never mentions an AMD GPU. The memory fetches nothing and the app says it does not know. Run the same
+question with `--lane plain-rag` to see a textbook system return the nearest GPU notes instead.
+
+**3. Compare the lanes**
+
+    python3 app.py --lane plain-rag
+    python3 app.py --lane node-memory --day 30
+
+`--lane` picks the memory system (`node-memory`, `plain-rag`, `graph-rag`); `--day` stops the log early, to ask
+the same question of a younger memory. Inside the chat, `/lane NAME` and `/day N` switch without restarting.
+`--ask "..."` answers one question and exits. On the web page, "Ask all three lanes" shows the three side by side.
 
 ## The test data: Tom
 
 Tom is a made-up engineer buying parts for a home server over 100 days. His log is synthetic, so every right
-answer is known. Planted in it on purpose:
+answer is known. Planted in it on purpose: things he checks daily, prices that change, something said once and
+early, and questions with no answer.
 
-- things he checks daily (should come back at once)
-- facts that change (a price that drops later: the newest one is the right one)
-- something said once, early (a thin thread that should still be found)
-- questions with no answer (a part he never priced, a part he never mentioned): the right reply is nothing
+There are two logs made by the same recipe with different parts and prices: `build` for developing and `heldout`
+for the final numbers. Both were frozen with a date before the node memory was tuned (`tom/data/v2/FROZEN.md`).
+The runner refuses the heldout folder unless `--final` is given.
 
-There are two logs made by the same recipe with different parts and prices: `build` for developing, and
-`heldout` for the final numbers. Both were frozen with a date before the system under test was tuned
-(`tom/data/v2/FROZEN.md`). The runner refuses the heldout folder unless `--final` is given.
-
-## Run it
-
-Python 3 and numpy, nothing else.
-
-    python3 runner/run.py tom/data/v2/build                        # the two RAG lanes
-    python3 runner/run.py tom/data/v2/build --lanes node-memory    # the system under test
-
-The first run needs an embedding server (nomic-embed-text-v1.5 behind an OpenAI-style `/v1/embeddings`).
-The address in `runner/embed.py` is a private one: **set `EMBED_URL` to your own**, for example
-
-    EMBED_URL=http://localhost:8191/v1/embeddings python3 runner/run.py tom/data/v2/build
-
-Results are written to `runner/results/v2-build.json`.
+A question is marked right when all the notes that hold its answer were fetched (for a changed fact, the newest
+one), or, for a question with no answer, when nothing was fetched. The full rules are in
+[runner/README.md](runner/README.md).
 
 ## Where things are
 
 | path | what |
 |---|---|
+| `app.py` | the app: question in, memory fetches, the model answers from the notes |
 | `memory.py` | the node memory itself |
 | `runner/lanes/node_memory.py` | the adapter that plugs it into the runner |
-| `runner/` | the runner, the marking rules and the two RAG lanes ([details](runner/README.md)) |
+| `runner/` | the runner, the marking rules and the two textbook lanes ([details](runner/README.md)) |
 | `tom/` | the generators for Tom's log, and the frozen data |
-| `tom/view/build-log.md` | the build log in readable form |
-| `view/` | a single-page viewer for nodes and links ([details](view/README.md)) |
+| `view/` | the node and link viewer ([details](view/README.md)) |
 
-## How it is marked
+## Known limitations
 
-A question is right when all the notes that hold its answer were fetched (for a changed fact, the newest one),
-or, for a question with no answer, when nothing was fetched. Besides right and wrong, each question records how
-many notes were handed over, how many stored notes were examined, and the time taken. The full rules are in
-`runner/README.md`.
+- **It is a pilot.** One synthetic person, 238 log entries, 26 evaluation questions asked at four points in time.
+  The numbers are small.
+- **The node memory is unfinished.** Notes are linked by meaning and shared words, and the nightly step fades
+  the links, but recall does not yet walk the links from the notes it finds, so links are not yet strengthened
+  by use. On questions that have an answer it is currently behind both textbook lanes; on questions with no
+  answer it is ahead of them.
+- **Thresholds were chosen on the build log.** The bar for linking two notes and the bar for answering are
+  numbers picked while developing. The heldout log is what shows whether they hold.
+- **Related is not the same as similar.** Two notes written the same way about different parts can be linked.
+- **Nothing is saved.** The memory is rebuilt from the log on every start.
+- **The answer is only as good as the notes.** The model is told to use the fetched notes only; a wrong note
+  gives a wrong answer said confidently.
+
+## Future improvements
+
+- Walk the links when recalling (the "Visit" step), and strengthen the links that were walked
+- Two gears of recall: a quick one along the strongest links, and a deep one that follows the thin threads
+- A bar for "close enough" that is derived from the memory itself instead of chosen by hand
+- Save and load the memory, so nights can run as real nights
+- A clarification step: when a question is too vague, ask before searching
+- More than one synthetic life, and a real one
 
 ## Who wrote what
 
-The node memory (`memory.py` and its adapter) is written by hand by the author. The test harness around it
-(Tom's log generators, the runner, the two RAG lanes and the viewer) was written with AI assistance and read
-by the author.
+The node memory (`memory.py` and its adapter) and the system prompt are written by hand by the author. The
+harness around them (Tom's log generators, the runner, the two textbook lanes, the app shell and the viewer) was
+written with AI assistance and read by the author.
 
 ## Licence
 
