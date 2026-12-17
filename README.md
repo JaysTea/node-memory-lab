@@ -9,8 +9,8 @@ thinks matter; a language model answers from those notes only.
 | | what it does |
 |---|---|
 | **N**ote | stores what it is told, as nodes |
-| **O**rganise | every night, links that were used grow stronger and the rest fade a little |
-| **V**isit | to recall, it follows the links between nodes |
+| **O**rganise | every night, links that were walked grow stronger and the rest fade a little |
+| **V**isit | to recall, it finds starting notes, then follows their links to related notes |
 | **A**dmit | when nothing is close enough, it says "I don't know" |
 
 This is a capstone pilot for an AI bootcamp (December 2026), written solo in ten days. It is a pilot, not a
@@ -128,10 +128,16 @@ one), or, for a question with no answer, when nothing was fetched. The full rule
 
 - **It is a pilot.** One synthetic person, 238 log entries, 26 evaluation questions asked at four points in time.
   The numbers are small.
-- **The node memory is unfinished.** Notes are linked by meaning and shared words, and the nightly step fades
-  the links, but recall does not yet walk the links from the notes it finds, so links are not yet strengthened
-  by use. On questions that have an answer it is currently behind both textbook lanes; on questions with no
-  answer it is ahead of them.
+- **It is blind to questions asked in other words.** The way into the memory is by shared words. A question that
+  describes something without using the words of the note ("what did he nearly buy as a stopgap?") finds no
+  starting point, so the memory says "I don't know" to something it holds. On the build log it refuses about four
+  in ten questions that do have an answer; on those it does answer it is right about as often as the textbook lanes.
+- **Cheap to ask, expensive to grow.** A question usually needs no embedding and hands the model a fraction of the
+  text the textbook lanes do. But each new note is compared with every stored note, which grows with the square
+  of the memory. Fine for a few hundred notes, a wall at a million.
+- **A near neighbour can still get in.** Asked about an AMD GPU when only an Nvidia one exists, the memory
+  sometimes fetches the Nvidia notes. In the app the system prompt makes the model refuse in that case; the
+  memory alone does not always.
 - **Thresholds were chosen on the build log.** The bar for linking two notes and the bar for answering are
   numbers picked while developing. The heldout log is what shows whether they hold.
 - **Related is not the same as similar.** Two notes written the same way about different parts can be linked.
@@ -141,8 +147,12 @@ one), or, for a question with no answer, when nothing was fetched. The full rule
 
 ## Future improvements
 
-- Walk the links when recalling (the "Visit" step), and strengthen the links that were walked
-- Two gears of recall: a quick one along the strongest links, and a deep one that follows the thin threads
+- Let meaning, not only shared words, find the starting notes, so a question asked in other words is not refused
+- Walk more than one link from a starting note, and two gears of recall: a quick one along the strongest links,
+  and a deep one that follows the thin threads
+- A date range on each fact (when it started and stopped being true), so the memory itself can tell an old
+  price from the current one
+- Link a new note only against likely candidates instead of every stored note
 - A bar for "close enough" that is derived from the memory itself instead of chosen by hand
 - Save and load the memory, so nights can run as real nights
 - A clarification step: when a question is too vague, ask before searching
