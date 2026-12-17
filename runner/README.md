@@ -10,8 +10,9 @@ the numbers to a JSON file a racing screen can read. Python 3 and numpy; nothing
     python3 runner/run.py tom/data/v2/build --lanes plain-rag,graph-rag,plain-rag-no-replies
 
 Results go to `runner/results/v2-build.json`. A run replaces only the lanes it ran; the others stay in the file.
-The first run asks the embedding server (`http://100.95.1.12:8191`) and saves every vector in `runner/cache/`
-(not in git); later runs read the cache and take about a second.
+The first run asks the embedding server and saves every vector in `runner/cache/` (not in git); later runs read
+the cache and take about a second. The address in `runner/embed.py` is a private one on the author's network:
+point it at your own server (nomic-embed-text-v1.5 behind an OpenAI-style `/v1/embeddings`) by setting `EMBED_URL`.
 The heldout folder is refused unless `--final` is given: that is for Wednesday, with him.
 
 ## What happens, day by day

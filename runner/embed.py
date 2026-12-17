@@ -13,13 +13,17 @@ the server took, so `take_ms()` can report the real embedding time even when the
 """
 import hashlib
 import json
+import os
 import time
 import urllib.request
 from pathlib import Path
 
 import numpy as np
 
-URL = "http://100.95.1.12:8191/v1/embeddings"
+# CHANGE THIS to your own embedding server: any OpenAI-style /v1/embeddings endpoint serving nomic-embed-text-v1.5.
+# The default is a private address on the author's own network; nobody else can reach it.
+# Either edit the line, or set EMBED_URL, e.g.  EMBED_URL=http://localhost:8191/v1/embeddings python3 runner/run.py ...
+URL = os.environ.get("EMBED_URL", "http://100.95.1.12:8191/v1/embeddings")
 MODEL = "nomic-embed-text-v1.5"
 CACHE_FILE = Path(__file__).resolve().parent / "cache" / "embeddings.jsonl"
 
