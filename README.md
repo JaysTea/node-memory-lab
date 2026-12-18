@@ -61,6 +61,13 @@ systems on the same data?
    | `MODEL_NAME` | the model to ask, for example `llama3.2` |
    | `MODEL_API_KEY` | the key, if the endpoint needs one (a local model does not) |
    | `EMBED_URL` | the embedding endpoint, for example `http://localhost:11434/v1/embeddings` |
+   | `EMBED_MODEL` | the name the embedding server uses, `nomic-embed-text` on Ollama |
+
+   The example file is set up for [Ollama](https://ollama.com) on your own computer. With Ollama installed,
+   fetch the two models once:
+
+       ollama pull llama3.2
+       ollama pull nomic-embed-text
 
    The `.env` file is ignored by git. Never commit a key.
 
@@ -68,6 +75,8 @@ systems on the same data?
 
        python3 app.py              # a chat in the terminal
        python3 app.py --web        # a page at http://127.0.0.1:8000
+
+   The first start takes about half a minute: every note is embedded once and saved in `runner/cache/`.
 
 5. Optional: run the comparison of the three memory systems on the test data.
 

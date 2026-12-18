@@ -24,7 +24,8 @@ import numpy as np
 # The default is a private address on the author's own network; nobody else can reach it.
 # Either edit the line, or set EMBED_URL, e.g.  EMBED_URL=http://localhost:8191/v1/embeddings python3 runner/run.py ...
 URL = os.environ.get("EMBED_URL", "http://100.95.1.12:8191/v1/embeddings")
-MODEL = "nomic-embed-text-v1.5"
+# The name the server knows the model by. Ollama calls it "nomic-embed-text": set EMBED_MODEL=nomic-embed-text.
+MODEL = os.environ.get("EMBED_MODEL", "nomic-embed-text-v1.5")
 CACHE_FILE = Path(__file__).resolve().parent / "cache" / "embeddings.jsonl"
 
 _cache = None          # key -> (vector, ms), filled from the file on first use
